@@ -11154,7 +11154,7 @@ iswcmmzhuwiso
 isweolmt 1
 iswgdnoqm
 iswglx
-iswid
+iswid 1
 iswimj
 iswimrc
 iswjasxzlx
