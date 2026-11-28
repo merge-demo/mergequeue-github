@@ -4051,7 +4051,7 @@ deliberateness
 dismalest 1
 deposited
 disvantage
-delicate
+delicate 1
 disposingly
 delicately
 denier
