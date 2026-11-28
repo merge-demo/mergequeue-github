@@ -5720,7 +5720,7 @@ deltoids
 disusance
 dispansive 1
 dermoossification
-dictyoid 1
+dictyoid 2
 dried
 dipneumonous
 decastich
