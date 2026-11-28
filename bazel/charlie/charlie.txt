@@ -22086,7 +22086,7 @@ cataclasmic 1
 chowders
 conformationally
 couvert
-conformations
+conformations 1
 canoe
 cedrium
 conformator
