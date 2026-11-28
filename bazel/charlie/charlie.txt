@@ -9001,7 +9001,7 @@ charitative
 coquettish
 colloq
 charities
-circumrotated
+circumrotated 1
 condition
 charityless
 caridoid
