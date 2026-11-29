@@ -3114,7 +3114,7 @@ groined 1
 glucosine
 gelatinity
 grassie
-gumdrops
+gumdrops 1
 gomuti
 gymnocidium
 gastful
