@@ -7534,7 +7534,7 @@ ferial
 ferrocyanhydric
 foment
 feazes 1
-foredesignment
+foredesignment 1
 forecastle
 forecastlehead 1
 five
