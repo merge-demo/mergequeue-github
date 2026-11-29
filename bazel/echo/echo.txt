@@ -11593,7 +11593,7 @@ encephalosepsis
 evolutoid
 elegize 1
 enchiridion
-explicating
+explicating 1
 entablatured
 electroretinogram
 engregge
