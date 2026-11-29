@@ -5968,7 +5968,7 @@ dollish
 depeculate 1
 deadeningly
 deprogrammings
-deprograms
+deprograms 1
 dropforged
 deprome
 demisphere
