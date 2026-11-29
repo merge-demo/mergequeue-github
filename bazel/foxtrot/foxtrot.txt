@@ -6585,7 +6585,7 @@ fortuitist
 flyboats 1
 falconiform
 foaling
-franseria
+franseria 1
 friary
 flunkeyism
 feltness
