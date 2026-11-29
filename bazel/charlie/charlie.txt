@@ -6968,7 +6968,7 @@ codable
 cosmozoism
 capitellar
 cenobies
-cenobites
+cenobites 1
 cenobitic
 caseworkers
 cenobitically
