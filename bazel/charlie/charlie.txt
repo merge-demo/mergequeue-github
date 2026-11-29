@@ -11481,7 +11481,7 @@ choicier
 choil
 chymistry
 choile
-choir
+choir 1
 choirboys
 choired
 choirlike
