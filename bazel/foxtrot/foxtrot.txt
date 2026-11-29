@@ -6989,7 +6989,7 @@ fonding
 fondle
 frayings 1
 fondled
-fondles
+fondles 1
 fainter
 formalazine
 fumant
