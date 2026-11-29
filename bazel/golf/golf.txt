@@ -7927,7 +7927,7 @@ gaberloonie
 gliriform
 gooseberries 1
 grandad
-goggling
+goggling 1
 gnomically 1
 gentilization
 gladded
