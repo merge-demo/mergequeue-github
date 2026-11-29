@@ -2035,7 +2035,7 @@ apsychical
 apocope
 achalasia
 anolis
-apperceptively
+apperceptively 1
 adstringe 1
 achape
 achaque 1
