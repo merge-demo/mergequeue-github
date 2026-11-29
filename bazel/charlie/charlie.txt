@@ -27114,7 +27114,7 @@ configurable
 countershine 1
 chemosorptive
 copaiye
-countershock 1
+countershock 2
 counterside
 crance
 czardoms
