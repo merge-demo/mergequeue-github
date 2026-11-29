@@ -20276,7 +20276,7 @@ alkalify
 arrogates 1
 amphiboly
 attitudinizing
-acutangular
+acutangular 1
 adpromission
 aribin
 arrogation
