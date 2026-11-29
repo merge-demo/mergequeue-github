@@ -14,7 +14,7 @@ cabaho
 cabal
 condylarthrous
 cryptostoma
-chevance
+chevance 1
 chaenomeles
 cows
 corkmaking
