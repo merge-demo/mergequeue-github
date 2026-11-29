@@ -6617,7 +6617,7 @@ foulbrood
 focalizes
 forwrap
 federacies
-forgave
+forgave 1
 femalely 1
 focsle
 fineish
