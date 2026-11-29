@@ -11628,7 +11628,7 @@ dicatalexis
 discontinuously
 drop
 discontinuousness
-disconula
+disconula 1
 disconvenience
 dauphin
 discommodiousness
