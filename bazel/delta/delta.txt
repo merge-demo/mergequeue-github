@@ -12825,7 +12825,7 @@ demiparadise
 dismals
 dithalous 1
 disman
-dismantles
+dismantles 1
 darksome
 dishevelment
 dyarchic
