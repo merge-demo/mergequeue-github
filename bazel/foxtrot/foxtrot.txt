@@ -2648,7 +2648,7 @@ ferrumination
 fluviatic
 fraters
 feedings
-felspathic 1
+felspathic 2
 fainaigue
 froufrou
 flickering
