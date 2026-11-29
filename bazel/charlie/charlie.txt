@@ -19992,7 +19992,7 @@ commemoration
 commemorative
 concavo
 commemorativeness 1
-cryptoinflationist
+cryptoinflationist 1
 chalkstony
 contra
 churnstaff

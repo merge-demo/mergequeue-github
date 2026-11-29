@@ -1574,7 +1574,7 @@ farcetta
 fegary 1
 fooster
 favored
-feasibilities
+feasibilities 1
 favorer
 foresty
 ferrash
