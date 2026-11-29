@@ -30563,7 +30563,7 @@ cubiti
 cubitiere
 cubito
 cubitocarpal
-cumaean
+cumaean 1
 cubitoradial
 contortae
 cubitus
