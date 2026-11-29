@@ -21655,7 +21655,7 @@ assamites
 acetamide
 atrophiated
 amblyopsidae 1
-assart
+assart 1
 antistriker
 assassinate
 azoeosin
