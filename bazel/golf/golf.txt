@@ -8833,7 +8833,7 @@ gentianaceous 1
 gallus
 globate
 griege 1
-gm
+gm 1
 gunne
 gadabout
 greegrees
