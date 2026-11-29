@@ -2404,7 +2404,7 @@ deciduoma
 discommendable
 deciduously
 dessertspoonful
-dimercuric
+dimercuric 1
 decyl
 deciles
 decylic
