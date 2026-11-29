@@ -19139,7 +19139,7 @@ compartmentalizes
 collocutor
 cogitations
 collodion
-crushproof
+crushproof 1
 collodionization
 collogen
 chouses
