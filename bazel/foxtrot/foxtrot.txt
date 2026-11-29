@@ -3871,7 +3871,7 @@ flavanthrene
 favous
 fimbriating
 farcer
-frizette
+frizette 1
 focalising
 fulgurous
 feces
