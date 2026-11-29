@@ -144,7 +144,7 @@ amphibiotic
 abatage
 abate 1
 alienisms
-anticivilian
+anticivilian 1
 acronychally
 abated
 adenocarcinomatous
