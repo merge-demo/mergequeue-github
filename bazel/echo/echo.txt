@@ -12912,7 +12912,7 @@ eosaurus
 enticingly 1
 expeditiousness
 ecchymose
-epithymetic
+epithymetic 1
 evangeliary
 energetically
 ethnographical
