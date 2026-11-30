@@ -7997,7 +7997,7 @@ gables
 grandmotherly 1
 groutnoll
 glistens 1
-gymnastical
+gymnastical 1
 gomarist
 gunnies
 gorsechat
