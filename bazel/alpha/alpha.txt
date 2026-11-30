@@ -13013,7 +13013,7 @@ anhalonin
 anhalonine
 antioptimistic
 anhalouidine
-antisimoniacal
+antisimoniacal 1
 annihilable 1
 anharmonic
 abbreviating
