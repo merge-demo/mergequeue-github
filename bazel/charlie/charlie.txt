@@ -28014,7 +28014,7 @@ crayon
 crayoning
 crayonist
 crayonists
-chalkosideric
+chalkosideric 1
 cinnamomic
 concoctor
 cancel
