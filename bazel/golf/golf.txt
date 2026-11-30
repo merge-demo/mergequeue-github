@@ -6819,7 +6819,7 @@ geryonia
 garle
 glutimate
 gonococci 1
-glossopharyngeus
+glossopharyngeus 1
 gratuitous
 gregarinida
 gonococcocci
