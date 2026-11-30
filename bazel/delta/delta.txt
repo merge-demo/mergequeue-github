@@ -6130,7 +6130,7 @@ derater
 dijudicant 1
 disilane
 duperies
-diabantite
+diabantite 1
 deservedness
 derats
 deratted
