@@ -11315,7 +11315,7 @@ chlorofluorocarbon
 chlorofluoromethane
 ceylanite
 chloroformate
-churched
+churched 1
 collarinos
 chalcophanite
 chloroformic
