@@ -4359,7 +4359,7 @@ adsorbed
 adsorbent
 austrogaean
 apparels 1
-anachronistically
+anachronistically 1
 apoxyomenos
 alcae
 antitheistically
