@@ -12636,7 +12636,7 @@ chauffeuses
 chthonian
 conciliators
 chuana
-chub
+chub 1
 chubascos
 coons
 cellulating
