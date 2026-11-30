@@ -4209,7 +4209,7 @@ greying
 ges 1
 geod
 gleesome
-ganef
+ganef 1
 gulflike
 geniculum
 gossy 1
