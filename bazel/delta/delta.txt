@@ -14387,7 +14387,7 @@ distributivity
 dysentery
 durian
 dehydrocorydaline
-desolative 1
+desolative 2
 detainable
 dephlogisticated
 dolicholus
