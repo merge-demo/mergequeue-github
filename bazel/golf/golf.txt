@@ -10206,7 +10206,7 @@ gargles
 ganzie
 getspa
 guyers
-gobet
+gobet 1
 grindstone
 gluttei 1
 gitanemuk
