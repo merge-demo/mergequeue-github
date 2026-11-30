@@ -6020,7 +6020,7 @@ enjoiners
 extravillar
 estafa
 exigence
-electrodesiccate
+electrodesiccate 1
 electricalness 1
 embolomerism
 electrodynamism
