@@ -3045,7 +3045,7 @@ deerberry
 dapperer
 disrealize 1
 diluent
-deerfly
+deerfly 1
 diazoate
 deerfood
 deservings
