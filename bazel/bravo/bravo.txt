@@ -17773,7 +17773,7 @@ balaenoid
 burrers
 blepharoconjunctivitis
 buccinal
-buzzle
+buzzle 1
 burrgrailer
 basementless 1
 base
