@@ -11396,7 +11396,7 @@ borable
 berettas
 bowlderhead 1
 berycoidei
-bluecurls
+bluecurls 1
 blears
 browbands
 blued
