@@ -10306,7 +10306,7 @@ fingerleaf
 fingering
 frondeurs
 forecourt 1
-feaze
+feaze 1
 foss
 footcandles
 forewarning
