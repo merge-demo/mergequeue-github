@@ -6836,7 +6836,7 @@ ethnogenic
 emmenology 1
 epicranial
 exoticism
-entombs 1
+entombs 2
 excremental
 eviscerator
 entomere
