@@ -20998,7 +20998,7 @@ ascendant
 arthropterous
 ascescency
 ascescent 1
-asceses
+asceses 1
 ascetic
 appendent
 asceticism
