@@ -29508,7 +29508,7 @@ crystallometric
 crystallose
 checkerboard
 coevality
-crystallurgy
+crystallurgy 1
 ceruminiferous
 companion
 coroniform
