@@ -11587,7 +11587,7 @@ disconnector
 demicannon
 denotable
 dollarfish
-devillike
+devillike 1
 disconsent
 diphthongised
 dithering
