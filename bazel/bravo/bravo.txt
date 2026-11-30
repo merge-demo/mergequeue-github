@@ -3319,7 +3319,7 @@ beguilers
 balao
 besotment
 basitting 1
-basiventral
+basiventral 1
 beudantite
 basked
 basketballer
