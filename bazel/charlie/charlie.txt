@@ -6049,7 +6049,7 @@ catydid
 continuos
 cyclicity 1
 catiline
-cating
+cating 1
 cativo
 cheapo
 catkin
