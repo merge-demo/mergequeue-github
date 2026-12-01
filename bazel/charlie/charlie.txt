@@ -25806,7 +25806,7 @@ corrosibleness
 coeltera
 corrosived
 corrosively
-corrosiveness
+corrosiveness 1
 corrosives 1
 chironomy
 calcars
