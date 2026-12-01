@@ -9263,7 +9263,7 @@ chattelism
 chattelizing
 crassis
 chattels
-calamities
+calamities 1
 chatter
 chyme
 craunch
