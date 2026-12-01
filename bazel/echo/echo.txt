@@ -11894,7 +11894,7 @@ eumeromorphic
 entrepot
 emits
 except
-escheatment
+escheatment 1
 eppes
 encolure 1
 entomologise
