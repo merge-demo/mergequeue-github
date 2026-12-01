@@ -29337,7 +29337,7 @@ cryptology
 conspiracies
 callas
 consubstantiality
-cryptomere
+cryptomere 1
 cryptomerous
 cryptomnesic
 chrysogen
