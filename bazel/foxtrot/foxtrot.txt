@@ -2546,7 +2546,7 @@ funduck
 ferryboat
 fatties
 fitchews
-faithbreach 1
+faithbreach 2
 fishpot
 fretter
 forewarningly
