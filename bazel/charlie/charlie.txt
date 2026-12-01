@@ -7792,7 +7792,7 @@ ceruleite
 contg
 ceruleolactite
 cravenette
-chlamydophore
+chlamydophore 1
 connoissance
 cylindricalness
 conducing
