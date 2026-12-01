@@ -16040,7 +16040,7 @@ bludgeoning 1
 bishoprics
 bronk 1
 boxwallah
-burgullian
+burgullian 1
 brontides
 bromeliaceae
 bielby
