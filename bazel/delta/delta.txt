@@ -4688,7 +4688,7 @@ demitint
 demitoilet
 deteriorated
 demitranslucence
-demits 1
+demits 2
 demitted
 denticulately
 dilutive
