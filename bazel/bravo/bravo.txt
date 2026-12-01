@@ -919,7 +919,7 @@ berryless
 bivinyl
 biopsychic
 belligerently
-bagsful
+bagsful 1
 bequirtle
 bazookaman
 bassalian
