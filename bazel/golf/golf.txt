@@ -9835,7 +9835,7 @@ glebous
 guesstimated
 guayaqui
 gawcie
-goldbrick
+goldbrick 1
 ghebeta 1
 guaymie
 geoponical
