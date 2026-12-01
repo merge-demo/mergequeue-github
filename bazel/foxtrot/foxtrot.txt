@@ -5994,7 +5994,7 @@ fumid
 fluidizing 1
 folkways 1
 foreplays
-fawny
+fawny 1
 fluidrachm
 fidia
 fireproof
