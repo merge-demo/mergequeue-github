@@ -21611,7 +21611,7 @@ antirickets
 akasha
 asprout
 antihierarchist
-antu
+antu 1
 anamniote
 approvable
 azoxime
