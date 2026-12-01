@@ -5696,7 +5696,7 @@ catastrophes
 cystoepiplocele
 catastrophic
 catastrophist
-catathymic
+catathymic 1
 catatony
 catatonic 1
 coeloglossum
