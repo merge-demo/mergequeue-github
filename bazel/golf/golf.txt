@@ -8381,7 +8381,7 @@ guisards
 gerundival 1
 gingerbread
 guns
-glucid
+glucid 1
 gasterosteiform
 ginner
 grillading
