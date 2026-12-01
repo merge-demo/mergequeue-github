@@ -6638,7 +6638,7 @@ deescalated
 deacidification
 denotational
 dissentism
-desorb
+desorb 1
 defatigated
 duendes
 dustband
