@@ -5331,7 +5331,7 @@ distitle
 defiant
 donis 1
 dolor
-dentatoserrate
+dentatoserrate 1
 decennary
 disputable
 damnii
