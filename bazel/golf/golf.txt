@@ -9884,7 +9884,7 @@ gustless
 guanin
 gagate
 ghoom
-glycerose
+glycerose 1
 guanize 1
 gamasid
 graticulation
