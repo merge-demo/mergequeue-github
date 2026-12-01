@@ -13895,7 +13895,7 @@ abrasions 1
 axoneuron
 annullation
 anserine
-apicular
+apicular 1
 ashen
 alacreatine
 achievability
