@@ -1496,7 +1496,7 @@ fient
 forebodingness
 forestology
 freebooters 1
-formamido
+formamido 1
 fastens
 fermentatory
 fetchingly
