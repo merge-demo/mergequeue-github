@@ -10420,7 +10420,7 @@ boltmaking
 beesting
 baritone 1
 boviform
-bemadam 1
+bemadam 2
 bribetaking
 biune
 beachboy
