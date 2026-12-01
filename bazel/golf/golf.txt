@@ -8594,7 +8594,7 @@ gossameriness
 gametically
 genealogical
 guerdonless
-gestic 1
+gestic 2
 gibbeting
 geothermometer
 gaufrettes
