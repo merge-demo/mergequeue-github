@@ -12248,7 +12248,7 @@ donax
 disgarnish
 descartes
 deliberativeness
-dossiere
+dossiere 1
 demoniacism
 drubbing
 desegregate 1
