@@ -3797,7 +3797,7 @@ emcumbering 1
 eyewater
 electroneutral
 eclaircise
-eradicatory
+eradicatory 1
 erect
 epilogs
 estonia
