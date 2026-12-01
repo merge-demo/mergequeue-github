@@ -50,7 +50,7 @@ enzyms
 excites 1
 exciton
 electroretinograph
-excursion
+excursion 1
 escarped
 eremite
 endothelium
