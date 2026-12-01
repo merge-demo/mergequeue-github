@@ -9836,7 +9836,7 @@ frib
 fruitage
 faden
 fribbler 1
-friskle
+friskle 1
 foreappointment
 fricace
 fricandeaux 1
