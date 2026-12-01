@@ -22621,7 +22621,7 @@ connived
 chromochalcography
 connives
 captance
-caliper
+caliper 1
 connivingly
 connochaetes
 counterpleading
