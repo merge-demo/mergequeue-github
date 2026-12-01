@@ -16241,7 +16241,7 @@ clinodiagonal
 clinodomatic
 canzonas
 cardiamorphia
-clinographic
+clinographic 1
 countryish
 chlamydosporic
 clinohedral
