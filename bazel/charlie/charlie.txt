@@ -6765,7 +6765,7 @@ compartmentally
 colliculate
 caruncle
 celestify
-cuttages
+cuttages 1
 celestina
 celestite
 celestitude
