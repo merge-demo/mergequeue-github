@@ -8439,7 +8439,7 @@ augmentations 1
 angiography
 archology
 aftercost
-abiegh
+abiegh 1
 alkalinized
 arite
 antilog
