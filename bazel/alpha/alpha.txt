@@ -1310,7 +1310,7 @@ adtevac
 activators 1
 agamous
 arginase
-anangular
+anangular 1
 amyelia
 atomized
 athanor
