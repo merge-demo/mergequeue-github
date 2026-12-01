@@ -4129,7 +4129,7 @@ delinquency
 decimalise
 despeche
 diagenetically
-doggerelled
+doggerelled 1
 delinter
 deliquiate 1
 deliquium
