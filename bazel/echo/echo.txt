@@ -11056,7 +11056,7 @@ envoyship
 estoc
 encomimia
 exuberating
-emporial
+emporial 1
 elegit
 electrostereotype
 europium
