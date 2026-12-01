@@ -7791,7 +7791,7 @@ academias
 aphidicide 1
 albolith
 aldazine
-antithrombic
+antithrombic 1
 aldoheptose
 aldoketene
 analecta
