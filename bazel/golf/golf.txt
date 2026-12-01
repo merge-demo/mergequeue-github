@@ -10499,7 +10499,7 @@ genizero
 geyserite
 gaggers
 gynecic 1
-garbardine
+garbardine 1
 germigene
 guauaenok
 gnome
