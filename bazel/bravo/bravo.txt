@@ -10823,7 +10823,7 @@ befriz
 bromate 1
 boxtree
 bider
-bhikku
+bhikku 1
 banished
 blethe
 bromomethane
