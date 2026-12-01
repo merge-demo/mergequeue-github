@@ -16312,7 +16312,7 @@ adamants
 adenometritis 1
 accombination 1
 arborvitae
-armarium
+armarium 1
 accusive
 antitragicus
 aricine
