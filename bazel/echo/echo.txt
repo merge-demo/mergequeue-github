@@ -7083,7 +7083,7 @@ eggroll
 euphone
 efficiency 1
 enlinked
-enshell
+enshell 1
 entoiling
 enunciability
 etymologer 1
