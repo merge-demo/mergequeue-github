@@ -816,7 +816,7 @@ deniable
 dearths
 dulcorate 1
 della
-dopesters
+dopesters 1
 dalaga
 danglin
 docibility
