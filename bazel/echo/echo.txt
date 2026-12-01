@@ -2174,7 +2174,7 @@ electioneering
 extrovertively 1
 ethoxycaffeine
 entrances
-epizoan
+epizoan 1
 eructate
 endocyclic
 evanescently
