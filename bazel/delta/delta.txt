@@ -9580,7 +9580,7 @@ doubloons
 dignities
 drunks
 dignotion
-dependants
+dependants 1
 desmitis
 deuterons
 digonal 1
