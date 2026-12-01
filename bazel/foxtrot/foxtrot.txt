@@ -11295,7 +11295,7 @@ finnoc
 florikan
 fleming
 foyer
-furcate
+furcate 1
 fenagled
 fusspot
 firearm
