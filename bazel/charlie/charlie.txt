@@ -19331,7 +19331,7 @@ cropland
 cavillatory
 conscriptionist
 cosalite
-colophonic
+colophonic 1
 colophons
 coloppe
 chrimsel
