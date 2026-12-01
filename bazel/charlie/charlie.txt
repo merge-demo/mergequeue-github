@@ -15923,7 +15923,7 @@ clep
 cakemaker
 comitant
 countertrippant
-cleanly
+cleanly 1
 cleped
 clepsydra
 contorniate
