@@ -31097,7 +31097,7 @@ cundums
 cundurango
 cuneal
 cuneately
-cuneatic
+cuneatic 1
 cuneiform
 cuneiformist
 columnarity
