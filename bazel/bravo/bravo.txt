@@ -17702,7 +17702,7 @@ banbury
 behove
 bismosol
 butteriness 1
-biont
+biont 1
 beanos
 braconid
 bankeress
