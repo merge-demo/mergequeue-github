@@ -1820,7 +1820,7 @@ buggery
 bandanaed
 battlepiece
 bollito 1
-bescribble
+bescribble 1
 besotter
 bandeau
 betula
