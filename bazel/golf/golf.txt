@@ -10034,7 +10034,7 @@ gangliac 1
 gastronomes
 gleans
 gazebos
-glaistig
+glaistig 1
 gammation
 gargoyles
 greasing
