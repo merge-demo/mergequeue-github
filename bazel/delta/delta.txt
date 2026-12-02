@@ -7153,7 +7153,7 @@ dinotheriidae
 desulfurizer
 desulfurizing
 demolitions 1
-dynamometric
+dynamometric 1
 depictor
 deambulate
 desulfurs
