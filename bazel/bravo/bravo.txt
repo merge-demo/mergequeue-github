@@ -7248,7 +7248,7 @@ bestud
 boninite 1
 bipont
 barrancas
-bandora
+bandora 1
 blowsier
 bleariness
 bestuds
