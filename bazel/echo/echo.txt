@@ -1798,7 +1798,7 @@ entresse 1
 eocene
 elliott
 earplugs
-excrement
+excrement 1
 embrutes
 epigonism
 enfranch
