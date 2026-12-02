@@ -1234,7 +1234,7 @@ dreggier
 daystars 1
 datebook
 dilacerated
-doucine
+doucine 1
 dibstones
 drivehead
 disembarkation
