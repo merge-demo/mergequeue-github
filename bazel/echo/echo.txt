@@ -13632,7 +13632,7 @@ extensibility
 euphemization 1
 epilemma
 extensions
-eggcup
+eggcup 1
 expansometer
 engrosses
 empeo
