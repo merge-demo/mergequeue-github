@@ -6519,7 +6519,7 @@ ahuaca
 acridane
 ahull
 ascomata
-anacrustic
+anacrustic 1
 airward
 acerbities
 amicableness
