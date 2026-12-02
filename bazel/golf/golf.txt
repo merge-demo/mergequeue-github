@@ -4786,7 +4786,7 @@ glossematics
 glar
 gypsy
 givingness 1
-globes
+globes 1
 garrnishable
 gizz
 gorgoniaceous
