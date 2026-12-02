@@ -8194,7 +8194,7 @@ diaconal
 disenorm
 dauby
 diaconica
-depotentiation
+depotentiation 1
 dragooning
 deputable
 dactylic
