@@ -13409,7 +13409,7 @@ edacities
 escalates
 excitatory
 evilmouthed
-emaciates
+emaciates 1
 eltime 1
 espadrilles
 energizer
