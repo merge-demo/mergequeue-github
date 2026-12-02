@@ -9578,7 +9578,7 @@ bisdiapason
 binary
 bicapsular
 bandlimits 1
-bisectors
+bisectors 1
 bisectrices
 busybodyness
 bullheadedness
