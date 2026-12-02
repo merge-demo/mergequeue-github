@@ -7263,7 +7263,7 @@ dendrachate
 decliner
 dissolved
 diableries
-detergers
+detergers 1
 diamidogen
 delph
 deifier
