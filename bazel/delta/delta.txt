@@ -13721,7 +13721,7 @@ divalent 1
 dejecta
 demulsion
 dissociations
-directoire
+directoire 1
 defluous
 deadlihead
 diaclinal
