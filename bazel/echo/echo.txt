@@ -10906,7 +10906,7 @@ electromuscular
 eastlander 1
 eanlings
 eudemian
-easternize
+easternize 1
 enterokinase
 enfin
 encephalocoele
