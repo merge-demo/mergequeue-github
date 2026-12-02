@@ -803,7 +803,7 @@ baklawa
 bonnetmen
 blubberhead
 bunkery
-balefulness
+balefulness 1
 bodieron
 beduke 1
 baffleplate
