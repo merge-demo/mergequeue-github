@@ -14761,7 +14761,7 @@ antically
 anticalligraphic
 agnathia
 advantaged 1
-atomistically
+atomistically 1
 anticamera
 anticancer
 attaboy
