@@ -5494,7 +5494,7 @@ friezy
 fiduciarily 1
 friseurs
 fossed
-fretwork
+fretwork 1
 forbarred
 fratching
 foraged
