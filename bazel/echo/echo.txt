@@ -14174,7 +14174,7 @@ exulcerating 1
 euciliate
 exulding
 electrifies
-eviction
+eviction 1
 entone
 exultingly
 endogamy

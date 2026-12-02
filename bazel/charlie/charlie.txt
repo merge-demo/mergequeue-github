@@ -4544,7 +4544,7 @@ carneau
 carnegie
 carnegiea
 carneyed
-cabiritic
+cabiritic 1
 cosession
 convulsed
 carnelian
