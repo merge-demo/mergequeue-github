@@ -12688,7 +12688,7 @@ bowedness
 blipping 1
 boohooing
 biaswise
-bear
+bear 1
 bungarus
 boroughmongering
 benchless
