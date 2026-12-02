@@ -8517,7 +8517,7 @@ goshdarn
 gramaphone 1
 gametophyte
 ganglioblast
-gyrophoric
+gyrophoric 1
 gulden
 gyromitra
 grecian
