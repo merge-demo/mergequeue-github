@@ -9822,7 +9822,7 @@ econometrician
 eatables
 entrance
 enanthema
-estats
+estats 1
 eternise
 ethnolinguistic
 enamelware 1
