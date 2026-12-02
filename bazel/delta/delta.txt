@@ -6852,7 +6852,7 @@ diazoamine 1
 desmodontidae
 danuri
 desmogenous
-desmography
+desmography 1
 desmoids
 disproportionalness
 draughted
