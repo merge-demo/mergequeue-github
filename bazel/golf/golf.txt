@@ -6326,7 +6326,7 @@ gruneritization
 grubstaker
 goblins 1
 goldenpert
-gallivanters
+gallivanters 1
 gebang
 gobo
 gaybine
