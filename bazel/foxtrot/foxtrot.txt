@@ -7092,7 +7092,7 @@ fusional
 fingerstall
 forgeability
 fungicide 1
-foolproof
+foolproof 1
 foolproofness
 ferret
 fibulare
