@@ -5962,7 +5962,7 @@ gensengs
 graylag
 geodesics
 gazogenes 1
-galactopathy
+galactopathy 1
 grubs
 ginkgoes
 geoemtry 1
