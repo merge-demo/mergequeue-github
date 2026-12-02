@@ -9406,7 +9406,7 @@ guatoan
 glissandi
 gymel
 glycerolize 1
-grottoes
+grottoes 1
 gelatose
 gaywings
 geryonidae
