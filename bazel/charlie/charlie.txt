@@ -16052,7 +16052,7 @@ clich
 cliche
 cryopathy
 cliches
-click
+click 1
 clicked
 clicker 1
 corneitis
