@@ -6134,7 +6134,7 @@ formalities
 flours
 fetterers
 flagilate 1
-fangled
+fangled 1
 farthingless
 fishlines
 fabrique
