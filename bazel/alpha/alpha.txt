@@ -9148,7 +9148,7 @@ alman
 adenovirus
 almander
 aeginetic
-almandines
+almandines 1
 agalactous
 antiputrefaction
 averter
