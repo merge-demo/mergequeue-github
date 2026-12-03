@@ -776,7 +776,7 @@ ecrase
 enclitic 1
 escort
 extense
-eremophilous
+eremophilous 1
 experimental
 epitheliliums
 ecroulement
