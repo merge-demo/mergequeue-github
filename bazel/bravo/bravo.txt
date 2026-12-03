@@ -9195,7 +9195,7 @@ buffer
 becrimes 1
 belitter
 bumbee
-bipaschal
+bipaschal 1
 buffin 1
 biped
 bipedal
