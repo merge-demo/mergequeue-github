@@ -6286,7 +6286,7 @@ gyroidal
 grundyist
 galop 1
 governessy
-gid
+gid 1
 gobbles
 glaucescent
 ginzoes
