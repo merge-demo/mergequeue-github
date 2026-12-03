@@ -30699,7 +30699,7 @@ calymene 1
 cudgelers
 counterwind
 complexometric
-costopleural
+costopleural 1
 cudgeling
 cudgelling
 cudgels
