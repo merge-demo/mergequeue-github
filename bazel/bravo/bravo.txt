@@ -17894,7 +17894,7 @@ beauship
 bivium
 boundable
 bushelers
-bescurvy
+bescurvy 1
 bushelfuls
 belabour 1
 bonytail
