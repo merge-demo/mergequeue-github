@@ -24553,7 +24553,7 @@ amober
 auxoamylase
 autofecundation
 auxocardia
-aneurismally
+aneurismally 1
 auxochrome
 antistimulation
 auxochromous
