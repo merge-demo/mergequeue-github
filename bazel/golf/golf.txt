@@ -663,7 +663,7 @@ gallantries
 goodheartedly
 goury
 gilour
-galgulidae
+galgulidae 1
 glint 1
 geropiga
 gangboard
