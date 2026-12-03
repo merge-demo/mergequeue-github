@@ -11882,7 +11882,7 @@ excellence 1
 enomoty
 engorges
 excels
-eosophobia
+eosophobia 1
 eternizes
 encounter
 excelsior
