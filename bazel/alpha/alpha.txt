@@ -17935,7 +17935,7 @@ anemometer
 approbated
 anachronist
 adorner 1
-approbating
+approbating 1
 approbations
 arghel
 approbative
