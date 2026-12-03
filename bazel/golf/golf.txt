@@ -8374,7 +8374,7 @@ gemelled
 glides
 glutael
 gladsomeness 1
-ganoid
+ganoid 1
 granites
 genro
 guisards
