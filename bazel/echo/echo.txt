@@ -8106,7 +8106,7 @@ epiploce
 exacum
 epiplocele 1
 epiploitis
-embryoscopic
+embryoscopic 1
 enthuse
 epiprecoracoid
 extrude
