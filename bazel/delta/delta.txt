@@ -12251,7 +12251,7 @@ deliberativeness
 dossiere
 demoniacism
 drubbing
-desegregate 1
+desegregate 2
 dysadaptation
 demoralizing
 dispeoplement
