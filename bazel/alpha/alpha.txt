@@ -12597,7 +12597,7 @@ anesone
 ashthroat
 apexes
 anacatadidymus
-anesthesimeter
+anesthesimeter 1
 axiomatizations
 aktistete
 anesthesiology
