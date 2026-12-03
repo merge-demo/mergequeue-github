@@ -14267,7 +14267,7 @@ anthdia
 appraisals
 anthroposociologist 1
 albs
-ammonite
+ammonite 1
 attractance
 anticlnoria
 autocrator
