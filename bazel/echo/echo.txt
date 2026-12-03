@@ -4041,7 +4041,7 @@ empyemata
 empyemic
 empiercement
 evirato 1
-extensibleness
+extensibleness 1
 epirogenetic
 evaporative 1
 exedent
