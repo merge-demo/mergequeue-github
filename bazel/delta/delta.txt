@@ -12031,7 +12031,7 @@ diapsid
 driest
 duckfoot
 dromaeus
-daverdy
+daverdy 1
 deliveries
 diadelphic
 defail
