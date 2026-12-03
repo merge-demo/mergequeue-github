@@ -16378,7 +16378,7 @@ bangup
 bioelectrogenetically
 bioelectronics
 brume
-borrowed
+borrowed 1
 boryl
 branchipus
 biosynthetic
