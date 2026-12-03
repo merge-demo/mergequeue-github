@@ -5478,7 +5478,7 @@ absorbs
 actinophone
 afterbirth
 antiutilitarian
-atmospheres
+atmospheres 1
 afterblow
 aerarium
 augurer
