@@ -25643,7 +25643,7 @@ corpuscularian
 colombian
 confinedness 1
 completed
-corpuscularity
+corpuscularity 1
 corpuscule
 corpusculous
 chairlift
