@@ -5021,7 +5021,7 @@ functioned 1
 foremartyr
 fiddlewood
 filet 1
-fluctuable
+fluctuable 1
 faceable
 frowsier
 feathers
