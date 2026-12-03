@@ -5763,7 +5763,7 @@ gleeds
 gish
 grimmish
 grumes
-gloomy 1
+gloomy 2
 grapsoid
 gymnoplast
 gossypose
