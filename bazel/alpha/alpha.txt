@@ -10724,7 +10724,7 @@ amins
 anacrusis
 aminta
 amyotonia
-appendicious
+appendicious 1
 averting
 archivists
 arthropomatous
