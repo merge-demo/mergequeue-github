@@ -4135,7 +4135,7 @@ deliquiate 1
 deliquium
 demisolde
 demagnetised
-dianthuses
+dianthuses 1
 debye 1
 deguelin
 deliration
