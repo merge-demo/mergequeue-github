@@ -3575,7 +3575,7 @@ dermatotome
 drawbeam 1
 dissheathe
 dehwar
-defuze
+defuze 1
 dolman
 dakoities
 dissociative
