@@ -7560,7 +7560,7 @@ botflies
 brainworker 1
 banagos
 beweeper
-beneficent
+beneficent 1
 beweeps
 bombilate
 bastardize 1
