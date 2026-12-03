@@ -665,7 +665,7 @@ goury
 gilour
 galgulidae
 glint 1
-geropiga
+geropiga 1
 gangboard
 gallows 1
 gonitis
