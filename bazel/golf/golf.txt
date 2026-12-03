@@ -3108,7 +3108,7 @@ glossarist
 garo
 geophilid
 galvanoscopic 1
-granula
+granula 1
 gymnasisia
 groined 1
 glucosine
