@@ -8029,7 +8029,7 @@ defences
 derbylite
 defenestration
 doylt
-dietician
+dietician 1
 duomi
 dispersion
 dumbhead
