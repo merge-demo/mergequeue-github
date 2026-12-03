@@ -3101,7 +3101,7 @@ defaillance
 defaitiste
 defalcated 1
 diethyltryptamine
-digraphs
+digraphs 1
 depleting
 describable
 dialecticize
