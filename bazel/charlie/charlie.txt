@@ -288,7 +288,7 @@ conchoid
 cachinnating
 cachinnatory
 caustify
-conchiform
+conchiform 1
 cachous 1
 cachrys
 cachua
