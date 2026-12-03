@@ -2749,7 +2749,7 @@ friendlily
 festally
 festellae
 ficary 1
-festered
+festered 1
 faliscan
 frizer
 friedelite
