@@ -163,7 +163,7 @@ cablet
 cabling
 contentiousness
 campmaster
-copellidine
+copellidine 1
 carbonizable
 cabob
 countervails
