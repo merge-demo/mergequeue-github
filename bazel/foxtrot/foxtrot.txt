@@ -3640,7 +3640,7 @@ foreordination 1
 filiformed
 footmaker
 frisbees
-flook
+flook 1
 farmable
 fridstool
 frictionlessly
