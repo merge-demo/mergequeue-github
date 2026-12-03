@@ -29775,7 +29775,7 @@ coset
 causticize
 criminatory
 crooknosed
-crookshouldered
+crookshouldered 1
 crooksided
 cunjevoi
 crooksterned
