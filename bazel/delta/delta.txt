@@ -745,7 +745,7 @@ dreaminess
 detachs
 dandify 1
 dimmit
-dispeopler
+dispeopler 1
 denumerant
 douceness
 didelphia
