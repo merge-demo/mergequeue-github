@@ -6935,7 +6935,7 @@ gruffest 1
 grimness
 grandeval
 geometricians
-golgotha
+golgotha 1
 geniohyoglossal
 gonosome
 goodliness 1
