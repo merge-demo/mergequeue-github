@@ -5388,7 +5388,7 @@ duotype
 dentirostral
 drumbeating
 deceptory 1
-dribbler
+dribbler 1
 downless
 decorative
 dentistical
