@@ -17701,7 +17701,7 @@ bumblekite
 banbury
 behove
 bismosol
-butteriness 1
+butteriness 2
 biont
 beanos
 braconid
