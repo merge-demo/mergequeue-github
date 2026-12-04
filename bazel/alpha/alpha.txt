@@ -21793,7 +21793,7 @@ athetesis
 asserts
 assertum
 agricolous
-acanaceous
+acanaceous 1
 asak
 apparencies
 alloeotic
