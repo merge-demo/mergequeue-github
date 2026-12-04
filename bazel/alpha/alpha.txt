@@ -17036,7 +17036,7 @@ ascitic
 auriscalp
 apocynthion
 apocynthions
-apocyte
+apocyte 1
 apocopate
 audiometrist 1
 apocopated
