@@ -6124,7 +6124,7 @@ epithalamiast 1
 entremets
 enlive
 execeptional
-emboly
+emboly 1
 exceed
 exossate
 explida
