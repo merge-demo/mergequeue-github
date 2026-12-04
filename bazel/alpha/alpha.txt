@@ -8434,7 +8434,7 @@ ankylostoma
 alkalinity
 alkalinities
 abactor
-aesthesics
+aesthesics 1
 augmentations 1
 angiography
 archology
