@@ -29218,7 +29218,7 @@ cripple
 cogboat
 characid
 crippleness
-crippler
+crippler 1
 cripples
 creaser 1
 capillarity

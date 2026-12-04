@@ -22169,7 +22169,7 @@ angolans
 arviculture
 asthmatical
 aceric
-aeromantic
+aeromantic 1
 asthmatoid 1
 arthrotomies
 asthmogenic
