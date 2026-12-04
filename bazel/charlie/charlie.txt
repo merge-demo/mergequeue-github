@@ -25529,7 +25529,7 @@ coronel
 chamaerrhine
 coronership
 chasidim
-coroneted
+coroneted 1
 chaise 1
 crutchlike
 cordeliere
