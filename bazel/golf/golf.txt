@@ -5479,7 +5479,7 @@ germiculture
 gandhism
 grazings
 glaciating
-galet 1
+galet 2
 gemellus
 guipure
 groundskeep
