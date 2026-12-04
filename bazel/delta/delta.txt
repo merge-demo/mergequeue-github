@@ -17014,7 +17014,7 @@ defray
 debullition 1
 drepaniform
 disarmingly 1
-destructory
+destructory 1
 dishelming
 dressier
 dullest
