@@ -12264,7 +12264,7 @@ beslimed
 boltlike
 blindling
 beaupers
-boltmaker 1
+boltmaker 2
 bunga
 blee
 bombaster
