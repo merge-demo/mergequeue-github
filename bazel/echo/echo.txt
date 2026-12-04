@@ -2954,7 +2954,7 @@ equivalvular
 enricher
 exploiters 1
 epagomenal
-endoplast
+endoplast 1
 etrogim
 encamped
 eliminant
