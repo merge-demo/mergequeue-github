@@ -9978,7 +9978,7 @@ chordeiles 1
 crawfishes
 counteractant
 chymic
-cherisher
+cherisher 1
 cherishment
 chermes
 cassidinae
