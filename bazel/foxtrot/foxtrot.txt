@@ -9370,7 +9370,7 @@ frankfurters
 fivers
 frayne 1
 frankish
-functionary
+functionary 1
 fummle
 fastenings
 fowk
