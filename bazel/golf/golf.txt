@@ -5681,7 +5681,7 @@ galvanographic
 glandulous
 gallophile
 gristliest 1
-greenlandman
+greenlandman 1
 gnomonia
 gastrophrenic
 glossal
