@@ -25205,7 +25205,7 @@ cystidia
 cuffy
 creakingly
 chalastic
-corindon
+corindon 1
 corynebacteria
 coreless
 coryneform
