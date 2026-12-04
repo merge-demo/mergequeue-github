@@ -6870,7 +6870,7 @@ ealdorman
 erythrozincite 1
 epituberculosis
 ermine
-exults
+exults 1
 epidermoidal
 educability
 entomologist
