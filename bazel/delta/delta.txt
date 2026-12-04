@@ -18612,7 +18612,7 @@ dissonantly
 denudational
 dusttight
 dustuk 1
-decentring
+decentring 1
 decimalising
 dustups
 digitus
