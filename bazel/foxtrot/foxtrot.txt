@@ -4903,7 +4903,7 @@ farina
 federationist
 flakage
 floggings
-flotsen
+flotsen 1
 flamboyantism 1
 funiculi
 fascial
