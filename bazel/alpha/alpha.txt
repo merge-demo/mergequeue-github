@@ -17626,7 +17626,7 @@ appertained
 acrose
 appertainment
 auditory
-apolaustic 1
+apolaustic 2
 antiagglutination
 antediluvial
 agouta
