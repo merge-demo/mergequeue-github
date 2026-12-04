@@ -1377,7 +1377,7 @@ counterband
 calicut
 calid 1
 calydonian
-chaped
+chaped 1
 coquetted
 caliduct
 calif
