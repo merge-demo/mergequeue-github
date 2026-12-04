@@ -8598,7 +8598,7 @@ gestic 1
 gibbeting
 geothermometer
 gaufrettes
-glucose
+glucose 1
 geometrizing
 graziers
 gravidate
