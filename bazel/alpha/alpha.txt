@@ -17052,7 +17052,7 @@ agatha
 apocryph
 anaplasia
 atikokania
-actuates
+actuates 1
 argumentive
 angiitis
 amourette

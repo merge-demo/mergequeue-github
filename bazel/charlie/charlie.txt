@@ -12590,7 +12590,7 @@ circularize
 chronological
 chronologies
 coalternative
-chantecler
+chantecler 1
 cercle
 cafetiere
 chronologizing
