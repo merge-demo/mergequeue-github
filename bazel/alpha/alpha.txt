@@ -2186,7 +2186,7 @@ achillodynia 1
 achras
 acronymically
 antiracer
-animalculist
+animalculist 1
 ashmolean
 aethereal
 antecabinet
