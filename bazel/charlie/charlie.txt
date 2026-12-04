@@ -15822,7 +15822,7 @@ clearsightedness
 clearstarcher
 clearstory
 chocker
-clearstoried
+clearstoried 1
 crispest
 cascara
 commis
