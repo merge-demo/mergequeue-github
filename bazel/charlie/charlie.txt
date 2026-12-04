@@ -11673,7 +11673,7 @@ claries
 corruptness
 cholo
 chaver
-cholocyanine 1
+cholocyanine 2
 cinematographic
 crossroading
 convell
