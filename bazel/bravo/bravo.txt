@@ -10471,7 +10471,7 @@ blastemic
 bopyrid
 blaster
 blastid
-blart
+blart 1
 blasting 1
 borolanite
 blastings
