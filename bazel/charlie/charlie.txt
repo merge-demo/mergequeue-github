@@ -16021,7 +16021,7 @@ comprizal
 cleve
 cleveite
 confiscatory
-clever
+clever 1
 cowberries
 cleverer
 cleverish
