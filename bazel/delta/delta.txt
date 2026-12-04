@@ -5252,7 +5252,7 @@ disputativeness
 dynamogenously
 devalued
 denouncement
-denouncements
+denouncements 1
 digladiate 1
 deprehensible
 denouncer
