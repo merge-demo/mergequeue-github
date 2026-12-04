@@ -8580,7 +8580,7 @@ acetoxim
 allantoxaidin
 anthropoclimatology
 actinouranium
-allegorised
+allegorised 1
 anisogenous
 ademption
 allasch
