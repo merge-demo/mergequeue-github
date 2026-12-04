@@ -11467,7 +11467,7 @@ furrure 1
 foreglimpse
 fin
 ferri
-foliolose
+foliolose 1
 freelancing
 fevergum
 fastgoing
