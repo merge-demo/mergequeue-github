@@ -119,7 +119,7 @@ giher 1
 ginete
 gastly
 gastrostomy
-gazogene
+gazogene 1
 gypsyhood
 girdled
 guerdoned
