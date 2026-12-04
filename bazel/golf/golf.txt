@@ -6239,7 +6239,7 @@ gowkedly 1
 galactosan
 goatsbeard
 guestimate
-gavotting
+gavotting 1
 galloway
 glue
 glucosidase
