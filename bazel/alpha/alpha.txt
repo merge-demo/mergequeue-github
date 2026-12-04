@@ -21555,7 +21555,7 @@ aspidinol
 aladdinize
 aspidiske
 autotypies
-aspidistra
+aspidistra 1
 aullay
 aurorean 1
 aspidistras
