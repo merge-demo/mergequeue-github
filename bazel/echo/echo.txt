@@ -1515,7 +1515,7 @@ empyesis
 efts
 egad
 elderlies
-encyclopediac 1
+encyclopediac 2
 entomophilous
 egalitarians
 evected
