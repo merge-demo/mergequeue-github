@@ -8646,7 +8646,7 @@ ethanols
 erelong
 extractor 1
 enervous
-exceptionable
+exceptionable 1
 expels
 emphyteuta
 elutriating
