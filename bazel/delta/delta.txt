@@ -15823,7 +15823,7 @@ does
 dorsiflexion
 deuteron
 detects 1
-diacetic
+diacetic 1
 deluge
 dissertations
 demidome
