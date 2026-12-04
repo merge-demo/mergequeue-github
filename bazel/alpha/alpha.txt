@@ -1320,7 +1320,7 @@ amidships
 acaulescent
 acauline 1
 acc
-accable
+accable 1
 accel
 accelerable
 animalizing
