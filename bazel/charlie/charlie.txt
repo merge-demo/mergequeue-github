@@ -5563,7 +5563,7 @@ cedre
 comicoprosaic 1
 crushingly
 catalepsis
-catalexes
+catalexes 1
 catalexis
 catalin
 curule
