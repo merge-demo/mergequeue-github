@@ -21627,7 +21627,7 @@ acheilous
 anteflected
 alkalizes
 acetometrically
-anisomerous
+anisomerous 1
 assayable
 afterpotential
 argyroneta
