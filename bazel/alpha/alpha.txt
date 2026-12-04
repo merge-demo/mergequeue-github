@@ -5373,7 +5373,7 @@ affydavy
 acid
 affrightment
 affronted
-affrontedness
+affrontedness 1
 anidiomatic
 adenose 1
 affronts
