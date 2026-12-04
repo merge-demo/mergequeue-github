@@ -10046,7 +10046,7 @@ cherubimic
 cherubimical
 crappin
 cherublike
-crystalize
+crystalize 1
 calzone
 cherusci
 chervonei
