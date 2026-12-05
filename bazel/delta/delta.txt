@@ -12255,7 +12255,7 @@ desegregate 1
 dysadaptation
 demoralizing
 dispeoplement
-deking
+deking 1
 delphinine
 ditone
 disgavelling
