@@ -16486,7 +16486,7 @@ dracontic
 dwellings
 dairywoman 1
 detached
-disagreeables
+disagreeables 1
 dracontium
 disfavouring
 diastole
