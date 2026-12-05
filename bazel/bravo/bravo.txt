@@ -16199,7 +16199,7 @@ bromoform
 betweenwhiles
 bezaleelian
 blote 1
-bithynian
+bithynian 1
 bridget
 brotuliform
 bostryx 1
