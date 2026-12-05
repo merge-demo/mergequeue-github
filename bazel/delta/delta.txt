@@ -252,7 +252,7 @@ dollhouses 1
 decameters
 daggles
 dassie
-dochmiasis
+dochmiasis 1
 duckweeds
 daggling
 daghesh
