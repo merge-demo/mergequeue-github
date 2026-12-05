@@ -18392,7 +18392,7 @@ cognises 1
 coarct
 countergambit
 cognised
-creepy
+creepy 1
 chatchkas
 chirimoya
 clypeal
