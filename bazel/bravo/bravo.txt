@@ -4605,7 +4605,7 @@ bedtick 1
 bedchair
 butterine
 bedchairs
-buffers
+buffers 1
 bellowing
 buntal
 brachelytrous
