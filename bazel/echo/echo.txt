@@ -13235,7 +13235,7 @@ explanting
 explat
 empurples
 exertive
-ety
+ety 1
 endemical
 ethize
 engram
