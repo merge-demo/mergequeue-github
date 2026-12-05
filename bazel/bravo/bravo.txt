@@ -2594,7 +2594,7 @@ brittlely
 barytophyllite
 blawed
 bridgelike 1
-barkary
+barkary 1
 bluestocking
 barkbound
 bamoth
