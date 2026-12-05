@@ -11980,7 +11980,7 @@ adosculation
 autobahnen
 anapnoic
 anapodeictic
-annihilates
+annihilates 1
 australopithecus
 asexual
 andes
