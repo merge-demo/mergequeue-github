@@ -4917,7 +4917,7 @@ ginghams 1
 greeter
 glaizie
 glaga 1
-geologies
+geologies 1
 glagolic
 gethsemane
 glaieul
