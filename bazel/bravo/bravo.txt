@@ -7020,7 +7020,7 @@ balsamous 1
 beryciform
 blepharedema
 brideknot
-boating
+boating 1
 bussings
 belletrist
 biometricist
