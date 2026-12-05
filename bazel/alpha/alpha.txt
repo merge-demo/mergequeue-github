@@ -15573,7 +15573,7 @@ anatine
 antethem
 acetabulum
 antimoniuretted
-antimonopolistic
+antimonopolistic 1
 allantoidian
 ardure
 aediculae
