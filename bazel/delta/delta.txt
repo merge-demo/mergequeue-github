@@ -7156,7 +7156,7 @@ demolitions 1
 dynamometric
 depictor
 deambulate
-desulfurs
+desulfurs 1
 daphnetin
 desulphur
 desulphurate
