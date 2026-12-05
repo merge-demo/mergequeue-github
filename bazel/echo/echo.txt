@@ -12301,7 +12301,7 @@ exemptive
 exendospermous 1
 environal
 exenterate
-etheostomidae
+etheostomidae 1
 electronegative
 eerock
 equilucent 1
