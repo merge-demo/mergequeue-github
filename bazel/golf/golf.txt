@@ -5279,7 +5279,7 @@ galvanism
 geomedicine
 gymnogenous 1
 gurish
-glaucophane
+glaucophane 1
 garish
 galoubet
 gringolee
