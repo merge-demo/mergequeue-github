@@ -8256,7 +8256,7 @@ gastroblennorrhea 1
 ginmill
 graphologists
 grainery
-glimpser
+glimpser 1
 gyropigeon
 grammarians
 gimp
