@@ -9826,7 +9826,7 @@ estats
 eternise
 ethnolinguistic
 enamelware 1
-elenchtical 1
+elenchtical 2
 exact
 estrich
 etagre
