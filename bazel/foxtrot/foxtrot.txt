@@ -62,7 +62,7 @@ foresight 1
 friskily
 faster
 fibrolite
-fconv
+fconv 1
 fabulously
 facebar
 facebow
