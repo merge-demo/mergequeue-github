@@ -1115,7 +1115,7 @@ familiarizing
 fervidness 1
 fusileer
 frizzling
-farthing
+farthing 1
 foresay
 fluffing
 feverishness
