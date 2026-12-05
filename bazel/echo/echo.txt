@@ -185,7 +185,7 @@ electrolier 1
 equipoising
 extraformal
 examiner
-estrogenic
+estrogenic 1
 emeras
 exarticulation
 exclamatively
