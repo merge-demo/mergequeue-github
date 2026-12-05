@@ -5907,7 +5907,7 @@ fulsamic
 folgerite 1
 fencepost
 foetalism
-furlers
+furlers 1
 frangent
 formlessness
 flockwise
