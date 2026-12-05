@@ -6638,7 +6638,7 @@ bagass
 bergman
 bergs 1
 breastbone
-bordar
+bordar 1
 boneshave
 bodegon
 beribanded
