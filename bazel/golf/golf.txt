@@ -5150,7 +5150,7 @@ gallinaginous
 guerdon 1
 gammick
 geologised
-ganoidei
+ganoidei 1
 gratins
 greek 1
 glomerulitis
