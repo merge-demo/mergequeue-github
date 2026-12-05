@@ -16951,7 +16951,7 @@ aftertan
 affectedness
 angliae
 amphorette
-aplanatic
+aplanatic 1
 aplanatism
 ately
 airways
