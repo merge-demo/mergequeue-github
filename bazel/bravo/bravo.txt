@@ -1709,7 +1709,7 @@ byline
 boutonniere
 belorussian
 baronial
-baloskion
+baloskion 1
 bulbels
 belittled
 baladine
