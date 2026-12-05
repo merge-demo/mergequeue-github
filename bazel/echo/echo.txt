@@ -4849,7 +4849,7 @@ equivocality
 encountered 1
 epigenesist
 endothecium
-entranceway
+entranceway 1
 encashing
 encountering
 eros
