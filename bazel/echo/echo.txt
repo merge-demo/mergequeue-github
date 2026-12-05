@@ -4006,7 +4006,7 @@ evenhand
 empearl
 electroretinography
 each
-exultancy
+exultancy 1
 esothyropexy
 estus
 effloresce
