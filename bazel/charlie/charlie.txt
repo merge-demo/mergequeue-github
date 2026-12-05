@@ -6357,7 +6357,7 @@ clubfeet 1
 causidical
 causon
 counterassurance
-caustical
+caustical 1
 caustically
 causticism
 chamaeleo
