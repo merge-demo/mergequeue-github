@@ -4901,7 +4901,7 @@ fraternalism 1
 fulvidness
 farina
 federationist
-flakage
+flakage 1
 floggings
 flotsen
 flamboyantism 1
