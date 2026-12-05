@@ -7547,7 +7547,7 @@ employs
 exstemporaneous
 epauliere
 ectoprocta
-electroforming
+electroforming 1
 exocarp
 experienceable
 epicede
