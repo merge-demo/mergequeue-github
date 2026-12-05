@@ -656,7 +656,7 @@ gravimetry
 glower
 gantryman
 genecologically
-galeated 1
+galeated 2
 gunkhole
 grihyasutra
 gallantries
