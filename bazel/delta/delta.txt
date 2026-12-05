@@ -8969,7 +8969,7 @@ dihydride
 dated
 dichroitic
 dichromasia
-defrayed
+defrayed 1
 deltafication
 disafforestation
 dippiest
