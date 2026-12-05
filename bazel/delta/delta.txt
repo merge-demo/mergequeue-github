@@ -15030,7 +15030,7 @@ doggerelist
 desperate 1
 doggerelizing
 diphthongising
-disrout
+disrout 1
 durnedest
 decided
 deformer
