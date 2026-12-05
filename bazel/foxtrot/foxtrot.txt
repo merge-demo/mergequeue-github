@@ -2941,7 +2941,7 @@ farfetch
 fluellite
 flyoff
 filialness 1
-facier
+facier 1
 fooleries
 flukiness
 freezed
