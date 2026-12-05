@@ -4415,7 +4415,7 @@ alphanumerics
 anconeous
 ambulators
 adulterousness
-afterimages
+afterimages 1
 angiotonin
 ads
 adulthood
