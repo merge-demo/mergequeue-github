@@ -4127,7 +4127,7 @@ avell
 autobus 1
 antiphlogistin
 acylamino
-adnephrine
+adnephrine 1
 anthracene
 annuent
 adnerval
