@@ -5753,7 +5753,7 @@ catchpolling 1
 copperheads
 contribute
 catchweight
-catchword
+catchword 1
 catchwork
 cabasset
 counterinsurgents
