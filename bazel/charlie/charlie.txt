@@ -1617,7 +1617,7 @@ cosavior 1
 callum
 calluna
 calamarioid
-coenzyme
+coenzyme 1
 creasy
 calmant
 cytopathology
