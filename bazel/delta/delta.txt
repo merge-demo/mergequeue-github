@@ -6797,7 +6797,7 @@ desirableness
 disseminated 1
 dojo
 dietzeite
-desiredly
+desiredly 1
 distruster
 desirer
 drachma
