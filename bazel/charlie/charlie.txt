@@ -9454,7 +9454,7 @@ cubits
 characterisation
 cheater 1
 cheatery
-campulitropous
+campulitropous 1
 copyrights
 cussword
 cheatry
