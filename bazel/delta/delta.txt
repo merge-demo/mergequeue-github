@@ -7621,7 +7621,7 @@ drapping
 devata
 devaul
 deoxygenating
-degaussed
+degaussed 1
 disbursements
 doctrinally
 diathermaneity
