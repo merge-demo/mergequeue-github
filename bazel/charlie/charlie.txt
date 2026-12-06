@@ -16000,7 +16000,7 @@ clansmen 1
 cyamelid
 coolheadedness
 cleruchy
-connach
+connach 1
 crossbirth
 cracked
 cluppe
