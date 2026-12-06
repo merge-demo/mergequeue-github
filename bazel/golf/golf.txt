@@ -1354,7 +1354,7 @@ gangrenes
 garnisheement
 glorifier 1
 gervao 1
-gitalin
+gitalin 1
 garlion
 guhr
 guess
