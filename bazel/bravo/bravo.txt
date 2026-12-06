@@ -2206,7 +2206,7 @@ bayards
 boneheadedness
 baptize
 bromize
-barbados
+barbados 1
 broggle
 blobs 1
 badineur
