@@ -12599,7 +12599,7 @@ chronomastix 1
 chronometer
 crom
 citolers 1
-chronometers
+chronometers 1
 countercultures
 chronometric
 chronometrically
