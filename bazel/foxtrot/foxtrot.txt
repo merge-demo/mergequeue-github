@@ -1396,7 +1396,7 @@ fermatas
 frith 1
 figitidae
 freezer
-fatnesses
+fatnesses 1
 furaciousness
 fatshedera
 foodlessness
