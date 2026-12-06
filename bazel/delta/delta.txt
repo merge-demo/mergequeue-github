@@ -4861,7 +4861,7 @@ dodlet
 deaneries 1
 ductile
 declive
-durrie
+durrie 1
 depredationist
 dispersity
 dormmice
