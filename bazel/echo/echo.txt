@@ -10408,7 +10408,7 @@ ethoxyethane
 enchiriridia 1
 earthshaking 1
 eiresione
-eleolite
+eleolite 1
 exorbitance
 entresalle
 excreted
