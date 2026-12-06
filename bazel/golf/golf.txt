@@ -915,7 +915,7 @@ garnishable
 grittiness
 gosport
 gemeinschaften
-galt 1
+galt 2
 gametophoric
 gorbet
 gated
