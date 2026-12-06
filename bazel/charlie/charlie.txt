@@ -8348,7 +8348,7 @@ challis
 challises
 challot
 challote
-corkscrewed
+corkscrewed 1
 catalogers
 carburated
 chalmer
