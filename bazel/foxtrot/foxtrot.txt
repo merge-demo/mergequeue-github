@@ -2975,7 +2975,7 @@ freiezlebenhe
 frankensteins
 fiberize
 fewest 1
-fluke
+fluke 1
 fissiparity
 fading
 fewterer
