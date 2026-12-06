@@ -7954,7 +7954,7 @@ foreshock
 fluidifier
 formoxime
 foreshoe
-foreshortened 1
+foreshortened 2
 fenerate
 fozier
 foreshot
