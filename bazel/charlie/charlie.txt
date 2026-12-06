@@ -13160,7 +13160,7 @@ cicelies
 ciceronage
 ciceroni
 crossbreeds 1
-ciceronian
+ciceronian 1
 chiaroscuro
 clon
 ciceronianisms
