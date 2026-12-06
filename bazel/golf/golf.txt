@@ -8370,7 +8370,7 @@ geoblast
 gaize 1
 guru
 grandstander
-gemelled
+gemelled 1
 glides
 glutael
 gladsomeness 1
