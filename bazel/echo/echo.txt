@@ -344,7 +344,7 @@ empresse 1
 embleming
 epirogenic
 eagerer
-expatiater
+expatiater 1
 exoduses
 electrolyzability
 exigible
