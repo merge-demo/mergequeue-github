@@ -12663,7 +12663,7 @@ exogenously
 examplar 1
 exogyra
 enterogram
-effusion
+effusion 1
 exognathite
 expunges
 exogenetic
