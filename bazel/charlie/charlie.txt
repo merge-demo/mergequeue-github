@@ -25244,7 +25244,7 @@ corystoid
 corita 1
 calesa
 cephaldemae
-corium
+corium 1
 chiasmal
 chirurgic
 contradistinctively
