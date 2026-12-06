@@ -1033,7 +1033,7 @@ crapshooter
 cyrilla 1
 capsulated
 cher
-compression
+compression 1
 calathus
 calatrava
 calavance
