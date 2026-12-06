@@ -19364,7 +19364,7 @@ cherubin
 consecrating
 colorant
 colorants
-colorate
+colorate 1
 coloration
 colorational
 colorative
