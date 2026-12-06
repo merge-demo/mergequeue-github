@@ -24496,7 +24496,7 @@ coparcenary
 cyclopropane
 comic
 coparcener
-coparceny
+coparceny 1
 coparenary
 civilizations
 compartmentation
