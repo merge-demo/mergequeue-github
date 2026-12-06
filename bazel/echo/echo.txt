@@ -8606,7 +8606,7 @@ eutaxic
 equidiurnal
 eelpouts
 executor
-eleutheromania
+eleutheromania 1
 equidivision 1
 epigrammatising
 embouchures
