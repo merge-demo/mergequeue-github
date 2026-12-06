@@ -73,7 +73,7 @@ dactylics
 darndests
 dacoiting
 depressibility
-debilitating 1
+debilitating 2
 dactylion
 deltal
 dobbin
