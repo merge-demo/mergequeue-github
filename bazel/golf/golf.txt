@@ -7158,7 +7158,7 @@ giggler
 gastrotaxis
 gabbros 1
 glistering
-geometrise
+geometrise 1
 guans
 gaffs
 glycid
