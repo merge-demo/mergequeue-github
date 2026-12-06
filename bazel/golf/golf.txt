@@ -9837,7 +9837,7 @@ guayaqui
 gawcie
 goldbrick
 ghebeta 1
-guaymie
+guaymie 1
 geoponical
 grilles
 gabbarts
