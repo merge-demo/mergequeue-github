@@ -3626,7 +3626,7 @@ ghazi
 grubber 1
 gweducs
 guttatim 1
-gogos
+gogos 1
 grewhound
 ghees
 garaged
