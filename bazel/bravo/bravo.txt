@@ -13914,7 +13914,7 @@ binoculate
 birdlike 1
 bowstrung
 behavior
-bowtell
+bowtell 1
 barographic
 backpointer
 byspell
