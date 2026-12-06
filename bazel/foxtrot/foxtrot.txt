@@ -7789,7 +7789,7 @@ forgathering
 finning
 fluorescein 1
 ferrotyped
-frostbite
+frostbite 1
 fluoridated
 fatelike
 footrail
