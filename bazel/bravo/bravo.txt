@@ -5484,7 +5484,7 @@ brouze
 bey 1
 bindi
 boxed
-bardic
+bardic 1
 byliny
 bootyless
 beelines
