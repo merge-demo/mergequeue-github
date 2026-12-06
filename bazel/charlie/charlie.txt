@@ -24430,7 +24430,7 @@ cooperatives
 coopered
 cooperia 1
 cooperies
-coopering
+coopering 1
 checksummed
 caroli
 coopers
