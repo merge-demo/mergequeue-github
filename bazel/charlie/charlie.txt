@@ -11596,7 +11596,7 @@ choledochoduodenostomy
 colpeurysis
 conformate
 collectorship
-choledochorrhaphy
+choledochorrhaphy 1
 cowsucker
 cace
 choledochostomies
