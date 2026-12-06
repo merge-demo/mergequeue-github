@@ -9879,7 +9879,7 @@ dace
 dimensionally 1
 dimensioning
 dimensum
-disangularize
+disangularize 1
 diphenyl
 dimer
 decadency
