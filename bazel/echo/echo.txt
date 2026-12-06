@@ -10564,7 +10564,7 @@ equationist
 endboard 1
 eclectical
 ensurers 1
-equational
+equational 1
 elevates
 excursionary
 encoffinment
