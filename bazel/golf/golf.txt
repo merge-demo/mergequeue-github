@@ -8530,7 +8530,7 @@ gymnoderinae
 gozzan
 gramineae 1
 graverobbing
-ghettoization
+ghettoization 1
 gravers
 gigsmen 1
 girliness
