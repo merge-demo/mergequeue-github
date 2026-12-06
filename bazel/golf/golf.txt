@@ -4835,7 +4835,7 @@ garookuh
 glacierist
 graphemes 1
 glaciers
-gowns
+gowns 1
 gymnothorax
 gladhearted
 greeted
