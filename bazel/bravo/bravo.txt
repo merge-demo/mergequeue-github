@@ -8636,7 +8636,7 @@ biloculina
 braches
 bilophodont
 boshvark 1
-baxterian
+baxterian 1
 brattish
 boiko
 barbecues
