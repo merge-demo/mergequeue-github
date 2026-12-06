@@ -9036,7 +9036,7 @@ dicoumarol
 dicranaceous
 dextrinous 2
 diverter
-dicrotal
+dicrotal 1
 dicrotous
 dicruridae
 delia
