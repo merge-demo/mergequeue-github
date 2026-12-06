@@ -11962,7 +11962,7 @@ counterculturist
 choriocarcinomas 1
 choriocele
 corked
-cichoriaceous
+cichoriaceous 1
 covens
 communicatively
 camois
