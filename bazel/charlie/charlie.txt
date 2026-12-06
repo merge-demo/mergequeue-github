@@ -16093,7 +16093,7 @@ composure
 calciums
 chicles
 clithridiate
-chainon
+chainon 1
 cryptographical
 collada
 corosif
