@@ -918,7 +918,7 @@ gemeinschaften
 galt 1
 gametophoric
 gorbet
-gated
+gated 1
 gnashes
 glycaemia
 grumousness
