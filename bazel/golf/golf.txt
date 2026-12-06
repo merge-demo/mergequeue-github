@@ -2301,7 +2301,7 @@ geological
 grallatorial
 gelable 1
 gymnodiniaceae
-galidictis
+galidictis 1
 ganofs
 gelant
 glyceric
