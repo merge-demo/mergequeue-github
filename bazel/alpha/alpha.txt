@@ -371,7 +371,7 @@ abetments
 ambulant
 andesitic
 antietam
-arsenide
+arsenide 1
 abetted
 alin
 adustive
