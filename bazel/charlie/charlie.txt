@@ -431,7 +431,7 @@ cacotype
 cacotopia
 cacotrophia
 coombs
-ceratocricoid
+ceratocricoid 1
 consonantize
 chiefer
 cellulipetally
