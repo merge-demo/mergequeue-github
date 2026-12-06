@@ -7545,7 +7545,7 @@ forespake 1
 fallacious
 foreboder
 fuzils
-foretake
+foretake 1
 fructokinase
 funebrial
 formers
