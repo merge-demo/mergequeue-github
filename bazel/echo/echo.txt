@@ -9827,7 +9827,7 @@ eternise
 ethnolinguistic
 enamelware 1
 elenchtical 1
-exact
+exact 1
 estrich
 etagre
 expurgator
