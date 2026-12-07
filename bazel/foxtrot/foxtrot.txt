@@ -7438,7 +7438,7 @@ firstship
 forcibility
 forcibleness
 filosa
-furnacite
+furnacite 1
 francophone
 freckliest 1
 ferredoxin 1
