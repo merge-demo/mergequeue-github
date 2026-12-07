@@ -11504,7 +11504,7 @@ fluently
 fusariose
 fanfold
 forgettingly
-fusariosis
+fusariosis 1
 flypasts
 firebirds
 forethoughtless 1
