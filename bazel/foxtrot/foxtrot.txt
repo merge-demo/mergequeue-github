@@ -7442,7 +7442,7 @@ furnacite
 francophone
 freckliest 1
 ferredoxin 1
-foreguidance
+foreguidance 1
 firecrest
 finner
 freemen
