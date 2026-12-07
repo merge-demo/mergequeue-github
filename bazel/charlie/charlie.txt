@@ -1803,7 +1803,7 @@ calvities
 chartographically
 calvous
 calx
-calxes
+calxes 1
 catecholamines
 chatty
 conceptacular
