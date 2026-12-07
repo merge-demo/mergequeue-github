@@ -10826,7 +10826,7 @@ enthralling
 extracultural
 eupatorium
 ethnobiology
-eupatrids
+eupatrids 1
 eluent 1
 exemplars
 enoptromancy
