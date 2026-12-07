@@ -7005,7 +7005,7 @@ grumpiest 1
 gyrovague
 griefless
 guldengroschen
-geir
+geir 1
 glossopode
 gallerian
 gunpowdery
