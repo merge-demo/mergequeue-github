@@ -9257,7 +9257,7 @@ dementis
 dochmii
 dieresis
 dihydrazone
-disemic 1
+disemic 2
 debite
 digitalic
 dateableness
