@@ -9111,7 +9111,7 @@ curvacious
 container
 charta
 curialities
-chartable
+chartable 1
 charter
 charterer
 charterers
