@@ -10540,7 +10540,7 @@ antihypnotic
 ameliorativ 1
 amidoplast
 amidoplastid
-amidoxyl
+amidoxyl 1
 australopithecinae
 anagrammatize
 amids
