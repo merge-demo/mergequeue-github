@@ -16080,7 +16080,7 @@ aortectasia
 amphichromy
 adminiculum
 antiscale
-arteritis
+arteritis 1
 autocoenobium
 apocrita
 antischolasticism

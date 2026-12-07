@@ -4318,7 +4318,7 @@ forficulate 1
 freshest
 fease
 florescence
-forequarters
+forequarters 1
 fluyt
 factive
 fet
