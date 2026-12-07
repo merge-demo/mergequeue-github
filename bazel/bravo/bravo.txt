@@ -9456,7 +9456,7 @@ birma
 busted
 biggins
 blepharophryplasty
-banya
+banya 1
 bipunctal
 bores
 barbarian
