@@ -7777,7 +7777,7 @@ financial
 forejudging
 florentines 1
 funfairs
-feudalized
+feudalized 1
 fettucine
 foremother
 frithbot
