@@ -2749,7 +2749,7 @@ arrestant
 acrostolia
 amebian
 amnion
-artarin
+artarin 1
 acrobates
 amontillado
 acrobatical
