@@ -4670,7 +4670,7 @@ eustachian
 exinanite
 eristalis
 epidermophyton
-enchorial 1
+enchorial 2
 echinoderm
 exdelicto
 evolve
