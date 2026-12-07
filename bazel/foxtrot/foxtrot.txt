@@ -8574,7 +8574,7 @@ futurities
 fasciation
 ferules
 favourless 1
-foxhole
+foxhole 1
 fornication
 forest
 feigner
