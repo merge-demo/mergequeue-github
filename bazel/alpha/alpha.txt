@@ -967,7 +967,7 @@ ameland
 angoras
 abstainers
 abstaining 1
-abstains
+abstains 1
 antiserum
 assis
 atlantomastoid
