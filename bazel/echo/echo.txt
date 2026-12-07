@@ -48,7 +48,7 @@ earflap
 expender
 enzyms
 excites 1
-exciton
+exciton 1
 electroretinograph
 excursion
 escarped
