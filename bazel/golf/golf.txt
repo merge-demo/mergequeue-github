@@ -4435,7 +4435,7 @@ giglet
 goosishness
 gascoyne 1
 gynogenesis
-glidingly
+glidingly 1
 gonosomal
 gymnasiarchy
 giddy
