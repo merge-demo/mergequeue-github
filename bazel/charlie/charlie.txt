@@ -16975,7 +16975,7 @@ calcareoargillaceous
 clustering
 choultry
 clutch
-clutched
+clutched 1
 calves
 cosmopathic
 clutches
