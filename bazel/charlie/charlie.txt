@@ -17429,7 +17429,7 @@ contrude
 cobalticyanides 1
 caulker
 cobaltiferous
-cobaltine
+cobaltine 1
 counterclassification
 cobaltinitrite
 calimancos
