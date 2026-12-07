@@ -8483,7 +8483,7 @@ alkapton
 alkaptone
 ascent 1
 alkaptonuric
-alkarsin
+alkarsin 1
 ancipital
 annuisance
 alkatively
