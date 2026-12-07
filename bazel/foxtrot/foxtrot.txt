@@ -6723,7 +6723,7 @@ forelegs
 fogon
 fogproof
 frugally 1
-flaughter
+flaughter 1
 fellator
 frangulaceae 1
 filamentous
