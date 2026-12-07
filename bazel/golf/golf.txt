@@ -10322,7 +10322,7 @@ gigantostraca
 geographized
 gastroenterology
 gridder
-gloomed
+gloomed 1
 gul 1
 gaming
 gladiest
