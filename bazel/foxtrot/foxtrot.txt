@@ -2101,7 +2101,7 @@ facture
 finetop
 favorless
 frument
-fayence
+fayence 1
 fermentate 1
 fluming
 feminist
