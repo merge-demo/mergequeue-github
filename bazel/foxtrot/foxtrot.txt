@@ -3387,7 +3387,7 @@ feeless 1
 familistic
 foreyards
 fusilades 1
-fastigate
+fastigate 1
 fopling
 fossilification
 flappering
