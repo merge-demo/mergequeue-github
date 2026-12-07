@@ -360,7 +360,7 @@ gangrenous
 gunsmith
 goniometrical
 guyer
-galoped
+galoped 1
 galactosis
 grimsire
 gastrodynia
