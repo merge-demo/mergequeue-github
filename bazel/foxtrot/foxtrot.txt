@@ -8291,7 +8291,7 @@ forgiving
 flintify 1
 forgoer
 fidges
-forgoers
+forgoers 1
 fetas
 flasher
 fetishes
