@@ -10250,7 +10250,7 @@ caffling
 chicalote
 counterimitate
 campanulated
-columboid
+columboid 1
 clitoritis
 chicanery
 chicaneries
