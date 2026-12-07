@@ -1569,7 +1569,7 @@ farcelike
 frisca
 filariidae
 fissirostres
-facially
+facially 1
 farcetta
 fegary 1
 fooster
