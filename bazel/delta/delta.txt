@@ -10110,7 +10110,7 @@ deodar
 dynast
 deaminating
 disengage
-deliciae
+deliciae 1
 dieticians
 dutiable
 disamis
