@@ -3257,7 +3257,7 @@ forcene
 fireballs
 fictitiousness
 fistularioid
-fable
+fable 1
 fortieths
 ftnerr
 frizziest
