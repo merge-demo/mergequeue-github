@@ -17787,7 +17787,7 @@ domicilii
 duckery
 duckers
 duces 1
-disfigurements
+disfigurements 1
 deposita
 decurt
 ducky
