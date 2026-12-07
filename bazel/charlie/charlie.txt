@@ -9291,7 +9291,7 @@ chairmending
 confragose
 chatties
 chattiest
-chattiness 1
+chattiness 2
 colorably
 chromotherapy
 chalutz
