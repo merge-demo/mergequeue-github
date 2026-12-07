@@ -3158,7 +3158,7 @@ engrossing
 eloiner
 eloiners
 essentiate 1
-eburated
+eburated 1
 ethnarchs
 eskimoes
 euryphage
