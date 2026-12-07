@@ -22592,7 +22592,7 @@ avitic
 anorexies
 atemoya
 alintatao
-aten
+aten 1
 antiparticle
 atenism
 ates
