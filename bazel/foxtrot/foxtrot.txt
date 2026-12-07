@@ -4230,7 +4230,7 @@ fridge
 furtherly
 figurative
 fallotomy 1
-firelight
+firelight 1
 flab
 feistier
 felicide
