@@ -2051,7 +2051,7 @@ cropper
 capitalizer
 chicomecoatl
 cypresses
-cruelize 1
+cruelize 2
 colonial
 camoudie
 coburgess
