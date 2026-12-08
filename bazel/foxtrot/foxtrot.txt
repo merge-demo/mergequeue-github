@@ -2479,7 +2479,7 @@ fernandinite
 frecket
 foliously 1
 flabile
-filarious
+filarious 1
 foamlike
 fris
 fibrinoid
