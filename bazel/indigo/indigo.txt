@@ -11151,7 +11151,7 @@ isvspmx
 isvvb
 iswbt
 iswcmmzhuwiso
-isweolmt 1
+isweolmt 2
 iswgdnoqm
 iswglx
 iswid
