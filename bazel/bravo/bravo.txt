@@ -11832,7 +11832,7 @@ bodice
 brainwashers
 bogged
 brushlike
-bestowals
+bestowals 1
 bodicemaking
 bodied 1
 becrowding
