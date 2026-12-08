@@ -9682,7 +9682,7 @@ galapee
 guzzle
 graniform
 govt 1
-ghanaians
+ghanaians 1
 gypsophilous
 groundwood
 gidgea
