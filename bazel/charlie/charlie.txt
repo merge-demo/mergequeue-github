@@ -19080,7 +19080,7 @@ collimated
 collimates
 collimation
 collimator
-considered
+considered 1
 colline
 collections
 classicistic
