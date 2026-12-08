@@ -5120,7 +5120,7 @@ factitive
 fict
 furnishment
 furculae 1
-flashiest
+flashiest 1
 flashiness
 fermerer
 famulli
