@@ -14790,7 +14790,7 @@ amusee
 ammonitish
 achor
 antidromal 1
-anticensorious
+anticensorious 1
 anticensorship
 anticentralization
 automanual
