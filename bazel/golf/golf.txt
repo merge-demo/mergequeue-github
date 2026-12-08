@@ -5035,7 +5035,7 @@ garibaldi
 glider 1
 gonocheme
 genesiology
-garavance
+garavance 1
 glowed
 gelt
 geosynclinal
