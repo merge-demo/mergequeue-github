@@ -9775,7 +9775,7 @@ chelydre
 countenancing
 cyclonical
 crepance
-chelydroid
+chelydroid 1
 condignness
 chrematistics
 ceylon
