@@ -1947,7 +1947,7 @@ dwines
 downby
 dominoes 1
 disobeys
-dreader
+dreader 1
 depressant
 dobla
 deckload
