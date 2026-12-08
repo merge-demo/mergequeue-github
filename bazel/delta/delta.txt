@@ -16627,7 +16627,7 @@ dation
 denunciable
 dragoonage
 dragrope
-decades
+decades 1
 dexterousness 1
 debiteuse
 deathbeds
