@@ -8338,7 +8338,7 @@ exercised
 emulating
 eagling
 epitheme
-evangelise
+evangelise 1
 enscrolls
 eternizing
 eland
