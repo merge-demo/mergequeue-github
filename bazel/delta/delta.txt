@@ -7880,7 +7880,7 @@ desmocyte
 dispenser
 dihydrogen
 dewberries
-dewcap 1
+dewcap 2
 disbudder
 devocalised
 driveways
