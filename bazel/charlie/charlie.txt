@@ -11614,7 +11614,7 @@ cholelithic
 cholelithotomy
 chastising
 counterbore
-choriambuses
+choriambuses 1
 cholelithotrity
 crosscurrent 1
 coed
