@@ -19684,7 +19684,7 @@ alphyn
 aggregates
 aristocraticism
 araroba
-affabrous
+affabrous 1
 amanuensis
 aristocratism
 aristocrats 1
