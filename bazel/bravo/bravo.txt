@@ -1460,7 +1460,7 @@ balker
 bastardise
 balkiest
 byronize
-balkiness
+balkiness 1
 balking
 budgy
 backbiter
