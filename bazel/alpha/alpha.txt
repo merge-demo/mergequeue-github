@@ -20627,7 +20627,7 @@ assamese
 anapnograph
 arthrophlogosis 1
 abdaria
-appete
+appete 1
 abruptiones
 arthropodal
 ambustion
