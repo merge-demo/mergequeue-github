@@ -3743,7 +3743,7 @@ encumbers
 enfetter 1
 embrocates
 erythroid
-efflower
+efflower 1
 endiaper
 erugation
 electroendosmotic
