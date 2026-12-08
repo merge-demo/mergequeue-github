@@ -13064,7 +13064,7 @@ boehmenist
 boreen 1
 burdash
 boreiad
-bannister
+bannister 1
 bugseeds
 boodleism
 borel
