@@ -15327,7 +15327,7 @@ cappella
 clangour 1
 clangoured
 clangouring
-cakewalks
+cakewalks 1
 campings
 clangours
 clangs
