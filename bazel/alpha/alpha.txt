@@ -3829,7 +3829,7 @@ anchorwise
 acetonyl
 ametabole
 adieu
-attame
+attame 1
 altin
 adin
 araneose
