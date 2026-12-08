@@ -3777,7 +3777,7 @@ embulk 1
 evehood
 engulfing
 embull
-embush
+embush 1
 examinees
 edaciously
 embusk
