@@ -11157,7 +11157,7 @@ alkide
 addictive
 analgesis
 aromatizer
-adsorb
+adsorb 1
 amphiboles
 affliction
 axometric
