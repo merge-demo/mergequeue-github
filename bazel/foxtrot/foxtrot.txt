@@ -9936,7 +9936,7 @@ frigates
 flocculated
 flavin
 frightens 1
-fontes
+fontes 1
 frighting
 fumiduct
 floridness
