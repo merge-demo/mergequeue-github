@@ -2223,7 +2223,7 @@ goaves
 gemwork
 gastrolith
 gymnosperms
-galas 2
+galas 3
 gaster
 gastrocatarrhal
 goodbyes
