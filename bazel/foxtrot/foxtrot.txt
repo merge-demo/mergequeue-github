@@ -314,7 +314,7 @@ feints
 fag
 feint
 fostell
-finagles 1
+finagles 2
 fibrillated
 finochio
 flusker
