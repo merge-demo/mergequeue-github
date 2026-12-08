@@ -2835,7 +2835,7 @@ glace
 gentler
 guenon
 gutnish
-gingelly
+gingelly 1
 gilgulim
 glassite
 gifture
