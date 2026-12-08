@@ -6303,7 +6303,7 @@ exspoliation
 electroengrave
 embolectomies
 enrober 1
-enrive
+enrive 1
 enrockment
 eyeholes
 enroll 1
