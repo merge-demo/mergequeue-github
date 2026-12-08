@@ -20524,7 +20524,7 @@ compearant
 crimes
 compeering
 corinthianesque
-checkerspot
+checkerspot 1
 chromatophorous
 compellable
 cheirognomy
