@@ -1622,7 +1622,7 @@ gingili
 gleams
 gametogenesis 1
 gastralgy
-gaunted
+gaunted 1
 giblet
 gastralgia
 gastreas
