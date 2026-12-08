@@ -2968,7 +2968,7 @@ gibes
 geminorum
 gastroenterostomy
 geomant
-gasaliers
+gasaliers 1
 goluptious 1
 graben
 glutinousness
