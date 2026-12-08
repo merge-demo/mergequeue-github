@@ -22238,7 +22238,7 @@ antiquing
 accordionists 1
 astonishingly
 anaphia
-apologetic
+apologetic 1
 aspasia
 ariled
 aerier
