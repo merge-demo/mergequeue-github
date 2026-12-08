@@ -5681,7 +5681,7 @@ extinct
 essayist
 extraterrestrially
 eucalypts 1
-enfree
+enfree 1
 exordiums
 exposable
 eligibly
