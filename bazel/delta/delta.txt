@@ -744,7 +744,7 @@ drybrained
 dreaminess
 detachs
 dandify 1
-dimmit
+dimmit 1
 dispeopler
 denumerant
 douceness
