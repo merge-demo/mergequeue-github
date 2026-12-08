@@ -7593,7 +7593,7 @@ deuzan
 discernible
 drou
 doublewidth
-diddikai
+diddikai 1
 darking
 darwinistic 1
 deva
