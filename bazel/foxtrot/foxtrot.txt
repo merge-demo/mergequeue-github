@@ -1395,7 +1395,7 @@ fabronia
 fermatas
 frith 1
 figitidae
-freezer
+freezer 1
 fatnesses
 furaciousness
 fatshedera
