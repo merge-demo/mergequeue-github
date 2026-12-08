@@ -4442,7 +4442,7 @@ enthymeme
 e
 espacement
 ejaculation
-encaptive
+encaptive 1
 entomion
 exhilarative 1
 encarnalised
