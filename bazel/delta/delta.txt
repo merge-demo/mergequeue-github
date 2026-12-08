@@ -14574,7 +14574,7 @@ deuteromyosinose
 dispensing
 divorcee
 disembower
-dihedrals 1
+dihedrals 2
 delight
 dryfarm
 departmentization
