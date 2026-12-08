@@ -6385,7 +6385,7 @@ caustifying
 campfires 1
 casefies
 charioted
-chancre
+chancre 1
 cautelous
 camphoronic
 cautelously
