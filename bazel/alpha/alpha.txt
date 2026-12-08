@@ -5248,7 +5248,7 @@ advertisements 1
 affied
 abjured
 applaudingly 1
-affiliable
+affiliable 1
 airscape
 addio
 alpenhorn
