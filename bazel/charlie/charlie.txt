@@ -6571,7 +6571,7 @@ cazimi
 chamois
 crossability
 chondrofetal
-cazique
+cazique 1
 cyanhidrosis
 cb
 calamanco
