@@ -2038,7 +2038,7 @@ fourpounder
 ferngrower
 frontspiece
 feinter 2
-feudary
+feudary 1
 fundi
 facedown
 faucalize
