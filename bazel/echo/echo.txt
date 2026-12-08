@@ -670,7 +670,7 @@ equivocacy
 eclipses
 eudaemonistic
 ephraimitic 1
-entoparasitic
+entoparasitic 1
 epilogate
 eubasidii
 elmiest
