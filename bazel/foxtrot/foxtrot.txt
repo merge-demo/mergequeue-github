@@ -11729,7 +11729,7 @@ futurition
 fashionably 1
 fratority
 figurational
-futurologist
+futurologist 1
 fluorinations
 funebrous
 futurologists 1
