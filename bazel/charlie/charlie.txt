@@ -427,7 +427,7 @@ cacothansia
 cacotheline
 cacothymia
 catonism
-cacotype
+cacotype 1
 cacotopia
 cacotrophia
 coombs
