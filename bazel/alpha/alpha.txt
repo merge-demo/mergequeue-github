@@ -19613,7 +19613,7 @@ anaxagorean
 afghanis
 alchemilla
 ariels
-acoupa
+acoupa 1
 aminoguanidine
 antireformist
 adversariness
