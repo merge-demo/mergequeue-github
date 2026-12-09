@@ -6224,7 +6224,7 @@ beakful
 benne 1
 bennes
 beveling
-bungalow
+bungalow 1
 bennets
 bootlace 1
 bookism
