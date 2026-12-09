@@ -21653,7 +21653,7 @@ assays
 assam
 assamites
 acetamide
-atrophiated
+atrophiated 1
 amblyopsidae 1
 assart
 antistriker
