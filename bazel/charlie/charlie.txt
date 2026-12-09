@@ -23913,7 +23913,7 @@ contusive
 conns
 cicadellidae 1
 conf
-chaffing
+chaffing 1
 clysmic
 conubium
 comminuate 1
