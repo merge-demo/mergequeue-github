@@ -18429,7 +18429,7 @@ cognoscente
 cognoscing
 cognoscitive
 cognovit
-coude
+coude 1
 cognovits
 craftier
 chondromata
