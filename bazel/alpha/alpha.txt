@@ -15482,7 +15482,7 @@ antimetropia
 antimetropic
 antimycotic
 argyric
-achage
+achage 1
 alphatoluic
 antimilitary
 amoralism
