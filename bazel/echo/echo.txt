@@ -6138,7 +6138,7 @@ erminites
 extremum
 elaterometer
 elephantiases 1
-embelia
+embelia 1
 ereptic
 espringal
 enfacement
