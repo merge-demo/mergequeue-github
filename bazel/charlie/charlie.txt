@@ -4290,7 +4290,7 @@ cottages
 carfare
 carfares
 carfloat
-coater
+coater 1
 carfuffle
 capiteaux
 camauros
