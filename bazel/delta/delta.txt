@@ -4654,7 +4654,7 @@ diploglossate
 delineable
 drysalter
 dislodging 1
-decem
+decem 1
 dualisms
 deliming
 demiss
