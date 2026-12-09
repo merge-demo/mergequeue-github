@@ -2251,7 +2251,7 @@ fencelessness
 forkiest
 fengite
 fanout
-frolics
+frolics 1
 filigerous
 fayalite 1
 funnymen
