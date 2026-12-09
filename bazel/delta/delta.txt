@@ -13277,7 +13277,7 @@ dinomys
 dogfish
 dustin
 demersed 1
-dimities
+dimities 1
 delegalized
 drumbeats
 distillates
