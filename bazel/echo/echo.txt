@@ -4400,7 +4400,7 @@ engagers
 excretes
 embryons 1
 evacuates
-enations
+enations 1
 euripos
 enbrave
 eggheadedness
