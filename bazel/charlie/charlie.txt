@@ -24020,7 +24020,7 @@ conventionalizes 1
 conventionally
 conventionary
 conventioneers
-countercoup
+countercoup 1
 conventioner
 chainplate
 conventionize
