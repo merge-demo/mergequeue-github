@@ -6297,7 +6297,7 @@ agraphia
 anuran 1
 agraphic
 arcato
-aratory
+aratory 1
 acrocyanosis
 aylet
 ashur
