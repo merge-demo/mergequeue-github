@@ -8677,7 +8677,7 @@ floured
 ferroprint 1
 forth
 freesia
-flatfooted
+flatfooted 1
 flaunters 1
 fryers
 funiculate
