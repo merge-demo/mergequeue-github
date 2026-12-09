@@ -18390,7 +18390,7 @@ concomitate
 cognisant
 cognises 1
 coarct
-countergambit
+countergambit 1
 cognised
 creepy
 chatchkas
