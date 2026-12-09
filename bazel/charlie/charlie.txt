@@ -23034,7 +23034,7 @@ clinograph
 collapsibility
 conscriptive
 cutty 1
-consonate
+consonate 1
 consonous
 coemption
 callused
