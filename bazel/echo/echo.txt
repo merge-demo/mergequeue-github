@@ -13872,7 +13872,7 @@ expo
 etamine
 exosmosis
 emollient 1
-endolymphangial
+endolymphangial 1
 extradited
 extradomestic
 ecchymoma 1
