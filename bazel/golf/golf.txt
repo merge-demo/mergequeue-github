@@ -4991,7 +4991,7 @@ glandered
 global
 genially
 gangliest 1
-gateage
+gateage 1
 graunt
 grouselike
 gauging
