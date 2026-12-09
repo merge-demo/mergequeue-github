@@ -8642,7 +8642,7 @@ boiko
 barbecues 1
 bilos
 biloxi
-barbells
+barbells 1
 bestream
 bitterish
 benshea
