@@ -4212,7 +4212,7 @@ fetus
 fructose 1
 fadding
 fibrospongiae
-fruitlessness 1
+fruitlessness 2
 finialed
 fragmentally
 flagrant
