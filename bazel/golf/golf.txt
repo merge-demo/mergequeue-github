@@ -1623,7 +1623,7 @@ gleams
 gametogenesis 1
 gastralgy
 gaunted
-giblet
+giblet 1
 gastralgia
 gastreas
 glaucosuria
