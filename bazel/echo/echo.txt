@@ -1517,7 +1517,7 @@ egad
 elderlies
 encyclopediac 1
 entomophilous
-egalitarians
+egalitarians 1
 evected
 egality
 examens
