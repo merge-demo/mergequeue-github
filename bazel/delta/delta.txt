@@ -8172,7 +8172,7 @@ dicranum 1
 diacid
 detachment
 duellists
-duple
+duple 1
 deprecate
 diacipiperazine
 disload
