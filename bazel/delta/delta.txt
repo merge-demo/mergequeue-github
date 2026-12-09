@@ -3500,7 +3500,7 @@ deforced
 depressors 1
 deforces
 dimittis
-deforciant
+deforciant 1
 detention
 dislikers
 demasculinizing
