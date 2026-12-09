@@ -8008,7 +8008,7 @@ feuter
 farfugium 1
 fletton
 fissipedia
-foredeep
+foredeep 1
 forespecified
 fll
 forespencer
