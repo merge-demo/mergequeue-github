@@ -9650,7 +9650,7 @@ aition 1
 aluminose
 aluminothermy
 acrotarsial
-austerity
+austerity 1
 aluminums
 altruist
 alumish
