@@ -8939,7 +8939,7 @@ faultfinder
 funambulist
 fuddling 1
 flaggiest
-frustule
+frustule 1
 footsoreness
 fanmaking
 fourre
