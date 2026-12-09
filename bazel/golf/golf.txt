@@ -4283,7 +4283,7 @@ gantleting 1
 gramophones
 gusto
 garnishing
-guncotton
+guncotton 1
 gantang 1
 gruelled
 ghalva
