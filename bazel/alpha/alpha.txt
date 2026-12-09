@@ -4341,7 +4341,7 @@ awa
 anthropophagit
 asprawl 1
 agazed
-aktiebolag
+aktiebolag 1
 antickt
 aterian
 atelectasis
