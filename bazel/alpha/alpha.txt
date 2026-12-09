@@ -18752,7 +18752,7 @@ annulose 1
 archean
 archearl
 andrew
-archebanc
+archebanc 1
 archebancs
 alkine
 amylocoagulase

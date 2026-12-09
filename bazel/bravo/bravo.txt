@@ -2641,7 +2641,7 @@ bescour
 befriend
 backstretches
 bogyisms
-barbitals
+barbitals 1
 blousons
 bodicemaker 1
 barlafummil
