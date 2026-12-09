@@ -6666,7 +6666,7 @@ endermically
 enuring
 exhedrae
 enterology 1
-epactal
+epactal 1
 enterologic
 epanastrophe
 exhaled
