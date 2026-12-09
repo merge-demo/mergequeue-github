@@ -6682,7 +6682,7 @@ enculturative
 epibatus
 eyas
 extraduction 1
-enthalpies
+enthalpies 1
 excusers
 enarthrodial
 enterorrhagia
