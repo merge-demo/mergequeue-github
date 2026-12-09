@@ -8516,7 +8516,7 @@ alkylbenzenesulfonates
 alkylic
 antiphonetic
 alkylidene
-afterburners
+afterburners 1
 autocoids
 astronautics
 actinotrocha
