@@ -19855,7 +19855,7 @@ agnoetism
 agnoetae 1
 attributives
 abhenries
-armiger
+armiger 1
 aweto
 armigeros
 armigerous
