@@ -1622,7 +1622,7 @@ arricci
 accrescendo
 accretal
 accretions 1
-awag
+awag 1
 according
 assapanic
 amphoricity
