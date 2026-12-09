@@ -14394,7 +14394,7 @@ dolicholus
 divaricator 1
 divast
 doubtable
-divebomb
+divebomb 1
 dogmatists 1
 divellent
 downstage
