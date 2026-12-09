@@ -1389,7 +1389,7 @@ california
 californian
 chinos
 chutneys
-chantages
+chantages 1
 caliga
 caligate
 caligation
