@@ -11062,7 +11062,7 @@ frontality
 funambuloes
 filled
 fixups
-functionated
+functionated 1
 fogbow
 fructed 1
 frowner
