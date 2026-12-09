@@ -6326,7 +6326,7 @@ enharmonically
 earnful
 emodin
 embrocation
-ejusd
+ejusd 1
 enrolls 1
 eumycetes
 equijacent
