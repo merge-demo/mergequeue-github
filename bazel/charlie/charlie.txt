@@ -26336,7 +26336,7 @@ coccygomorphic 1
 cystin
 costumer
 costumers
-costumes
+costumes 1
 costumic
 cabstand
 costumiere
