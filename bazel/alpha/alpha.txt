@@ -17810,7 +17810,7 @@ aegialitis
 attacapan
 appose
 appeasable 1
-amplex
+amplex 1
 alex
 alisphenoid
 amphiarthrosis
