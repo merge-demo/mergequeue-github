@@ -6974,7 +6974,7 @@ ectotrophi
 enscene
 empusa
 expressed 1
-etherializing
+etherializing 1
 echinodermata
 eugenesic
 electrophototherapy
