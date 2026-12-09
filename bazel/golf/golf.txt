@@ -5878,7 +5878,7 @@ graphometrist 1
 ganglionary
 gallywasp
 gyle
-glucosaemia
+glucosaemia 1
 glucinium
 genteelest 1
 gadder
