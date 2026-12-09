@@ -8487,7 +8487,7 @@ glands
 golfing
 graveclod
 genl 1
-gibaro
+gibaro 1
 gibblegabbler
 graffias
 garum
