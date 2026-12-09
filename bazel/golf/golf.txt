@@ -8421,7 +8421,7 @@ gavottes
 gawked
 grumphy
 greenbacker
-gauntree
+gauntree 1
 gratifiable
 guaco 1
 gelsemium
