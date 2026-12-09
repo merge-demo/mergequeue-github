@@ -8512,7 +8512,7 @@ champions
 cytotaxonomic
 championships
 champleve
-chiselled
+chiselled 1
 chams
 compositionally
 congealedness
