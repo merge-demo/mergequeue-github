@@ -4486,7 +4486,7 @@ demicanon
 dishling
 dauntlessly
 disjointedly 1
-duomachy
+duomachy 1
 devalorize
 developmentist
 dysphoric
