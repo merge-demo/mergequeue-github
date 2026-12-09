@@ -9551,7 +9551,7 @@ checkrowing
 consummatively
 checkrows
 computational
-chapatty
+chapatty 1
 checkstring 1
 cuissen
 checksum
