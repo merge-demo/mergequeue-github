@@ -6368,7 +6368,7 @@ enshade
 enshawl
 espace
 ensheathe
-excitomotion 1
+excitomotion 2
 eburna 1
 ensheathing 1
 eruditely
