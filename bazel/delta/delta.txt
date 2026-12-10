@@ -14449,7 +14449,7 @@ diverticle
 daibutsu
 disguisedness
 disruptment
-diverticulitis 1
+diverticulitis 2
 diverticulosis 1
 dacyorrhea
 decarbonizer
