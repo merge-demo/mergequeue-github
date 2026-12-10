@@ -9745,7 +9745,7 @@ foredays
 fabrics
 figurability 1
 factored
-fridges
+fridges 1
 frequenters 1
 ferijee
 frequentest
