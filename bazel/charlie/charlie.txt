@@ -1043,7 +1043,7 @@ calcanea
 chimpanzee
 calcanean
 calcaneoastragaloid
-calcaneoplantar 1
+calcaneoplantar 2
 countersale
 calcaneoscaphoid
 calcaneum
