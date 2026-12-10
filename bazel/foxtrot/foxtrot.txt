@@ -656,7 +656,7 @@ farnesol
 fluotitanic 1
 fames
 fuddled
-fichu
+fichu 1
 finessing
 forerib
 frissons
