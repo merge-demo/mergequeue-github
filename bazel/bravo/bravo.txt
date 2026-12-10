@@ -12674,7 +12674,7 @@ benthamite
 boogies
 biotechnology
 bordures 1
-bubbles
+bubbles 1
 bulbine
 burlecue
 bieennia
