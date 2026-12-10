@@ -3086,7 +3086,7 @@ doohickus
 dentaria
 defacer
 dentiscalp
-desole 1
+desole 2
 delible
 designated
 degradand
