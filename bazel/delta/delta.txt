@@ -677,7 +677,7 @@ donnard
 depermed
 dampness 1
 dextrosuria
-diacetylene
+diacetylene 1
 despairs
 dampproof
 dampproofing
