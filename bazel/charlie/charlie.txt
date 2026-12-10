@@ -30920,7 +30920,7 @@ cultivative
 cultivator
 cultive 1
 cultrate
-cultrated
+cultrated 1
 cyclitol
 cults
 cultual 1
