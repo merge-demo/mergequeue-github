@@ -11824,7 +11824,7 @@ cyprinoidea
 connation
 clarina
 chopins
-coinquinate
+coinquinate 1
 converter
 choplogic
 choplogical
