@@ -8586,7 +8586,7 @@ eyebar
 endemial
 electrotherapeutic
 encompassing 1
-epigrammatism
+epigrammatism 1
 egall
 ergatomorph
 equidimensional
