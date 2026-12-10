@@ -12372,7 +12372,7 @@ exhalents
 etude
 entermise
 exhales
-elihu
+elihu 1
 elfins 1
 erythrocatalysis
 elderbrotherhood
