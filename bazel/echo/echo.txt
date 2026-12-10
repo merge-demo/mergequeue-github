@@ -6305,7 +6305,7 @@ embolectomies
 enrober 1
 enrive
 enrockment
-eyeholes
+eyeholes 1
 enroll 1
 enrollee
 extraorbitally
