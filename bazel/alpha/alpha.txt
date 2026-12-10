@@ -17813,7 +17813,7 @@ appeasable 1
 amplex
 alex
 alisphenoid
-amphiarthrosis
+amphiarthrosis 1
 asterales
 archiblast
 astraeidae
