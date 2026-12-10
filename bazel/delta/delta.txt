@@ -5717,7 +5717,7 @@ deploy
 desipramine
 despotic
 deltoids
-disusance
+disusance 1
 dispansive 1
 dermoossification
 dictyoid 1
