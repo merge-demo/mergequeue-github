@@ -5474,7 +5474,7 @@ deorganize
 deregister
 disenablement
 deorsum
-deossification 1
+deossification 2
 deuterostomatous
 dissipates
 dyakisdodecahedron
