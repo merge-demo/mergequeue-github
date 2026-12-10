@@ -6175,7 +6175,7 @@ future
 funnyman 1
 factoress
 fluohydric
-furnacemen 1
+furnacemen 2
 flowerwork
 flowing
 finnicking
