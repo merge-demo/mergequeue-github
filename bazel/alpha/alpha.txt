@@ -13012,7 +13012,7 @@ ataraxics
 anhalonin
 anhalonine
 antioptimistic
-anhalouidine
+anhalouidine 1
 antisimoniacal
 annihilable 1
 anharmonic
