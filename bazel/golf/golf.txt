@@ -5884,7 +5884,7 @@ genteelest 1
 gadder
 guadalcazarite
 goldfinch
-glycosidase
+glycosidase 1
 gawney
 gipsyweed
 glucoses
