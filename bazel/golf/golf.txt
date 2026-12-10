@@ -10740,7 +10740,7 @@ gnomonological
 galloot
 garnish
 gournard 1
-gagers
+gagers 1
 groggy
 gustiest
 geocentrically
