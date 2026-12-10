@@ -7487,7 +7487,7 @@ gonad
 gamesmanship
 gymnotidae 1
 gordon
-gerful
+gerful 1
 globulousness
 geostrategic
 gaet
