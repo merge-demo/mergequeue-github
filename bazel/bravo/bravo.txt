@@ -3220,7 +3220,7 @@ bonnyvis
 bathtub
 blatters
 barkpeel 1
-biltong
+biltong 1
 basigynium
 basilarchia
 beware
