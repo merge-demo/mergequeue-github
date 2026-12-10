@@ -17102,7 +17102,7 @@ dehydrated
 duller 1
 disgown
 debouching
-divestiture
+divestiture 1
 drawknot
 defectiveness
 deceleron
