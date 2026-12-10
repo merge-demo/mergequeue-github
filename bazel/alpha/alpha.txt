@@ -10068,7 +10068,7 @@ apanteles
 ambleocarpus
 anthropomorphitical
 ambler
-awakes
+awakes 1
 appulsive
 axmen
 antiformant
