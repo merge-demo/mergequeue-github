@@ -11881,7 +11881,7 @@ emptying
 excellence 1
 enomoty
 engorges
-excels
+excels 1
 eosophobia
 eternizes
 encounter
