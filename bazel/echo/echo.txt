@@ -10960,7 +10960,7 @@ esopus
 envoy
 eggy
 eupotamic
-encoignure 1
+encoignure 2
 esparcet
 equivocalness
 echiurid
