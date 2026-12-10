@@ -339,7 +339,7 @@ encephalograph
 estops
 eastre
 extents
-enturret
+enturret 1
 empresse 1
 embleming
 epirogenic
