@@ -19890,7 +19890,7 @@ caudillo
 comiferous
 cominformist
 cominformists
-confederal
+confederal 1
 coming
 conched
 comings
