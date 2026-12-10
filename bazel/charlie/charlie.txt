@@ -19509,7 +19509,7 @@ colpoptosis
 colporrhagia
 colporrhaphy
 camoufleurs
-colporrhexis
+colporrhexis 1
 colportage
 colporter
 colporteurs
