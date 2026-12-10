@@ -28113,7 +28113,7 @@ caput
 craniniums
 craniocele
 cachetic 1
-cordial
+cordial 1
 caunus
 craniocerebral
 calligraphist
