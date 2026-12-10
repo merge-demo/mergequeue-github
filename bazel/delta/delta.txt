@@ -2057,7 +2057,7 @@ downhanging
 decay
 dadding
 dramas
-dessiatine
+dessiatine 1
 disagreeability
 dreidls
 delictum
