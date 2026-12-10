@@ -10713,7 +10713,7 @@ frumpishly
 fanciness
 foreyear
 follyer
-fructified
+fructified 1
 fascistize
 filagree
 fringelike 1
