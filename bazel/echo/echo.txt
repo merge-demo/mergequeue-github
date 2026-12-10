@@ -10671,7 +10671,7 @@ excrements
 ecrasite
 expeditate
 entwine
-excitory
+excitory 1
 endocytosis
 estragon
 easternism
