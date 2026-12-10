@@ -52,7 +52,7 @@ cabane
 coreign
 cabaret
 cabasa
-corder
+corder 1
 cabbage
 chuffily
 commends
