@@ -6431,7 +6431,7 @@ cautiously
 cannoneers
 cloister 1
 cav
-corah
+corah 1
 curvinervate
 cavayard
 cavalcaded
