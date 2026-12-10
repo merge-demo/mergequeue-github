@@ -6377,7 +6377,7 @@ fudgy
 fluorenes 1
 fluctuability
 ferriage
-foveolar
+foveolar 1
 fixup
 fluvio
 fluoresceine
