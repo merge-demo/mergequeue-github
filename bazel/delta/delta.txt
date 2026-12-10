@@ -1206,7 +1206,7 @@ doormat
 demibrassart
 devilhood
 datana 1
-discounting
+discounting 1
 denasalizing
 disordination
 datapac
