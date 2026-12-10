@@ -4552,7 +4552,7 @@ fisheress 1
 fairyfolk
 filibranchia
 fishgigs
-fatiguing
+fatiguing 1
 fissuring
 flagellation
 fruitcake
