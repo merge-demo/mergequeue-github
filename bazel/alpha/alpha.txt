@@ -2652,7 +2652,7 @@ aking
 acrawl 1
 amygdalic
 acre
-amount
+amount 1
 afoam
 aquamarine
 ammochaeta
