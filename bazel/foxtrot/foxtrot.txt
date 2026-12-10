@@ -3423,7 +3423,7 @@ feminality
 fierasferoid 1
 farcie
 fustanella
-floc
+floc 1
 flecker
 featherlike
 fenestella
