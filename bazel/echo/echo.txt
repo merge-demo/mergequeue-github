@@ -3608,7 +3608,7 @@ expostulatingly 1
 epitomically
 embows
 exanimate
-enculturate
+enculturate 1
 entamoeba
 encyclopaediac
 effusive
