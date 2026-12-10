@@ -1263,7 +1263,7 @@ emperors
 enrobe 1
 ecclesiarch
 eversive
-eking
+eking 1
 electrocystoscope
 equalness 1
 eclated
