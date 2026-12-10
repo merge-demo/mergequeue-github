@@ -2099,7 +2099,7 @@ emu
 endamoebae
 eldfather 1
 eggberry
-ethmoturbinal
+ethmoturbinal 1
 extrovertedness
 extirpateo
 expropriatory 1
