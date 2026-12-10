@@ -9660,7 +9660,7 @@ diiodoform
 debiting
 debauching
 dipteron
-dimidiating
+dimidiating 1
 drinkables 1
 daidling
 diipenates
