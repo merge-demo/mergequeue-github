@@ -10000,7 +10000,7 @@ buffos
 bivoluminous
 bivouaced
 bivouacked
-balaphon
+balaphon 1
 bodes
 bouilli
 byway
