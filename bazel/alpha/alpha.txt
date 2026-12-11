@@ -19595,7 +19595,7 @@ anhydraemic
 antitheses
 arybballi
 archichlamydeous
-adhesions
+adhesions 1
 astringing
 apostolical
 ambages
