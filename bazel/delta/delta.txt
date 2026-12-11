@@ -16354,7 +16354,7 @@ disappendancy 1
 desmognathism
 devout
 douras
-dispersal
+dispersal 1
 derelictions
 drainable
 downstate
