@@ -8301,7 +8301,7 @@ gibers
 gambits
 graspingly 1
 gutturalise
-gleets
+gleets 1
 genian
 grandee 1
 ginglymi
