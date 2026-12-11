@@ -1321,7 +1321,7 @@ catalects
 caliburn
 crewless
 cravatted
-crab
+crab 1
 costliest
 contrist
 cesarolite
