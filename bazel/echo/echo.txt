@@ -8044,7 +8044,7 @@ epibasal 1
 ergs
 expilate
 ejections
-eggar
+eggar 1
 ease
 entoconid
 enstatitic
