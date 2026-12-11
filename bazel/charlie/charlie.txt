@@ -28396,7 +28396,7 @@ crazyweed
 crc
 canzo 1
 crcao
-chromosome
+chromosome 1
 crche
 chorioidoretinitis
 cenchrus
