@@ -18307,7 +18307,7 @@ buttonball
 basaltoid 1
 buttonbush
 bivalve
-buttoner
+buttoner 1
 buttoners
 bedel
 bilirubinemia
