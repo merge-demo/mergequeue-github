@@ -14709,7 +14709,7 @@ diphylleia
 dotlike
 discarnation 1
 difflation
-diaristic
+diaristic 1
 discommission
 dibrach
 despumate
