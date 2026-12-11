@@ -4245,7 +4245,7 @@ gynandria
 gladiators
 grovelling 1
 gumptionless
-gloats
+gloats 1
 gunsling
 gasteralgia
 garrisoning
