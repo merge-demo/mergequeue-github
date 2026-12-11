@@ -30409,7 +30409,7 @@ crusty
 crustier
 centaurial
 cosignificative
-crustific
+crustific 1
 crustily
 crustose
 choloid
