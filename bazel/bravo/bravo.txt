@@ -9293,7 +9293,7 @@ barringtonia
 ballcarrier
 biquintile
 boles
-bastaard
+bastaard 1
 biracial
 bavenite
 bahaullah
