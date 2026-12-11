@@ -6457,7 +6457,7 @@ aguirage 1
 aguise
 antimeter
 axanthopsia 1
-antignostical
+antignostical 1
 ameliorant
 auxanology
 aphroditic
