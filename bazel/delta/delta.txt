@@ -12252,7 +12252,7 @@ dossiere
 demoniacism
 drubbing
 desegregate 1
-dysadaptation
+dysadaptation 1
 demoralizing
 dispeoplement
 deking
