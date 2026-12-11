@@ -10572,7 +10572,7 @@ grasset
 gunmetal
 grecoue
 giftedly
-gurmukhi 1
+gurmukhi 2
 goffering
 gneissitic
 gatewoman
