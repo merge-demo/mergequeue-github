@@ -1616,7 +1616,7 @@ disomic
 dealate
 drupelet
 daks
-doe
+doe 1
 dinginess
 doweled
 diadrome
