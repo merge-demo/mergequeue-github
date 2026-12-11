@@ -833,7 +833,7 @@ ambisinistrous 1
 absampere
 alalunga
 ashangos
-awanting
+awanting 1
 ambiguities
 agaves
 araeotic
