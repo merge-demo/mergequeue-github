@@ -20038,7 +20038,7 @@ chamosite
 commensurability
 commensurable 1
 cajoled
-commensurably
+commensurably 1
 commensurate
 commensurateness
 curatorial
