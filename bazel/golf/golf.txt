@@ -2442,7 +2442,7 @@ glutch
 grandpas
 gemmologists
 gekkones
-gimels 1
+gimels 2
 grillage
 gemmulation 1
 graniferous
