@@ -2426,7 +2426,7 @@ guiac
 gummose
 gratification
 guardship
-gemmological 2
+gemmological 3
 gemmologist
 goalkeeping
 grocers
