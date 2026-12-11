@@ -20183,7 +20183,7 @@ assiduously
 arrearage
 aromaticity
 arterious
-alphabetise
+alphabetise 1
 aphanesite
 argentometric
 arrenotoky
