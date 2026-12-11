@@ -23571,7 +23571,7 @@ catholicising
 caughnawaga
 chaffweed
 continuation
-continuatively
+continuatively 1
 continuativeness
 continuator
 cathodical
