@@ -17317,7 +17317,7 @@ apostatise
 appendicectasis
 abthain
 arguers
-atroce
+atroce 1
 astomatal
 apostatism
 agathaea
