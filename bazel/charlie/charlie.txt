@@ -18557,7 +18557,7 @@ coiffures
 coiffuring
 coifing
 coeducate 1
-conner
+conner 1
 catheptic
 canonists
 coigne
