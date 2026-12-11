@@ -5621,7 +5621,7 @@ gondolet
 gymnasium 1
 golfers
 glossocomium
-gruelingly
+gruelingly 1
 guidebook
 gruidae
 gallicanism
