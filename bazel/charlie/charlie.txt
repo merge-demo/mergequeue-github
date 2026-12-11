@@ -23734,7 +23734,7 @@ carbonometry
 contraplex 1
 contrapolarization
 cytopenia
-chuffy
+chuffy 1
 contrapose
 contraposed
 clinospore
