@@ -29416,7 +29416,7 @@ crisic
 crispated 1
 crispbread
 circassian
-crispens
+crispens 1
 crispers
 craaled 1
 chromatogram
