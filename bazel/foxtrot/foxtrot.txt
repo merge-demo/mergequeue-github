@@ -61,7 +61,7 @@ forebless
 foresight 1
 friskily
 faster
-fibrolite
+fibrolite 1
 fconv
 fabulously
 facebar
