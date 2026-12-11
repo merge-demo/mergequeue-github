@@ -4532,7 +4532,7 @@ carnaptious
 congratulate
 carnaria
 carnassial
-carnate
+carnate 1
 corupay
 cordialize
 carnation
