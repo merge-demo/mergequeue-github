@@ -13864,7 +13864,7 @@ affix
 anour
 asher
 anovulant
-anovulatory 1
+anovulatory 2
 anoxemias
 ashrams
 allophane
