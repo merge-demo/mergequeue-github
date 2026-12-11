@@ -117,7 +117,7 @@ goatfish 1
 gadroon
 giher 1
 ginete
-gastly
+gastly 1
 gastrostomy
 gazogene
 gypsyhood
