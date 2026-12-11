@@ -17783,7 +17783,7 @@ cardialgic
 coddy
 coddle
 coddler
-calculous
+calculous 1
 coddlers
 coddles
 codebooks
