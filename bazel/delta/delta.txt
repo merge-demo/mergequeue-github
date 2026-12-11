@@ -10414,7 +10414,7 @@ dioxindole
 decoyers
 dipartite 1
 dipartition
-dominicks
+dominicks 1
 dekkos
 demersion
 dictyostelic
