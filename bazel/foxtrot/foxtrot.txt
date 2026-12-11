@@ -4964,7 +4964,7 @@ frets
 farmhold
 flamers
 fictionist
-foxing
+foxing 1
 flamy 1
 fan 1
 facepiece
