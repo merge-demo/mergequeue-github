@@ -12030,7 +12030,7 @@ enforceability
 enamelled
 epidialogue
 exclusivistic 1
-exclusivity
+exclusivity 1
 effluents
 excogitated
 emigrator
