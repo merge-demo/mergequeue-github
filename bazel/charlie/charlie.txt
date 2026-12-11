@@ -7827,7 +7827,7 @@ cervicispinal
 cervicitis
 cervicoauricular
 chippable
-cervicobasilar
+cervicobasilar 1
 cervicobregmatic
 cobitis
 cervicobuccal
