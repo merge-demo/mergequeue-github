@@ -3269,7 +3269,7 @@ ecumenicize
 eluvies
 euphonize 1
 ethopoeia
-ellwand
+ellwand 1
 ermitophobia
 empathizes
 empiriological
