@@ -4606,7 +4606,7 @@ girlery 1
 girlishly
 glink 1
 giornata
-guarantees
+guarantees 1
 glycerizin
 griotte
 gufought
