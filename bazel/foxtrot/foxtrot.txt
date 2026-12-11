@@ -11288,7 +11288,7 @@ footwear
 farcing
 fourfold 1
 folletti
-falun
+falun 1
 fully 1
 formularized
 finnoc
