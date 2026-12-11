@@ -8693,7 +8693,7 @@ desalinizing
 dichastasis
 deathrate 1
 depolarizing 1
-diethylethanolamine
+diethylethanolamine 1
 diastereoisomerism
 dodges
 druid
