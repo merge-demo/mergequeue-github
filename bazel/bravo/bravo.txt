@@ -10562,7 +10562,7 @@ baptisteries 1
 bullheaded
 blatiform
 biotelemetric
-biffies
+biffies 1
 blats
 butyrone
 blatta
