@@ -11604,7 +11604,7 @@ evolver 1
 equiponderating
 ectolecithal
 evonymuses
-electroencephalographically
+electroencephalographically 1
 end
 evulsions
 ewery
