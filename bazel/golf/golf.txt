@@ -1100,7 +1100,7 @@ giroflore
 groat
 grooviness
 grannies 1
-gonangium
+gonangium 1
 gregorianize
 ganja
 generatively
