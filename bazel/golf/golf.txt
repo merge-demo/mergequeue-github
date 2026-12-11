@@ -4801,7 +4801,7 @@ gyniatrics
 grandiloquent
 gravedo
 glorifies
-gibbosity
+gibbosity 1
 governorship 1
 galgal
 gweducks
