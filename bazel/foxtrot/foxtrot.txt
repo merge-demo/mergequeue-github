@@ -4004,7 +4004,7 @@ formability
 flukewort
 forechoose
 furcula
-forestalled 1
+forestalled 2
 friese
 flattish
 forfeited
