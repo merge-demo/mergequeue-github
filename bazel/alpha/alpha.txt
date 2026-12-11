@@ -24648,7 +24648,7 @@ avenage
 acreable
 avenant
 avenary
-avenge
+avenge 1
 abnegated
 actinomycin
 absurdness
