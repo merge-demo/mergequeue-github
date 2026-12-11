@@ -3138,7 +3138,7 @@ glucina
 geopotential
 gelosin 1
 grassplot
-georgemas
+georgemas 1
 germanite
 gurgles
 georgics
