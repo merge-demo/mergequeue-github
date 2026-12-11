@@ -1609,7 +1609,7 @@ eumenorrhea
 ephorship 1
 evolutility
 epibiotic
-embroilment
+embroilment 1
 egotistic
 exscind
 elutriator
