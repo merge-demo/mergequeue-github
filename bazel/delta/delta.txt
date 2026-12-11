@@ -16937,7 +16937,7 @@ dermatograph
 denaturize
 doorways
 drearihead
-depositories
+depositories 1
 dartles 1
 duledge
 diminuendoed
