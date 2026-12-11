@@ -5766,7 +5766,7 @@ chapatti
 cottony
 concinnating
 catechin
-catechisable
+catechisable 1
 citharoedic
 catechised
 criminalistician
