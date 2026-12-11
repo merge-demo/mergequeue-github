@@ -24336,7 +24336,7 @@ coconstituent
 cookout
 craniophore
 conjury
-cookroom
+cookroom 1
 coral 1
 concentrate
 caverning
