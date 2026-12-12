@@ -9973,7 +9973,7 @@ calcimine
 cherenkov
 cherimoyer
 cump
-cherish
+cherish 1
 chordeiles 1
 crawfishes
 counteractant
