@@ -1209,7 +1209,7 @@ fash
 friborgh 1
 fasherie
 fusilier
-foolishness
+foolishness 1
 fashing
 fleeted
 fritt
