@@ -5370,7 +5370,7 @@ castellanies
 castellano
 castellans
 cinerararia 1
-chaufer
+chaufer 1
 castellate
 castellation
 castellatus
