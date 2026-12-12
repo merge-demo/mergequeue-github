@@ -6683,7 +6683,7 @@ epibatus
 eyas
 extraduction 1
 enthalpies
-excusers
+excusers 1
 enarthrodial
 enterorrhagia
 enterorrhaphy
