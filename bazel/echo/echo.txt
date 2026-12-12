@@ -9264,7 +9264,7 @@ elite
 eulogist
 endosmos
 electropism
-esdras
+esdras 1
 erred
 errhines
 encyclopedize
