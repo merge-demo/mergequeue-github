@@ -23460,7 +23460,7 @@ apomict
 augend
 adversity 1
 antiantidote
-aquiform
+aquiform 1
 arsenillo
 augends
 auger
