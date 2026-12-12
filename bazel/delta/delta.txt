@@ -13372,7 +13372,7 @@ doublehorned
 disquieted 1
 dehydrogenised
 digitalized
-disunited
+disunited 1
 disbandments
 doability
 djinn
