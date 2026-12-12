@@ -6079,7 +6079,7 @@ benchman
 benchmark
 baryecoia
 burnout
-briggsian 1
+briggsian 2
 behooveful
 beans
 balneologic
