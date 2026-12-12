@@ -14128,7 +14128,7 @@ antennate
 antennifer
 antefixes 1
 acraturesis 1
-antennula
+antennula 1
 agapae
 antiegoistically
 antenodal
