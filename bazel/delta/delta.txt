@@ -4134,7 +4134,7 @@ delinter
 deliquiate 1
 deliquium
 demisolde
-demagnetised
+demagnetised 1
 dianthuses
 debye 1
 deguelin
