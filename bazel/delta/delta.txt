@@ -10036,7 +10036,7 @@ deck
 disordain
 decemfoliolate
 dynactinometer
-deratize 1
+deratize 2
 dazedly
 dissipater
 depair
