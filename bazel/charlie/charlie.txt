@@ -21533,7 +21533,7 @@ coeducation 1
 concubinarian
 chondropterygii
 concubinate
-chatelaine
+chatelaine 1
 carpenteria
 conchinine
 concubine
