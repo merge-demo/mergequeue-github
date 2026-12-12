@@ -24447,7 +24447,7 @@ autotetraploidy
 aah
 antivenefic
 autothaumaturgist
-appellatively
+appellatively 1
 adhibiting
 anthophilous
 arbitrable
