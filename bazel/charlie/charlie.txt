@@ -12474,7 +12474,7 @@ chromolithography
 chromolithographic
 chromomere
 chondrosarcoma
-chromone
+chromone 1
 carboxide
 creamers
 cantonments
