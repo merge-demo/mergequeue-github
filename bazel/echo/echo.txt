@@ -13633,7 +13633,7 @@ euphemization 1
 epilemma
 extensions
 eggcup
-expansometer
+expansometer 1
 engrosses
 empeo 1
 extracorporeally
