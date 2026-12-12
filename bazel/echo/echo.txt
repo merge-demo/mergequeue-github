@@ -8610,7 +8610,7 @@ eleutheromania
 equidivision 1
 epigrammatising
 embouchures
-electrovital
+electrovital 1
 espavel
 equielliptical
 equigranular
