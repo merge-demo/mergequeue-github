@@ -2973,7 +2973,7 @@ goluptious 1
 graben
 glutinousness
 geyseric
-gastrotheca 1
+gastrotheca 2
 glitterance
 geogeny
 gerara
