@@ -23913,7 +23913,7 @@ antiozonant
 authigenous
 anodine
 amphithurons 1
-astrict
+astrict 1
 aurite
 authored
 angas
