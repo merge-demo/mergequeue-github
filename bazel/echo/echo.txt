@@ -7353,7 +7353,7 @@ erinaceus
 eunomian
 environmentalism
 euchlorophyceae
-edibile
+edibile 1
 eriophyes
 eased
 etiolates
