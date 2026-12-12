@@ -1716,7 +1716,7 @@ gane
 grassquit
 gastrojejunostomy 1
 glaciation 1
-gloated
+gloated 1
 glaucin
 gussie
 goblinish
