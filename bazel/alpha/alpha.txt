@@ -828,7 +828,7 @@ abs
 aitchbone
 ammophila
 auriculately
-absalom
+absalom 1
 ambisinistrous 1
 absampere
 alalunga
