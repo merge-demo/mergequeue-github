@@ -6234,7 +6234,7 @@ barndoor
 biuret
 bosporus
 blastogenesis
-bubas
+bubas 1
 blatantly
 brush 1
 braceleted
