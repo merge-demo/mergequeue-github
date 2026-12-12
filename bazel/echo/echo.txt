@@ -1538,7 +1538,7 @@ endosternum
 exradio
 episcopised
 egoisticalness 1
-evoke
+evoke 1
 embow
 encarnadine
 engloom
