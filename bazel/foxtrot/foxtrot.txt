@@ -7058,7 +7058,7 @@ fribby
 fatalities
 foreknow 1
 flowk
-fosie
+fosie 1
 frase
 flacked
 felones
