@@ -21104,7 +21104,7 @@ asconoid
 abaff 1
 air
 ascophore
-alfas
+alfas 1
 aerobiont
 aclydes
 arkoses
