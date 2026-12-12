@@ -16527,7 +16527,7 @@ complexions
 centralized
 cloyless
 cloyment
-coronale
+coronale 1
 caffiso
 compensations
 cloysome
