@@ -7598,7 +7598,7 @@ darking
 darwinistic 1
 deva
 dequeuing
-dactylonomy
+dactylonomy 1
 devadasi
 deval
 devaloka
