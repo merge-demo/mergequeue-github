@@ -17604,7 +17604,7 @@ driftwind
 denaturised
 debatefully
 dance
-diffinity
+diffinity 1
 dopants
 diaphragms
 destructibleness 1
