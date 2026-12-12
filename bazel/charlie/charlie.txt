@@ -28295,7 +28295,7 @@ crateriform
 cratering
 comatik
 craterkin
-chromites
+chromites 1
 craterless
 craterlet
 craterlike
