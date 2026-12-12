@@ -4556,7 +4556,7 @@ dentaliidae
 disselboom
 drossiest
 demilitarizes
-demiliterate
+demiliterate 1
 deflectional 1
 despotical
 demilustre
