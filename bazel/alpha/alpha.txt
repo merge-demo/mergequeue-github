@@ -23223,7 +23223,7 @@ amphinesian
 atrabilarious
 apomecometry 1
 auriphrygiate
-anapaganize
+anapaganize 1
 atticisms
 atticist
 apollonicon
