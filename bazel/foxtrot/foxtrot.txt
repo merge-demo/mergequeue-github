@@ -6653,7 +6653,7 @@ foehnlike
 foeless
 faulted
 fulgurating
-flossing 1
+flossing 2
 forenotice
 foemanship
 fripperer
