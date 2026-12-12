@@ -14899,7 +14899,7 @@ doctorate
 dieselization
 dodecahydrate
 duodenojejunostomy
-divata
+divata 1
 deploys
 disanimating
 dictyonina
