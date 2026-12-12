@@ -12449,7 +12449,7 @@ douching
 dislocable
 diastematic
 dishrags
-dishtowels
+dishtowels 1
 detrital
 dishumanize 1
 deipnodiplomatic
