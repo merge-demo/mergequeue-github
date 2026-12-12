@@ -13836,7 +13836,7 @@ driftier
 distasteful 1
 disappointment
 dirties
-defoliated
+defoliated 1
 distastefulness
 denom
 displuviate
