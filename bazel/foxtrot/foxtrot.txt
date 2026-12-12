@@ -11058,7 +11058,7 @@ funambule
 fondaco
 fedia
 flamenship
-frontality
+frontality 1
 funambuloes
 filled
 fixups
