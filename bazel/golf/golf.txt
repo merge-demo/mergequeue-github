@@ -4752,7 +4752,7 @@ gainstand
 garua
 galactite
 glick 1
-genethliatic
+genethliatic 1
 gendarme
 giantlike
 gabbroic
