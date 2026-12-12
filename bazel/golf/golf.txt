@@ -7316,7 +7316,7 @@ guze
 gravelling
 gangly 1
 goar
-gymnosophy
+gymnosophy 1
 genys 1
 gaseity
 grizzles
