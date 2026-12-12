@@ -10655,7 +10655,7 @@ amyloplast
 appertaining
 amyloplastid
 antichronism 1
-adenase
+adenase 1
 anteromedian
 arborolater
 amylose
