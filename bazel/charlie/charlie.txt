@@ -27539,7 +27539,7 @@ creaturehood
 cover
 containable
 coverable
-coverages
+coverages 1
 cuselite
 coverall
 coveralled
