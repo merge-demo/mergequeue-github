@@ -4523,7 +4523,7 @@ decentres
 disinflated
 downdraught
 detroiter 2
-demigauntlet
+demigauntlet 1
 doting
 disclosing 1
 decussis
