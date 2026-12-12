@@ -13945,7 +13945,7 @@ amzel
 antagonism
 alef
 alligators 1
-anticrepuscular
+anticrepuscular 1
 antagonistical
 airedale
 awestricken
