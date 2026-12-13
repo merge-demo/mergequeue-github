@@ -12806,7 +12806,7 @@ ebullition 1
 engraves
 elementary
 exostrae
-exoteric
+exoteric 1
 exoterica
 elementalistically
 excitomotor
