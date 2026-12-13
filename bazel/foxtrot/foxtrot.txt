@@ -5340,7 +5340,7 @@ frower
 frugalism
 featherweight
 flayflint
-fleabag
+fleabag 1
 fusillade 1
 faintheart
 furciform
