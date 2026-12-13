@@ -11737,7 +11737,7 @@ acnodes
 anagogic
 ambar
 aventayle
-apposes
+apposes 1
 advecting
 anagrammatically
 atmocausis
