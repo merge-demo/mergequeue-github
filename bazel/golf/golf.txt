@@ -4774,7 +4774,7 @@ grouseless
 gosther
 giveable
 gederite 1
-gelidly
+gelidly 1
 gametophyll
 glene
 gaullist
