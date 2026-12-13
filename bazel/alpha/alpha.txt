@@ -23168,7 +23168,7 @@ araucano
 abstruser
 apocinchonine
 aventre
-attentive
+attentive 1
 antifundamentalism 1
 abiding
 altared
