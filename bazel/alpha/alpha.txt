@@ -23920,7 +23920,7 @@ angas
 anisocotyly
 arabizing
 agile
-ataxite
+ataxite 1
 amphibologism
 authorhood 1
 acaridae
