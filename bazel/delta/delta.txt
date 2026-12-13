@@ -8484,7 +8484,7 @@ dapperest
 diaminogen
 downset
 directionize
-dodecyl
+dodecyl 1
 draconitic
 downgrades
 diamondbacked
