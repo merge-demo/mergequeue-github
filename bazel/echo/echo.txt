@@ -856,7 +856,7 @@ extensity
 eriglossate 1
 eudemonism
 encorbelment
-epiderms
+epiderms 1
 emraud
 englobement
 eddic
