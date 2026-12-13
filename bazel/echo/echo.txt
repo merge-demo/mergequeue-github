@@ -12321,7 +12321,7 @@ emusive
 earthlings
 ethic
 enhydrous 1
-etymologicon
+etymologicon 1
 exercitation 1
 elecampane
 effortless
