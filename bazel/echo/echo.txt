@@ -9824,7 +9824,7 @@ entrance
 enanthema
 estats
 eternise
-ethnolinguistic
+ethnolinguistic 1
 enamelware 1
 elenchtical 1
 exact
