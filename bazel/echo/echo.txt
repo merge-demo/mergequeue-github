@@ -6005,7 +6005,7 @@ ectomere
 encumbrancer
 eudromias
 equivaliant
-eudemon
+eudemon 1
 ethrog
 equiexcellency 1
 expanding
