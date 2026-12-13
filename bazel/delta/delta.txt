@@ -1467,7 +1467,7 @@ deltation
 dietotoxicity 1
 dawtit
 dawts
-damages
+damages 1
 disbarred
 doublehanded
 daze
