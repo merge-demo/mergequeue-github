@@ -2053,7 +2053,7 @@ chicomecoatl
 cypresses
 cruelize 1
 colonial
-camoudie
+camoudie 1
 coburgess
 camouflage
 camouflageable
