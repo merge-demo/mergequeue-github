@@ -7719,7 +7719,7 @@ devility
 deprotestantize
 daurna 1
 devilize
-delative
+delative 1
 diverged
 devilkins
 doubling
