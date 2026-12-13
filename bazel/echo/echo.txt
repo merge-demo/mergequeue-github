@@ -1260,7 +1260,7 @@ enmanche
 eelfare
 encrinite
 emperors
-enrobe 1
+enrobe 2
 ecclesiarch
 eversive
 eking
