@@ -10408,7 +10408,7 @@ conchinin
 chiffons
 continuable
 chifforobe
-chlorinity
+chlorinity 1
 cozenage
 commissionership
 comitadji
