@@ -4526,7 +4526,7 @@ detroiter 2
 demigauntlet
 doting
 disclosing 1
-decussis
+decussis 1
 dendrite
 decern
 dorsilumbar
