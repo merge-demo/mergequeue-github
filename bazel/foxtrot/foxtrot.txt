@@ -3374,7 +3374,7 @@ funereality
 fattener
 furriners
 fibromatous
-fossores 1
+fossores 2
 foveolate
 fascili
 foulnesses
