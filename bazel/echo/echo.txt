@@ -221,7 +221,7 @@ edaphodont
 empetrous
 eluvium 1
 echogram
-europeanization
+europeanization 1
 euripupi
 ebriate
 embryulcuses
