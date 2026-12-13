@@ -941,7 +941,7 @@ elects
 effatum
 ectrosyndactyly
 earring
-ectrotic 1
+ectrotic 2
 electrological
 efform
 endocardium
