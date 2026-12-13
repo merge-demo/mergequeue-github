@@ -22493,7 +22493,7 @@ cochlearifoliate
 collingly
 conjugales
 conjugality 1
-cv
+cv 1
 conjugatae
 cyprinine
 conduplicated
