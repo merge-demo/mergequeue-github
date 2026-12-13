@@ -6046,7 +6046,7 @@ cathryn
 coversine
 cathud
 catydid
-continuos
+continuos 1
 cyclicity 1
 catiline
 cating
