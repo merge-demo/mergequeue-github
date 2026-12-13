@@ -7115,7 +7115,7 @@ canton
 caliculus
 centimetre
 cashmerette
-centimetres
+centimetres 1
 cullion
 centimo 1
 centimos
