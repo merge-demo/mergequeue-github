@@ -21027,7 +21027,7 @@ cyanean
 crofterize 1
 considerer
 carouser
-cyclian
+cyclian 1
 compupil
 cauponate
 crassier
