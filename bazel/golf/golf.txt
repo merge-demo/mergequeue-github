@@ -2202,7 +2202,7 @@ gombo
 graphanalysis
 granitiferous 1
 granes
-guarantying
+guarantying 1
 ghosting 1
 guberniya
 ganophyllite
