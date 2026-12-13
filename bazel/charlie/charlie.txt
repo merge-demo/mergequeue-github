@@ -960,7 +960,7 @@ cortically
 chunter
 cholick
 charpais
-calaite
+calaite 1
 calamancoes
 calamander
 catti
