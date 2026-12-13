@@ -6608,7 +6608,7 @@ culteranismo
 cebell
 crystallite
 cecidogenous 1
-cebid
+cebid 1
 coutel
 cebidae
 chlorophyllan
