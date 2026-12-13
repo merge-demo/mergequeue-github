@@ -1322,7 +1322,7 @@ acauline 1
 acc
 accable
 accel
-accelerable
+accelerable 1
 animalizing
 accelerando
 analgize
