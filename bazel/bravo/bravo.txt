@@ -16038,7 +16038,7 @@ brisance
 brahmanaspati
 bludgeoning 1
 bishoprics
-bronk 1
+bronk 2
 boxwallah
 burgullian
 brontides
