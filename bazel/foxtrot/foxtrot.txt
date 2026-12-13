@@ -2921,7 +2921,7 @@ frumpiness
 fantastical 1
 flutiest
 fanciable
-fumigations
+fumigations 1
 fortressing
 footmark 1
 frontogenesis
