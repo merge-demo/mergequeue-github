@@ -17811,7 +17811,7 @@ attacapan
 appose
 appeasable 1
 amplex
-alex
+alex 1
 alisphenoid
 amphiarthrosis
 asterales
