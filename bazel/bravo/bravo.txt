@@ -144,7 +144,7 @@ bestab
 backlog
 bashara
 bethylidae
-babkas
+babkas 1
 beinness
 bolshevists 1
 backflap
