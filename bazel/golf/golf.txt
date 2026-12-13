@@ -6376,7 +6376,7 @@ gossaniferous
 gog 1
 gamin
 graymill
-gugal
+gugal 1
 gospelwards
 germanophile
 greenwort
