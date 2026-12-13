@@ -6617,7 +6617,7 @@ depiction
 dysmerogenesis
 deadborn
 duddie
-desiccants
+desiccants 1
 dichotomised
 decretory
 dragsawing
