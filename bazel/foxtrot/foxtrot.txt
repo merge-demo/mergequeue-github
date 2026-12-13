@@ -8155,7 +8155,7 @@ foretrace 1
 forecastleman
 fountful
 foreuse
-foreutter
+foreutter 1
 flavoursome
 fillercap
 fairishness
