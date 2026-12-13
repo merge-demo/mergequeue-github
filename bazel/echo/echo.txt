@@ -1940,7 +1940,7 @@ eyeleted
 enabled
 echinulate
 estoppal 1
-eurypterid
+eurypterid 1
 elaphe
 essenical
 ejected
