@@ -6264,7 +6264,7 @@ bentgrass
 benthos
 besmiling
 beshames 1
-brachycatalectic
+brachycatalectic 1
 bucolics
 benthal
 birkie
