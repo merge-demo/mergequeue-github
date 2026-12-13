@@ -12823,7 +12823,7 @@ devolutive 1
 deliquiesce
 demiparadise
 dismals
-dithalous 1
+dithalous 2
 disman
 dismantles
 darksome
