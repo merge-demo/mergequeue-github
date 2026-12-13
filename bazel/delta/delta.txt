@@ -14745,7 +14745,7 @@ demiwivern
 dinheiro
 denticular
 downcasts
-decrepitating
+decrepitating 1
 deceptional 1
 delimitative
 diazide
