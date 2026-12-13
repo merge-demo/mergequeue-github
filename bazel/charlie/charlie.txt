@@ -6950,7 +6950,7 @@ ceratinous
 culm
 cenaculum 1
 cloglike
-cenation
+cenation 1
 cencerro
 coumarane
 chappe
