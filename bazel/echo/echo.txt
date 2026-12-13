@@ -8042,7 +8042,7 @@ encoop
 electrodentistry
 epibasal 1
 ergs
-expilate
+expilate 1
 ejections
 eggar
 ease
