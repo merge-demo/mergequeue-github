@@ -7805,7 +7805,7 @@ cerumens
 ceruminal 1
 costean
 chemoautotrophy
-charabancer 1
+charabancer 2
 clorinator
 cerussite
 centaurid
