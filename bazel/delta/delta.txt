@@ -5506,7 +5506,7 @@ diaphragm
 dogtrot 1
 dudishness
 dolichos 1
-digging
+digging 1
 darlingly
 davening
 dermamyiasis
