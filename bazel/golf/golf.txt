@@ -6245,7 +6245,7 @@ glue
 glucosidase
 gonne 1
 greaves 1
-gopura
+gopura 1
 goatstone
 gaum
 goatweed
