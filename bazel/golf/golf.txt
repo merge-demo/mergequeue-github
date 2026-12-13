@@ -8175,7 +8175,7 @@ grapeless
 gumlah
 guillem
 geloscopy
-geotaxy
+geotaxy 1
 groomsmen 1
 grapeflower 1
 grapefruit 1
