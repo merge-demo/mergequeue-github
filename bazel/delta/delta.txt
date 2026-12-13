@@ -3378,7 +3378,7 @@ decolor 1
 disrestore
 dynagraph
 dithionate
-deflagrator
+deflagrator 1
 deflating
 discommend
 drumslade
