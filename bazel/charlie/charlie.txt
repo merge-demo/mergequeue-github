@@ -12692,7 +12692,7 @@ cogovernment
 chandler
 congenitally
 chuddah
-cracowe
+cracowe 1
 courtesied
 countermarch
 cassone
