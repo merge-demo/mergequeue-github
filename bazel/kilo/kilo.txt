@@ -9425,7 +9425,7 @@ kotlrd
 kotmdoram 1
 kotoig
 koton
-kotozaz
+kotozaz 1
 kotpgs
 kotq
 kotqbdiynu
