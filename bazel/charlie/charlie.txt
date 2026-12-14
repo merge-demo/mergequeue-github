@@ -16911,7 +16911,7 @@ capitano 1
 clumpishness
 cohere
 clumps
-canavalin
+canavalin 1
 curst
 clumpst
 clumse
