@@ -21957,7 +21957,7 @@ confidingly
 cessation
 canorousness 1
 confidingness
-configural
+configural 1
 canteens
 coinsurable
 coexclusive
