@@ -4269,7 +4269,7 @@ equidiagonal
 epityphlon 1
 escutcheons
 experiment
-endometrium
+endometrium 1
 electrodispersive
 evertile
 exclusivism
