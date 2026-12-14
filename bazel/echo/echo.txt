@@ -8659,7 +8659,7 @@ equinumerally
 equinus
 ethrogs
 elfishness
-equipages
+equipages 1
 etherialism 1
 expositions
 eisenhower
