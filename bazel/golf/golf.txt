@@ -334,7 +334,7 @@ guarantee
 gravigrada 1
 galactolipide
 graveship
-galactometer
+galactometer 1
 gorling 1
 gaussian 1
 grilses
