@@ -3495,7 +3495,7 @@ decelerating
 dehydrochlorination
 dorosacral
 decompressed
-deflator
+deflator 1
 deforced
 depressors 1
 deforces
