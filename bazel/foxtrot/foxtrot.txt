@@ -289,7 +289,7 @@ firbolg
 flagarie 1
 fideism
 fissle
-foxfire
+foxfire 1
 fledges
 fragmentisation
 flanks
