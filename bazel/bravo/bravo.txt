@@ -8131,7 +8131,7 @@ bidri
 brutelike
 barmaids
 basidigitale
-bieberite
+bieberite 1
 brocked
 brachydactylic 1
 bespreading
