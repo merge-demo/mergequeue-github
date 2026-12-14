@@ -6670,7 +6670,7 @@ gustoish
 gopak
 genocides
 gonfalcon 1
-glossopyrosis
+glossopyrosis 1
 generational
 gong 1
 gekkota
