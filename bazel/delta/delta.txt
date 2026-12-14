@@ -9410,7 +9410,7 @@ danaidean
 dechlore
 demilitarizing
 diamin
-diffusible
+diffusible 1
 demagoguism 1
 diffusibleness
 diffusing
