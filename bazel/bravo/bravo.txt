@@ -17578,7 +17578,7 @@ balante
 blayne
 blore
 belong
-bugle
+bugle 1
 burgau
 braconidae
 benzidins 1
