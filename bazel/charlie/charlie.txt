@@ -10425,7 +10425,7 @@ congession
 chigoes 1
 chih
 capsomer
-conquered
+conquered 1
 coryphaena
 clinocephalic
 courtiery
