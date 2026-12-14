@@ -12186,7 +12186,7 @@ barbarisms
 bolivians
 bolk
 bolly
-beretta
+beretta 1
 bargir
 besit
 brevis
