@@ -10040,7 +10040,7 @@ deratize 1
 dazedly
 dissipater
 depair
-daughterling
+daughterling 1
 dubieties
 dissightly
 dynamically
