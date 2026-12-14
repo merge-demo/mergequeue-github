@@ -2628,7 +2628,7 @@ decoke
 deathtraps
 decoll
 deguelia
-dumbcow
+dumbcow 1
 dispensaries
 decolletage
 displeaser
