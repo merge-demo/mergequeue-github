@@ -11481,7 +11481,7 @@ acaulose
 arteriolar
 adenophore
 appetites 1
-algoristic
+algoristic 1
 alderman
 astely
 amusement
