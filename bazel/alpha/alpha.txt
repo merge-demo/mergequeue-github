@@ -16270,7 +16270,7 @@ aggravative
 advocatrix
 argali
 arish
-antithesism
+antithesism 1
 antithetic
 achropsia
 antithyroid
