@@ -13162,7 +13162,7 @@ ciceroni
 crossbreeds 1
 ciceronian 1
 chiaroscuro
-clon
+clon 1
 ciceronianisms
 ciceronianist
 compellability
