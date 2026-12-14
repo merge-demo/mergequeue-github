@@ -8089,7 +8089,7 @@ disendowment
 desugar 2
 durzi
 dhourras
-dispersedye
+dispersedye 1
 dhritarashtra
 disables
 disembowelled
