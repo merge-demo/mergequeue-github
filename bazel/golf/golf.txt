@@ -10840,7 +10840,7 @@ gyrofrequency
 genethlialogical
 gyrograph
 guttar
-guaiacum 1
+guaiacum 2
 guzul
 genotypical
 gasworker
