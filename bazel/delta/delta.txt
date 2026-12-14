@@ -14829,7 +14829,7 @@ doctoring
 doctorize
 distinctness
 distributive
-diallage
+diallage 1
 doctorless
 diffusibly
 dimissorial
