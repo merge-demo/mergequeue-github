@@ -27565,7 +27565,7 @@ clairce
 coverslip
 covertly 1
 colloquialist
-cadency
+cadency 1
 cupmaker
 coves
 censured
