@@ -3580,7 +3580,7 @@ dolman
 dakoities
 dissociative
 degage 1
-degames
+degames 1
 deganglionate
 dystome
 degasify
