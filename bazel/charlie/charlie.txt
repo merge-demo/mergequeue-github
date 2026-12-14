@@ -18355,7 +18355,7 @@ curvle
 cogitator
 cogito
 coglorify
-cogman
+cogman 1
 coralloid
 counterbuilding
 conformers
