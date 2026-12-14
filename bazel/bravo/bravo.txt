@@ -12224,7 +12224,7 @@ bolographic 2
 broggerite
 baluchitherium
 bookshelf
-boloism
+boloism 1
 breakthrough
 byplays
 boutre
