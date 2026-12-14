@@ -12425,7 +12425,7 @@ chromidrosis
 chromyl
 chroming
 cullay 1
-chromiole
+chromiole 1
 chromism
 chromite
 catechiser
