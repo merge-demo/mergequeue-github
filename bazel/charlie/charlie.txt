@@ -22549,7 +22549,7 @@ clammish
 counterbid
 conking
 conn
-connaraceous 1
+connaraceous 2
 connascency
 connate
 connately
