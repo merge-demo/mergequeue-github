@@ -4281,7 +4281,7 @@ geoform
 goon
 gantleting 1
 gramophones
-gusto
+gusto 1
 garnishing
 guncotton
 gantang 1
