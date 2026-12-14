@@ -22552,7 +22552,7 @@ appellants
 anticholinesterase
 antimilitarism 1
 aerogene
-adorability
+adorability 1
 afterfruits
 aspermic
 atechnical
