@@ -176,7 +176,7 @@ groggily
 goliathize
 goniometry
 gluteoperineal 1
-guesting
+guesting 1
 gradgrind
 golfer
 goaled
