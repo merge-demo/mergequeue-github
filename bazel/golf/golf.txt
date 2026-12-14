@@ -1352,7 +1352,7 @@ glomerulus
 galloner
 gangrenes
 garnisheement
-glorifier 1
+glorifier 2
 gervao 1
 gitalin
 garlion
