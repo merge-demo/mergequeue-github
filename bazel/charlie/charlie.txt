@@ -5498,7 +5498,7 @@ catabibazon
 catabolically 1
 chickenheartedly
 cabler
-commorancy
+commorancy 1
 catabolin
 catabolism
 catabolite
