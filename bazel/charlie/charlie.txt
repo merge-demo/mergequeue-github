@@ -12595,7 +12595,7 @@ cercle
 cafetiere
 chronologizing
 chronomantic
-chronomastix 1
+chronomastix 2
 chronometer
 crom
 citolers 1
