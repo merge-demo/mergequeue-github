@@ -9377,7 +9377,7 @@ kossdsemu
 kossltpk 1
 kossyxjq
 kost
-kostwicqr
+kostwicqr 1
 kostwipjdm
 kosuc
 kosuu
