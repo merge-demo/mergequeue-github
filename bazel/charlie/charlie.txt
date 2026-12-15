@@ -26249,7 +26249,7 @@ chuffiness 1
 costata
 costated
 cloacas
-congrio
+congrio 1
 cedron
 confectionery
 coindication
