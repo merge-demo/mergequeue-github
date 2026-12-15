@@ -9150,7 +9150,7 @@ faired
 florulae
 feoffees
 flamineous
-frolicked
+frolicked 1
 fabrications
 fungosity
 freights
