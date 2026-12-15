@@ -15555,7 +15555,7 @@ defeasible
 dereligionize
 dittander
 donnerd
-donnick
+donnick 1
 donnock
 diazoles
 donought
