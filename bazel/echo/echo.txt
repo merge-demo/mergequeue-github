@@ -10996,7 +10996,7 @@ excavates 1
 eurybenthic 1
 endeared
 etacist
-eutaxies
+eutaxies 1
 eusynchite
 eurycephalic
 epiglot
