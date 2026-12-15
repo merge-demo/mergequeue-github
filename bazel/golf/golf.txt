@@ -8828,7 +8828,7 @@ gauntleting
 germain
 generalize
 griddler
-galleys
+galleys 1
 gentianaceous 1
 gallus
 globate
