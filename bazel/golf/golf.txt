@@ -3060,7 +3060,7 @@ glyptotheca
 gametogenous
 garnetz
 gossipper
-giant
+giant 1
 gnash 1
 glaciologists
 grands
