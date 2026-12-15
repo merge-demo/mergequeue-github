@@ -2724,7 +2724,7 @@ allamonti
 asteriae 1
 arak
 anabasin
-acritan
+acritan 1
 acrite
 asthenobiosis
 astringent
