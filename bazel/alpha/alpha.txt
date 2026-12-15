@@ -13098,7 +13098,7 @@ almucantar 1
 ayahs
 anilines
 armlessly
-athabascan
+athabascan 1
 acantholimon
 anilinism
 ajar
