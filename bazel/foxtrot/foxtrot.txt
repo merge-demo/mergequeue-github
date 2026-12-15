@@ -9750,7 +9750,7 @@ frequenters 1
 ferijee
 frequentest
 foraminifer
-feldspar
+feldspar 1
 functionalities
 frapp
 fallacies
