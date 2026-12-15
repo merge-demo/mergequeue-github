@@ -10479,7 +10479,7 @@ gastrin
 goli 1
 gusher
 glumaceous
-gulfwards
+gulfwards 1
 ginghamed
 gynandromorph 1
 generalising
