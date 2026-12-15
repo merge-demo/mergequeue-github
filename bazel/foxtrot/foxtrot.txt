@@ -5942,7 +5942,7 @@ fowlpoxes
 freakiness
 fichtean
 foggers
-falstaffian
+falstaffian 1
 flatwash
 foreworld 1
 floodgates
