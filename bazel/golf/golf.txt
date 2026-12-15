@@ -6586,7 +6586,7 @@ gimmerpet 1
 gambas
 guazzo
 groyne
-goulan
+goulan 1
 ghostwrite
 gingivolabial
 gynandrian
