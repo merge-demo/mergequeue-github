@@ -1261,7 +1261,7 @@ eelfare
 encrinite
 emperors
 enrobe 1
-ecclesiarch
+ecclesiarch 1
 eversive
 eking
 electrocystoscope
