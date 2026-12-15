@@ -9841,7 +9841,7 @@ bromals 1
 bityite
 botcher
 burnsian
-banderols
+banderols 1
 baldpated
 bitmap
 buccaneering
