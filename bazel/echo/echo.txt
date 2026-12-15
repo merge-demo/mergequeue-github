@@ -7257,7 +7257,7 @@ enterally
 eolian
 eolopiles
 enraptures 1
-emulsification
+emulsification 1
 exsector
 echoless
 electrocatalytic
