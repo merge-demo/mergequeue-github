@@ -11109,7 +11109,7 @@ issqtxpf
 issrvndx 1
 issvot
 issvx
-issy
+issy 1
 issymmwkmls
 issymxisz
 istalqlij
