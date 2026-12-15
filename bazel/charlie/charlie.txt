@@ -3262,7 +3262,7 @@ capitations
 cyclotomy
 cystenchyme
 capite 1
-christianized
+christianized 1
 capitellate
 canteen
 capitellum
