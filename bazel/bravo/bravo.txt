@@ -5617,7 +5617,7 @@ belah
 belaying
 bingo
 bogie 1
-belam
+belam 1
 bettas
 brabblement
 beclamoring
