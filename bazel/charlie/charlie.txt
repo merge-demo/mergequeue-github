@@ -15996,7 +15996,7 @@ covado
 cleromancy
 canniness
 clerstory
-clansmen 1
+clansmen 2
 cyamelid
 coolheadedness
 cleruchy
