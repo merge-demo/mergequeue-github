@@ -9163,7 +9163,7 @@ gouldian
 glauconitization
 gripgrass
 grouchily
-gora
+gora 1
 gridding
 geographically
 granulates 1
