@@ -25447,7 +25447,7 @@ coelastraceae
 cornubianite
 cornucopias
 cornule 1
-constringed
+constringed 1
 corporatism
 concerti
 cornupete
