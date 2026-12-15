@@ -573,7 +573,7 @@ benzalacetone
 bishopric
 breaths 1
 bistro
-baconianism
+baconianism 1
 baconism
 baragouinish
 brutishly
