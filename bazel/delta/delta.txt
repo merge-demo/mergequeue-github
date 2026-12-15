@@ -8763,7 +8763,7 @@ doodle
 dungannonite
 diatreme
 diatribe
-diaulic
+diaulic 1
 decorably 1
 doge
 dulses
