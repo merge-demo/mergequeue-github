@@ -9577,7 +9577,7 @@ biscutate
 bisdiapason
 binary
 bicapsular
-bandlimits 1
+bandlimits 2
 bisectors
 bisectrices
 busybodyness
