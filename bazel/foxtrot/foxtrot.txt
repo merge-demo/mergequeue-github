@@ -4763,7 +4763,7 @@ fasibitikite
 flagellatae
 footlike 1
 fulmination 1
-follies
+follies 1
 flagellations
 fieldstrip
 fingal
