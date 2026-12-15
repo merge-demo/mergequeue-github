@@ -25534,7 +25534,7 @@ chaise 1
 crutchlike
 cordeliere
 coronets
-coronetted
+coronetted 1
 crushability
 coronettee
 confronte
