@@ -534,7 +534,7 @@ dawen 1
 dalton
 denomination
 dermaskeleton
-dama
+dama 1
 damageability
 damageably
 detonatable
