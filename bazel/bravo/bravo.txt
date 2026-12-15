@@ -18393,7 +18393,7 @@ buzzing
 bibcocks
 brachials 1
 brachygrapher
-buzzingly
+buzzingly 1
 bothlike 1
 bubber
 buttes
