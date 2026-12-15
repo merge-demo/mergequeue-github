@@ -13983,7 +13983,7 @@ deoxidation
 distorter 1
 druggister
 distorters
-distress
+distress 1
 dystonias
 distorting
 dactylioglyphy
