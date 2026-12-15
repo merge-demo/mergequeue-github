@@ -7033,7 +7033,7 @@ glamorizes
 grillade 1
 grindle
 gomart
-gigameter
+gigameter 1
 gaudish
 gooseberry
 gimbaled
