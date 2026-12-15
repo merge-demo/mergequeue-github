@@ -4195,7 +4195,7 @@ apicula
 agin
 adopting
 adopted
-anthrax
+anthrax 1
 astronomic
 atloaxoid
 appliqueing
