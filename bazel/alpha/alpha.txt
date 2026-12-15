@@ -1267,7 +1267,7 @@ australopithecine
 ails
 antifoggant
 acarpelous
-augitic
+augitic 1
 antisceptic
 ais
 acatalectic
