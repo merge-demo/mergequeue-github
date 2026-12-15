@@ -5997,7 +5997,7 @@ dept
 diaschistic
 depth
 dispraise
-droopy
+droopy 1
 devitation
 domajigger
 diagraphics
