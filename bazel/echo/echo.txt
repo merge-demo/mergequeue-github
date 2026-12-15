@@ -11764,7 +11764,7 @@ engoue
 excarnation
 erysipelous
 epanadiplosis
-elusory
+elusory 1
 excavating
 escheatorship
 entwisted
