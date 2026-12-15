@@ -12185,7 +12185,7 @@ chrismatize
 cryptobatholithic
 chrismatory
 calamistral
-chrismon
+chrismon 1
 cyanized
 chrismons
 chrisms
