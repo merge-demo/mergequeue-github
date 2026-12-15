@@ -13604,7 +13604,7 @@ extraspinal
 extemporized 1
 escallonia
 emendation
-epencephal
+epencephal 1
 experientially
 esopgi
 englishwomen
