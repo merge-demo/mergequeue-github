@@ -8367,7 +8367,7 @@ gedecktwork
 geast
 gulfing
 geoblast
-gaize 1
+gaize 2
 guru
 grandstander
 gemelled
