@@ -29534,7 +29534,7 @@ creolin
 cerealist
 crith
 crithidia
-crithomancy 1
+crithomancy 2
 critic
 criticality
 criticalness
