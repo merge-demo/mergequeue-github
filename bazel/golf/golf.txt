@@ -3603,7 +3603,7 @@ gynostegigia 1
 gnathobdellae
 gargil
 gaelicize
-galany
+galany 1
 guttiform
 gnathic
 gananciales
