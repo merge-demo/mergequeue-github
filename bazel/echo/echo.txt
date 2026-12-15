@@ -11085,7 +11085,7 @@ expunging
 endosome 1
 edo
 economiser
-egoity
+egoity 1
 exulceratory
 ekacaesium
 epistemolog
