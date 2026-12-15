@@ -6165,7 +6165,7 @@ gadsbud
 gauche
 goadsman 1
 grihastha
-genovino 1
+genovino 2
 gazetteers
 groveling
 goal

@@ -4806,7 +4806,7 @@ aero
 ausones
 aspermatism
 aeroballistic
-aerobate
+aerobate 1
 aerobatic
 arsenism
 azalea
