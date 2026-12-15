@@ -4642,7 +4642,7 @@ clubbily
 caromel
 caroming
 coucher
-caroms
+caroms 1
 carone
 convictiveness
 caronic
