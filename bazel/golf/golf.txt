@@ -415,7 +415,7 @@ gotham
 gelder 1
 gneu
 gymnogynous
-gymmal
+gymmal 1
 gabion
 glomeration
 greatened
