@@ -10205,7 +10205,7 @@ aerofoil 1
 ambuscadoed
 ambushers
 allocinnamic
-amphitheaters
+amphitheaters 1
 anablepidae
 arcocentrous
 axifugal
