@@ -6224,7 +6224,7 @@ dermabrasion
 dithyramb 1
 degrades
 drabness
-dipsades
+dipsades 1
 disbenchment
 dactylopodite
 dermanaplasty
