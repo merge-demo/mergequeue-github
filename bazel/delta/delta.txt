@@ -15682,7 +15682,7 @@ dunce
 dartrose
 didrachma
 defatted
-decollator 1
+decollator 2
 doric
 dopped
 detractiveness
