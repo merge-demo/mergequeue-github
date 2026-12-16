@@ -6625,7 +6625,7 @@ glegnesses
 gonaduct
 guiling
 gonalgia
-gallinipper
+gallinipper 1
 gradatively 1
 galanga
 gruntingly
