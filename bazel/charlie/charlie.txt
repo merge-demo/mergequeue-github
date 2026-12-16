@@ -4999,7 +4999,7 @@ cabbagelike
 collaring
 cartware
 cabossed
-confervoid
+confervoid 1
 cartwheel
 coannex
 catarrhine
