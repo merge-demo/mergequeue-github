@@ -2358,7 +2358,7 @@ dielike
 databases
 dissociant
 daphnid
-decadally
+decadally 1
 devocalising
 decessit 1
 decerebrating
