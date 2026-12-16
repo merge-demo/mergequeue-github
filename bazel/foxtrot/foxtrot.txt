@@ -8143,7 +8143,7 @@ fellable
 fanegadas
 fundmonger
 forcepses
-forevers 1
+forevers 2
 flectionless
 foregate
 forthwith
