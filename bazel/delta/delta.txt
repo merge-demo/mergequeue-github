@@ -15198,7 +15198,7 @@ deathfulness
 dolefuls
 dotate 1
 drunkly
-disimitate
+disimitate 1
 dolerophanite
 disproperty
 durr
