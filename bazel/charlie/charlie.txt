@@ -6493,7 +6493,7 @@ confiner
 cambodia
 cavelike 1
 cavemen
-cavernal 1
+cavernal 2
 cavernlike
 cavernoma
 cavernous
