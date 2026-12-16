@@ -10444,7 +10444,7 @@ etymon
 ectocondyle
 equalities 1
 etiolated
-etiology
+etiology 1
 europeanism
 enlacing
 etiologist
