@@ -1404,7 +1404,7 @@ dayless
 decephalize
 diorites 1
 daviesite
-deleted
+deleted 1
 demilitarize
 dispel
 downdale
