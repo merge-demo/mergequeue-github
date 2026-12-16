@@ -8591,7 +8591,7 @@ gonidioid 1
 gravure
 gathic
 gossameriness
-gametically
+gametically 1
 genealogical
 guerdonless
 gestic 1
