@@ -343,7 +343,7 @@ cemented
 cysticercus
 cacodemon
 cacodemonia
-cowtongue
+cowtongue 1
 cacodemoniac
 chlamydes
 citizendom
