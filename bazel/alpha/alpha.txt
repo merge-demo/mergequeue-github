@@ -19697,7 +19697,7 @@ alkalinise
 agonistic
 actinosphaerium
 agrito
-acquittals
+acquittals 1
 argonauts
 antistate
 autobiographist
