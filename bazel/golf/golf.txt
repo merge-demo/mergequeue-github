@@ -7931,7 +7931,7 @@ goggling
 gnomically 1
 gentilization
 gladded
-gallantly
+gallantly 1
 grandads
 goracco
 gerbil
