@@ -24614,7 +24614,7 @@ copiousness
 cloners
 copyread
 copyreader
-copyreaders
+copyreaders 1
 caudalward
 copyreading
 curiosos
