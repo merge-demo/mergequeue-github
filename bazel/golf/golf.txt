@@ -10526,7 +10526,7 @@ geometrina
 geodesical
 gratiola
 gibs
-gulix 1
+gulix 2
 grallic
 galeorchis
 gilly
