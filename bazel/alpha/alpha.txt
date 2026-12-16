@@ -2038,7 +2038,7 @@ anolis
 apperceptively 1
 adstringe 1
 achape
-achaque 1
+achaque 2
 acharya
 apatheia
 autoimmune
