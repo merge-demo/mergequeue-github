@@ -11404,7 +11404,7 @@ decarbonate
 disciplinatory
 datchas
 disciples
-discipling
+discipling 1
 disciplining 1
 depopulator
 diphosphothiamine
