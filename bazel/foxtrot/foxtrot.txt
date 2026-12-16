@@ -3042,7 +3042,7 @@ frenchen 1
 fissioned
 forensical
 felstones
-friendlies
+friendlies 1
 fibbers
 fustin
 fiber
