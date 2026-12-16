@@ -18335,7 +18335,7 @@ duodecimfid 1
 dalarnian
 dizziest
 disrupted
-duodecimole
+duodecimole 1
 dithionic
 duodecimos
 duodedena
