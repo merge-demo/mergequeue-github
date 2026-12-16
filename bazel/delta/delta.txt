@@ -2998,7 +2998,7 @@ dodecamerous
 daguerreotypist
 deedier
 deonerate
-decillion
+decillion 1
 deedily 1
 distriction
 deediness
