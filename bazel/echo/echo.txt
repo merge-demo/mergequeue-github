@@ -6661,7 +6661,7 @@ eurocentric 1
 easygoing
 epichil
 eradicates
-eccrine
+eccrine 1
 endermically
 enuring
 exhedrae
