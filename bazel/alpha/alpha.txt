@@ -4361,7 +4361,7 @@ austrogaean
 apparels 1
 anachronistically
 apoxyomenos
-alcae
+alcae 1
 antitheistically
 adenoids
 agaristidae
