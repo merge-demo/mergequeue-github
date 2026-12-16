@@ -4317,7 +4317,7 @@ fiddling
 forficulate 1
 freshest
 fease
-florescence
+florescence 1
 forequarters
 fluyt
 factive
