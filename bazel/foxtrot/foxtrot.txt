@@ -7268,7 +7268,7 @@ footwalk
 footwarmer
 focalized 1
 frater
-footiest
+footiest 1
 ferbam 1
 fenestrate 1
 failance 1
