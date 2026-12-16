@@ -12438,7 +12438,7 @@ encasserole
 endite 1
 easting
 epifaunas
-exhortations
+exhortations 1
 elatery
 eisegeses
 entomostracan
