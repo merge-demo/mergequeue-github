@@ -24612,7 +24612,7 @@ chanteyman
 copious
 copiousness
 cloners
-copyread
+copyread 1
 copyreader
 copyreaders
 caudalward
