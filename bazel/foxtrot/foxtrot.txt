@@ -1112,7 +1112,7 @@ flatwoods
 foes
 forbade
 familiarizing
-fervidness 1
+fervidness 2
 fusileer
 frizzling
 farthing
