@@ -7118,7 +7118,7 @@ exurbanites
 envelopments 1
 endpaper
 envelops
-euphorbiaceous
+euphorbiaceous 1
 enduing
 encarnalise
 eulogise
