@@ -12070,7 +12070,7 @@ chunky
 chotts
 chou
 chinkiest
-chouan
+chouan 1
 chouanize
 committment
 cobaltite
