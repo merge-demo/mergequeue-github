@@ -7154,7 +7154,7 @@ gores
 goldenness
 guango
 gingerbready
-giggler
+giggler 1
 gastrotaxis
 gabbros 1
 glistering
