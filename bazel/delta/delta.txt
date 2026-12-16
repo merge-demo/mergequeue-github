@@ -14395,7 +14395,7 @@ divaricator 1
 divast
 doubtable
 divebomb
-dogmatists 1
+dogmatists 2
 divellent
 downstage
 dispireme
