@@ -9103,7 +9103,7 @@ daleman
 dragomanish 1
 didacticism
 defile
-doundake
+doundake 1
 dryish
 didal
 didascalic
