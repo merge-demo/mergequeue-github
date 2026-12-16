@@ -5303,7 +5303,7 @@ affixal
 astipulate
 astrid
 americanoid
-affixation 1
+affixation 2
 amortization
 affixed
 apophantic
