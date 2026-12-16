@@ -10210,7 +10210,7 @@ gobet
 grindstone
 gluttei 1
 gitanemuk
-globalism
+globalism 1
 gladdon
 gimbaljawed
 groundneedle
