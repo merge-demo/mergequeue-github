@@ -1091,7 +1091,7 @@ guarding
 gainfully
 graphicness
 gowdy
-goularo
+goularo 1
 gormandizers 1
 genitives
 ganister 1
