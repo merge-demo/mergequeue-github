@@ -6927,7 +6927,7 @@ finely
 foll
 facia 1
 fedarie
-fulgurite
+fulgurite 1
 formalisation
 forbode
 fastball
