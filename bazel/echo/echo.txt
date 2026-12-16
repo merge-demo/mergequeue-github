@@ -5970,7 +5970,7 @@ effate
 enhunger
 emissary
 eruc
-erythrose 1
+erythrose 2
 euflavine
 epicondylitis
 expectorates
