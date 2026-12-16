@@ -16808,7 +16808,7 @@ clower
 clownade
 clownage
 clownery
-capitative
+capitative 1
 clowneries
 clownheal 1
 coadjutrices
