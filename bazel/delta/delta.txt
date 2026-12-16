@@ -984,7 +984,7 @@ ding
 dignitaries
 derequisition
 dolomitise 1
-disproportionate
+disproportionate 1
 drest
 darics
 devwsor
