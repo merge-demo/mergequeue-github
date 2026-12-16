@@ -2388,7 +2388,7 @@ deciceronize
 dino
 decidedly
 dewclaw
-decidence
+decidence 1
 destabilized 1
 dwyka
 deciders
