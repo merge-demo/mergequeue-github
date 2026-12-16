@@ -14790,7 +14790,7 @@ chararas
 cytochrome
 cytocyst
 cytoclasis
-caluptra
+caluptra 1
 cytoclastic
 crioboly
 cytococci
