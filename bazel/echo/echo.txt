@@ -11765,7 +11765,7 @@ excarnation
 erysipelous
 epanadiplosis
 elusory
-excavating
+excavating 1
 escheatorship
 entwisted
 elopidae
