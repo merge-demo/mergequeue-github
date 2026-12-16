@@ -10153,7 +10153,7 @@ blackfeet
 brakeage
 barrelhouses 1
 barege
-bewrayingly
+bewrayingly 1
 beatille
 backstone
 basketballs
