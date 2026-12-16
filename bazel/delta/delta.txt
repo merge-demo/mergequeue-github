@@ -1050,7 +1050,7 @@ disobligingness
 divorcer 1
 darlingness
 darn
-darndest
+darndest 1
 darnels 1
 destandardize
 diplohedral
