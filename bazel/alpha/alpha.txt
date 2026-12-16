@@ -3952,7 +3952,7 @@ adjusting
 akindle
 adjustment
 adjustmental
-adapts
+adapts 1
 adjustores
 adjustoring
 antistreptococcic
