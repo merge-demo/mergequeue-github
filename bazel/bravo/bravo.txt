@@ -13202,7 +13202,7 @@ breadthless 1
 boshes
 brevirostrines
 bosjesman
-blazonry
+blazonry 1
 blushless
 bizen 1
 boustrophedonic
