@@ -5755,7 +5755,7 @@ goldweed
 grecizes
 geometrical
 gunfighter
-glossoptosis
+glossoptosis 1
 gloomth
 gradin 1
 goings
