@@ -4779,7 +4779,7 @@ aorists
 aeriality 1
 angiasthenia
 acmaea
-aerials
+aerials 1
 asuri
 agrologically
 aeric
