@@ -25023,7 +25023,7 @@ cordilleras
 cordinar
 cordlessly
 crucifyfied
-cordlike
+cordlike 1
 configured
 cordobas
 cordon 1
