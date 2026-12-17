@@ -12825,7 +12825,7 @@ evangelicity 1
 ensepulchered
 ecanda
 edgeways
-excavation
+excavation 1
 empacket
 elinguated
 eroticization
