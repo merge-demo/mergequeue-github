@@ -23613,7 +23613,7 @@ aked
 allochthonous
 aimed
 auntish
-auntly
+auntly 1
 auntlier
 auntliest
 auntlike
