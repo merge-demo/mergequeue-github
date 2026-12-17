@@ -77,7 +77,7 @@ babelism
 blepharoblennorrhea 1
 balanite
 ballfield
-babelize
+babelize 1
 beshlik
 babels
 belinda
