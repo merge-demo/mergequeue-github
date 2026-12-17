@@ -3589,7 +3589,7 @@ flenches
 freedstool
 forgetable 1
 fractabling
-foreskirt
+foreskirt 1
 fixates 1
 fenceful
 florigraphy
