@@ -11377,7 +11377,7 @@ equiparation 1
 evenness
 endocrin
 exalters
-expensefulness 1
+expensefulness 2
 eccyesis
 exaristate
 embolism
