@@ -2678,7 +2678,7 @@ iecxabt
 iecyvgtof
 ieczfplstz
 iecznk
-iedbcq
+iedbcq 1
 iedc 1
 ieddaolosptu
 iede
