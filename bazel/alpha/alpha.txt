@@ -4275,7 +4275,7 @@ adrenalin
 aparejo
 adrenalize
 alnoite
-amianth 1
+amianth 2
 archconspirator
 anneslia
 acilius
