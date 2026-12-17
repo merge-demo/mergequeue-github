@@ -13877,7 +13877,7 @@ disterminate
 declaimant
 disrobed
 dustily
-disthroned
+disthroned 1
 doltish
 disty 1
 dotardy 1
