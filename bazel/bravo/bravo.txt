@@ -16039,7 +16039,7 @@ brahmanaspati
 bludgeoning 1
 bishoprics
 bronk 1
-boxwallah
+boxwallah 1
 burgullian
 brontides
 bromeliaceae
