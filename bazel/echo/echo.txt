@@ -7115,7 +7115,7 @@ episcenia
 excerpting
 envelope
 exurbanites
-envelopments 1
+envelopments 2
 endpaper
 envelops
 euphorbiaceous
