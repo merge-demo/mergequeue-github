@@ -6820,7 +6820,7 @@ garle
 glutimate
 gonococci 1
 glossopharyngeus
-gratuitous
+gratuitous 1
 gregarinida
 gonococcocci
 gonopore
