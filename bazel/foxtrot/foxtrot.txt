@@ -7914,7 +7914,7 @@ foreseeable 1
 futchel
 footeite
 ferd
-footslog
+footslog 1
 fletching
 foreseer
 foresees
