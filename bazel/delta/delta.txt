@@ -1536,7 +1536,7 @@ dieugard
 dynamisms
 dupondius
 dedoggerelize
-deacons 1
+deacons 2
 demobilizes
 diphygenic
 deactivate
