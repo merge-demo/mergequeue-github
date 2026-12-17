@@ -25100,7 +25100,7 @@ armorplated
 axiate 1
 atmos
 archeress
-amphicondyla
+amphicondyla 1
 axiferous
 antimonarchists
 argumentation
