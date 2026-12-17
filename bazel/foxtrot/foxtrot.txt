@@ -3868,7 +3868,7 @@ fiberscope
 forgiveable
 fungistat
 flavanthrene
-favous 1
+favous 2
 fimbriating
 farcer
 frizette
