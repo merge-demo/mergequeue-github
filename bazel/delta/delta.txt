@@ -10228,7 +10228,7 @@ dinnerly
 decillionth 1
 dishcross
 doblons
-diphthong
+diphthong 1
 defibrination
 desobligeant
 decoys
