@@ -523,7 +523,7 @@ chainmaking 1
 cadet
 canonize
 cadets
-cataleptoid
+cataleptoid 1
 cadetship
 counterstamp
 cadettes
