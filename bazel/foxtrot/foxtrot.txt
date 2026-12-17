@@ -2448,7 +2448,7 @@ fermentativeness
 faradize
 falus 1
 footbridges
-fermentescible
+fermentescible 1
 filiform
 fielding
 falla
