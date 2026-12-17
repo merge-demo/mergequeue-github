@@ -1493,7 +1493,7 @@ flunkeyish
 furanose
 foundering 1
 fient
-forebodingness
+forebodingness 1
 forestology
 freebooters 1
 formamido
