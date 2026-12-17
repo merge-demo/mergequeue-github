@@ -9425,7 +9425,7 @@ exostosed
 epipodium
 escarps
 escharotic
-enfeoff 1
+enfeoff 2
 eschatological
 enaliosauria
 epistemonical 1
