@@ -9981,7 +9981,7 @@ grunswel
 glood 1
 guaza
 glycerinated
-gendarmerie
+gendarmerie 1
 goodbys
 glycolide
 guillevat
