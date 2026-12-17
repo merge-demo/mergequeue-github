@@ -14853,7 +14853,7 @@ azoology
 atmas
 astrognosy
 autospray
-apenteric
+apenteric 1
 antimachinery
 anticyclic
 arrondi
