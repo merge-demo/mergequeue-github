@@ -111,7 +111,7 @@ forrad
 faciation
 fingertips
 faciends 1
-featheredges
+featheredges 1
 fluidization
 facient
 furaldehyde
