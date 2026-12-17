@@ -18285,7 +18285,7 @@ biovulate
 buggane
 buffoonism
 bamah 1
-buttyman
+buttyman 1
 biblioclast
 backwashing
 bowless
