@@ -8831,7 +8831,7 @@ griddler
 galleys
 gentianaceous 1
 gallus
-globate
+globate 1
 griege 1
 gm
 gunne
