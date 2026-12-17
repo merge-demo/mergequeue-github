@@ -2021,7 +2021,7 @@ camisadoes
 classicising
 cloddy
 camisard
-capsicins
+capsicins 1
 curcuddoch
 critickin
 criticised 1
