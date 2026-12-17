@@ -8834,7 +8834,7 @@ gallus
 globate
 griege 1
 gm
-gunne
+gunne 1
 gadabout
 greegrees
 geoprumnon
