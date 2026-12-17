@@ -3126,7 +3126,7 @@ daubing
 dentated
 dislade 1
 defamed
-dilogical
+dilogical 1
 duxes
 disestablisher
 disbodied
