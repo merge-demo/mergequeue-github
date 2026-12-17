@@ -559,7 +559,7 @@ figless
 frim
 foxwood
 federative 1
-fallectomy
+fallectomy 1
 forebays
 fussbudgets
 fallen 1
