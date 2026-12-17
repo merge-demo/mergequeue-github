@@ -27596,7 +27596,7 @@ caterwauled
 covillager
 covine
 clinquant
-censes
+censes 1
 cymatium
 coving
 carapus
