@@ -12434,7 +12434,7 @@ ea
 entorganism
 exigently
 exhilaratingly
-encasserole
+encasserole 1
 endite 1
 easting
 epifaunas
