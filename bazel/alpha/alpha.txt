@@ -17799,7 +17799,7 @@ antiquitarian
 antiproductionist
 arrantness
 anthophoridae
-apportioning
+apportioning 1
 analphabetic
 agent
 assertory
