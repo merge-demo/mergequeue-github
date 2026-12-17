@@ -528,7 +528,7 @@ dalmania
 disobliged
 dalmanites
 discocarpous
-dalmatic
+dalmatic 1
 dalt
 dawen 1
 dalton
