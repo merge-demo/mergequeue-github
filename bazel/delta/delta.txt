@@ -16410,7 +16410,7 @@ doxastic
 doxasticon 1
 dghaisa
 doxie
-distad
+distad 1
 dhoora
 doxography
 decolourise
