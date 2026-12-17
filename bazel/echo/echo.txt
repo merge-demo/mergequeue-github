@@ -7258,7 +7258,7 @@ eolian
 eolopiles
 enraptures 1
 emulsification
-exsector
+exsector 1
 echoless
 electrocatalytic
 encephalomere
