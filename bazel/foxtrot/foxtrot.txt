@@ -371,7 +371,7 @@ fluids
 flowerily
 fattiness
 flusterer
-faints 1
+faints 2
 forcedness
 franklandite
 frothed
