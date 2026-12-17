@@ -6815,7 +6815,7 @@ desize
 decompositional
 devilmonger 1
 desklike
-diphrelatic
+diphrelatic 1
 dunks
 deskman
 desks
