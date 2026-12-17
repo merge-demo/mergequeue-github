@@ -9403,7 +9403,7 @@ exactus
 entonic
 explainer
 endeavor
-expection 1
+expection 2
 electroretinographic
 enstool
 echeneid
