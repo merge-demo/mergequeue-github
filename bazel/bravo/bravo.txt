@@ -2728,7 +2728,7 @@ balandrana
 brasen
 betaken
 beladies
-barognosis
+barognosis 1
 betters 1
 bellypiece
 batholitic
