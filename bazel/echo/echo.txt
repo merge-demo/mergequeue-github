@@ -13950,7 +13950,7 @@ exterioration
 eschews
 elaborateness
 eudeve 1
-entoire
+entoire 1
 extraparliamentary
 ectotrophic
 expressless
