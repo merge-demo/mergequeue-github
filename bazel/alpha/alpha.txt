@@ -12898,7 +12898,7 @@ amphithurthura
 antirumor 1
 apperceiving
 ambulate
-anglistics
+anglistics 1
 arryish
 anglogaea
 anthemwise
