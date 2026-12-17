@@ -2239,7 +2239,7 @@ barbarities
 barbarization
 boucle 1
 begoggled
-brigid
+brigid 1
 bijective
 bioecology
 birdclapper
