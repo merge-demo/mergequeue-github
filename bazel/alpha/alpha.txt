@@ -20435,7 +20435,7 @@ appeared
 adaptively
 anaglyphoscope
 argylls
-autosymnoia
+autosymnoia 1
 alme 2
 artemision
 artemisium
