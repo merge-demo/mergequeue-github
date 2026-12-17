@@ -4838,7 +4838,7 @@ encompassment
 embira
 excusation
 episiotomy 1
-echard
+echard 1
 embosks
 encores
 enemas
