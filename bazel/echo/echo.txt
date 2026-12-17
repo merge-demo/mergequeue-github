@@ -4493,7 +4493,7 @@ erth 1
 enceinte
 entozoology
 entozoal
-endolabyrinthitis
+endolabyrinthitis 1
 encephalomyelopathy
 encenter
 ensilage
