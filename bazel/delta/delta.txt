@@ -14393,7 +14393,7 @@ dephlogisticated
 dolicholus
 divaricator 1
 divast
-doubtable
+doubtable 1
 divebomb
 dogmatists 1
 divellent
