@@ -1459,7 +1459,7 @@ eelpout
 effort
 ethmovomer
 environic
-emmenic
+emmenic 1
 emeline 1
 ergonomic
 ethiopian
