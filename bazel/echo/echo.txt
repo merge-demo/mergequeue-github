@@ -3964,7 +3964,7 @@ euxanthin
 euskara
 extremistic
 encephalic 1
-emotioned
+emotioned 1
 emotionize
 eugregarinida
 epimeron
