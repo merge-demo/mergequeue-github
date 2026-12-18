@@ -14342,7 +14342,7 @@ chronometry
 circumstantiality
 circumstantialities
 circumstantialness
-circumstantiate
+circumstantiate 1
 circumstantiating
 circumstantiation
 circumstellar
