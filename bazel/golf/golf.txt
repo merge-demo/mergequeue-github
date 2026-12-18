@@ -8768,7 +8768,7 @@ goo
 galyak
 guacharoes
 gymnastically 1
-gorge
+gorge 1
 greenling
 grogram
 glaserite
