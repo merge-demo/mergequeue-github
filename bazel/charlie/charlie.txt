@@ -25707,7 +25707,7 @@ cleanhandedness 1
 cistophoric
 coppiced
 crepitate
-circumrotating
+circumrotating 1
 corresponded
 correspondence
 correspondences
