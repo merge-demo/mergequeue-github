@@ -6564,7 +6564,7 @@ entasis
 extreat
 emiction 1
 endothelioma
-eclectic
+eclectic 1
 engroove
 entelechies 1
 entomologic
