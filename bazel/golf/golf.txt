@@ -8597,7 +8597,7 @@ guerdonless
 gestic 1
 gibbeting
 geothermometer
-gaufrettes
+gaufrettes 1
 glucose
 geometrizing
 graziers
