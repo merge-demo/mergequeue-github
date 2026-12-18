@@ -6033,7 +6033,7 @@ dipyramidal
 dodge
 deputational
 driegh 1
-dandiprat
+dandiprat 1
 disappoint
 deliberatively
 diverticula
