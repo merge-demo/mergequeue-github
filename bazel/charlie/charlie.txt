@@ -11663,7 +11663,7 @@ conjugably 1
 cequi
 clerkdoms
 cardiopneumatic
-cholla
+cholla 1
 cryogen
 criniger
 chollas
