@@ -10756,7 +10756,7 @@ elderbush
 euphonic
 enid
 ephemerae
-enclaret
+enclaret 1
 endorsee 1
 extort
 ephemeran
