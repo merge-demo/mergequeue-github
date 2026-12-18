@@ -6238,7 +6238,7 @@ flugel
 frettingly
 foreleg
 flatlet 1
-fiji
+fiji 1
 forerunnership
 factotums
 farmerish
