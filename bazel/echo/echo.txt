@@ -13970,7 +13970,7 @@ emceed 1
 embosked 1
 enwreathed
 endears
-exundance
+exundance 1
 exsuperance
 extraperiosteal
 engem
