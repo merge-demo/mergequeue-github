@@ -11048,7 +11048,7 @@ chiselling
 coevolvedcoevolves
 collectable
 chiselmouth
-chisels 1
+chisels 2
 chisled
 clarkeites
 conichalcite
