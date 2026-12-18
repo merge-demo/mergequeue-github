@@ -6558,7 +6558,7 @@ cardmaker 1
 commissionated
 caws
 cholecystorrhaphy
-caxiri
+caxiri 1
 clannish
 commissaries
 caxon
