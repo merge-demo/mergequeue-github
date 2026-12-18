@@ -3598,7 +3598,7 @@ exhibitable
 euclea
 egocerus
 exemplifies 1
-extravehicular
+extravehicular 1
 emulable
 embowelling
 egocentric
