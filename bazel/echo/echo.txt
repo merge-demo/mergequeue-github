@@ -8647,7 +8647,7 @@ erelong
 extractor 1
 enervous
 exceptionable
-expels
+expels 1
 emphyteuta
 elutriating
 emergently
