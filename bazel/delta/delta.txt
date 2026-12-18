@@ -105,7 +105,7 @@ deflocculated
 diphenylquinomethane
 detentive
 dactylotheca
-deactivated
+deactivated 1
 dactylozooid
 decoratively
 dreamage
