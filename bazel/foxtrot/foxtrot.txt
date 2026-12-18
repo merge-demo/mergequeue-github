@@ -177,7 +177,7 @@ fabulous
 fourquine
 factiously 1
 forthought
-feather
+feather 1
 flirtable
 fanmaker
 fragmentizing
