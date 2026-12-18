@@ -4561,7 +4561,7 @@ embarkation
 encephalotome
 edomite
 ethics 1
-epionynychia
+epionynychia 1
 euphony
 epagoge
 echinodermal
