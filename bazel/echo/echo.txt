@@ -9282,7 +9282,7 @@ eugeosynclinal
 epitaphize 1
 elytrin
 errors
-estramazone 1
+estramazone 2
 ecrustaceous
 electroethereal
 erse
