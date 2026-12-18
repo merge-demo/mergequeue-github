@@ -512,7 +512,7 @@ cadenette
 corregidores
 cellobiose 1
 crapple
-coascend
+coascend 1
 characterologically
 cadenzas
 cees
