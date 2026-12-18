@@ -5877,7 +5877,7 @@ gallinaceous
 graphometrist 1
 ganglionary
 gallywasp
-gyle
+gyle 1
 glucosaemia
 glucinium
 genteelest 1
