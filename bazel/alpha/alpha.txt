@@ -16155,7 +16155,7 @@ akov 1
 ashcan
 antisine
 alcedines
-abiotically
+abiotically 1
 antisiphon
 advenae
 appall
