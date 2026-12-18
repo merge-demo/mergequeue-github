@@ -6219,7 +6219,7 @@ dawed
 derma
 depleted
 damascened
-digametic
+digametic 1
 dermabrasion
 dithyramb 1
 degrades
