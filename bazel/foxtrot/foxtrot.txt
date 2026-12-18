@@ -9679,7 +9679,7 @@ formulating 1
 facty
 femoral
 fingerroot 1
-functorial
+functorial 1
 filch
 filosofe
 fanit
