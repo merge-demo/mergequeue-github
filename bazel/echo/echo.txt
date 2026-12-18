@@ -4415,7 +4415,7 @@ emphasised
 electrobioscopy
 endoparasite
 environmentally
-encanthis 1
+encanthis 2
 expectorations
 enfacing
 ensigncies
