@@ -16753,7 +16753,7 @@ dratting 1
 draught
 distal
 draughtboard
-daub
+daub 1
 draughtier
 divulsive
 decastylos
