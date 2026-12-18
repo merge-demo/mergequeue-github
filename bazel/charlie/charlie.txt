@@ -7824,7 +7824,7 @@ caenogenesis
 cichloid 1
 cerviciplex
 cervicispinal
-cervicitis
+cervicitis 1
 cervicoauricular
 chippable
 cervicobasilar
