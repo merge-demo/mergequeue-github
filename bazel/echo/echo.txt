@@ -3235,7 +3235,7 @@ extraschool
 eluctate
 elude
 equant
-eludes
+eludes 1
 educive
 extroversively
 exaltedly
