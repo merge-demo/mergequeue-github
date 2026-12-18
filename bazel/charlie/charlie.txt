@@ -6415,7 +6415,7 @@ cerebromedullary
 calcareosiliceous
 coulterneb
 copsing
-compurgatorial
+compurgatorial 1
 collocationable
 condemningly
 cautioner
