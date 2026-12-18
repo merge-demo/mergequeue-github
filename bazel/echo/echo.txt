@@ -1823,7 +1823,7 @@ epithalamy
 ergatogyny
 ectepicondylar
 elbow
-exopodite
+exopodite 1
 eigenvalues
 eudemony 1
 evaginated
