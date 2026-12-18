@@ -12873,7 +12873,7 @@ erethisms 1
 exsert
 endamoeba
 expandedly
-engrace
+engrace 1
 endsheet
 excommunicating
 elvish
