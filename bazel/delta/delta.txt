@@ -6221,7 +6221,7 @@ depleted
 damascened
 digametic
 dermabrasion
-dithyramb 1
+dithyramb 2
 degrades
 drabness
 dipsades
