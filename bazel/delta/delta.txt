@@ -14389,7 +14389,7 @@ durian
 dehydrocorydaline
 desolative 1
 detainable
-dephlogisticated
+dephlogisticated 1
 dolicholus
 divaricator 1
 divast
