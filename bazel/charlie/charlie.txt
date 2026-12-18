@@ -17992,7 +17992,7 @@ corvktte
 consensuses
 colporteur
 coelonavigation
-ceraceous
+ceraceous 1
 chyluria
 colonelcy
 confutative
