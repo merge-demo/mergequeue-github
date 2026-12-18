@@ -13951,7 +13951,7 @@ eschews
 elaborateness
 eudeve 1
 entoire
-extraparliamentary
+extraparliamentary 1
 ectotrophic
 expressless
 epimer
