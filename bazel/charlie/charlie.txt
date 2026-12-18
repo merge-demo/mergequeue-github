@@ -15020,7 +15020,7 @@ civilianize
 civilians
 complementalness
 clothy
-civilisations
+civilisations 1
 choanoid
 countercondemnation
 cipollino
