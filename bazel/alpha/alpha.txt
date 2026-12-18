@@ -9942,7 +9942,7 @@ amaurosis
 alloy 1
 androeccia
 amaze
-airlocks
+airlocks 1
 akroterial
 autotrophy 1
 addict
