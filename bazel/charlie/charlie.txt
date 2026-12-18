@@ -8863,7 +8863,7 @@ cuniform
 cumarone
 cowards
 characterism
-cueing
+cueing 1
 characteristically
 characteristicalness
 cucaracha
