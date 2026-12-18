@@ -12308,7 +12308,7 @@ equilucent 1
 exerce
 equimultiple
 exceptious
-extramarginal
+extramarginal 1
 epanisognathous
 endotracheitis
 equimolecular
