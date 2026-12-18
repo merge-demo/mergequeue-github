@@ -3418,7 +3418,7 @@ gynaeolatry
 gerontotherapy
 gibraltar 1
 galleting
-gyromancy
+gyromancy 1
 gentisate
 giggit
 geometrized
