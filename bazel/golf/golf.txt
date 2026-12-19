@@ -4109,7 +4109,7 @@ gaufer
 gudget
 glorification
 goneoclinic
-gipsywort
+gipsywort 1
 gulgul
 gratifiedly 1
 gilder
