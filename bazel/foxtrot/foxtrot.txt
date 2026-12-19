@@ -4151,7 +4151,7 @@ foramina
 fulk
 felonry
 flexed 1
-fatling
+fatling 1
 fenchyl
 feezed
 fireboy
