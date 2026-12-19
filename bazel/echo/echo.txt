@@ -10667,7 +10667,7 @@ expediment
 easeless 1
 echolocation
 enarbor
-excrements
+excrements 1
 ecrasite
 expeditate
 entwine
