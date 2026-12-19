@@ -12936,7 +12936,7 @@ dimensionless 1
 disomatic
 doubtmonger
 dermostosis
-degreeing
+degreeing 1
 docilities
 dognaping
 discolor
