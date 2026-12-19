@@ -1871,7 +1871,7 @@ dissimulation
 dalespeople
 dispirit
 deliverables
-deboite
+deboite 1
 defet 1
 docimasies
 douc
