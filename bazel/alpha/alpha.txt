@@ -16755,7 +16755,7 @@ antiorthodox
 antikamnia
 aphanitic
 aphetize 1
-armours
+armours 1
 adiposity
 aphidivorous
 aphidolysin
