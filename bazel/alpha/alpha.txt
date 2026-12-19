@@ -16526,7 +16526,7 @@ aortic
 augelite
 amurcous
 analyzers
-aortomalaxis
+aortomalaxis 1
 arabianize 1
 alkaptonuria
 antichoromanic
