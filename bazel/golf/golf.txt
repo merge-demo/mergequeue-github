@@ -9606,7 +9606,7 @@ gemses 1
 gossipmonger
 gr
 ghostwriting
-guzerat
+guzerat 1
 glaucophanization
 gallize
 ginep
