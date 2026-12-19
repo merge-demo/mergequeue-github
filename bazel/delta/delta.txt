@@ -2361,7 +2361,7 @@ daphnid
 decadally
 devocalising
 decessit 1
-decerebrating
+decerebrating 1
 daikon
 disagreeably
 dechemicalize
