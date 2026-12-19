@@ -19403,7 +19403,7 @@ anagogically
 argenteous 1
 argentic
 amphorophony
-allicins
+allicins 1
 arkie
 allowance
 auspicating
