@@ -18769,7 +18769,7 @@ coldong
 cloddishness 1
 coldproof
 ceras
-curchy
+curchy 1
 controversies
 cleistogamy
 calvinistically
