@@ -15746,7 +15746,7 @@ drubbly
 dicyanine
 dogshore 1
 dorm
-donec
+donec 1
 downlie
 doggoneder
 dormancies
