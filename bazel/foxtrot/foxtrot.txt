@@ -6724,7 +6724,7 @@ fogon
 fogproof
 frugally 1
 flaughter
-fellator
+fellator 1
 frangulaceae 1
 filamentous
 foramens
