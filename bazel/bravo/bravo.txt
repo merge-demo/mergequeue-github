@@ -3658,7 +3658,7 @@ balloonfishes 1
 bergut
 batsman
 barrelsful
-besetting
+besetting 1
 benzophenol
 bardolater
 bangia 1
