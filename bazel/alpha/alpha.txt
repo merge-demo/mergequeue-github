@@ -21080,7 +21080,7 @@ amblygon
 ascogone
 abstinency 1
 antipleuritic
-adjournment
+adjournment 1
 anesthetizer
 alabama
 arvos
