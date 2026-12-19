@@ -1614,7 +1614,7 @@ accreditate
 accreditations
 absentmindedness
 autogenuous 1
-alliably
+alliably 1
 arsinoitherium
 argyrosis
 arilliform
