@@ -9998,7 +9998,7 @@ gubernatrix
 goodsome
 geophysically
 graveness
-gargled
+gargled 1
 gelatinify 1
 galago
 grignet
