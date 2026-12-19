@@ -3717,7 +3717,7 @@ frownless
 fiercen
 flavorlessness
 featherers 1
-frail
+frail 1
 feodal
 frousiest
 facebread
