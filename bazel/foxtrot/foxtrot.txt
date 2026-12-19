@@ -2039,7 +2039,7 @@ ferngrower
 frontspiece
 feinter 2
 feudary
-fundi
+fundi 1
 facedown
 faucalize
 fireboat
