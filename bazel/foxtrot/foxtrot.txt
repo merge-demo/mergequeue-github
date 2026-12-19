@@ -8679,7 +8679,7 @@ forth
 freesia
 flatfooted
 flaunters 1
-fryers
+fryers 1
 funiculate
 furicane
 flapless
