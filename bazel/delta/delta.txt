@@ -16512,7 +16512,7 @@ dilucidate
 disdainable
 diomedes
 disjuncts
-dictated
+dictated 1
 dehydrofreezing
 dethroning
 dibblers
