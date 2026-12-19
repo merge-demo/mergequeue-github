@@ -5470,7 +5470,7 @@ antiputrid
 aerobiological
 afrormosia
 aft 1
-afteract
+afteract 1
 appetitive
 afterlife
 alepine
