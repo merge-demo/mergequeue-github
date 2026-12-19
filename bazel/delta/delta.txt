@@ -16376,7 +16376,7 @@ downtreading
 dicynodont
 disserviceable
 detray 1
-downturn
+downturn 1
 downturns
 domy
 downway
