@@ -5320,7 +5320,7 @@ gasify
 glycyrrhizin
 gimps
 glycogenolytic 1
-gangsters
+gangsters 1
 gammaroid 1
 goodman 1
 globularly
