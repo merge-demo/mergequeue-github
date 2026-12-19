@@ -15120,7 +15120,7 @@ bugeyed 1
 brevit
 brevity
 broquineer 1
-brevities
+brevities 1
 bretwalda
 byeworker
 buccinae
