@@ -7674,7 +7674,7 @@ deviance
 dimples
 deviancy 1
 dogcatcher
-disquantity
+disquantity 1
 difform
 deviated
 disenthronement
