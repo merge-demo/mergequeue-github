@@ -20883,7 +20883,7 @@ archshepherd
 asarin
 alecs
 asarite 1
-anatomizable
+anatomizable 1
 ablastemic
 allergist
 amoebean
