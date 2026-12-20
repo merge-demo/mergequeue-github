@@ -20545,7 +20545,7 @@ cosines
 checks
 compendency
 compendia
-correlativity
+correlativity 1
 celtophobe
 compendious
 compendium
