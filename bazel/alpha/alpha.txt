@@ -19582,7 +19582,7 @@ autoslip 1
 almude
 acyls 1
 aryanism
-askari
+askari 1
 arianist
 arianistic
 ampullaceous
