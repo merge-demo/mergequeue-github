@@ -15462,7 +15462,7 @@ antimedievally
 antimelancholic
 attainder
 antimensia
-assented
+assented 1
 anapestic
 antimension
 archisperm
