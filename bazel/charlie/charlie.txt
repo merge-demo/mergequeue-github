@@ -25705,7 +25705,7 @@ centigrado
 crumblingness
 cleanhandedness 1
 cistophoric
-coppiced
+coppiced 1
 crepitate
 circumrotating
 corresponded
