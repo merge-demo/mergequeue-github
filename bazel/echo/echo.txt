@@ -9404,7 +9404,7 @@ entonic
 explainer
 endeavor
 expection 1
-electroretinographic
+electroretinographic 1
 enstool
 echeneid
 escaper
