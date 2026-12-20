@@ -15495,7 +15495,7 @@ cowtail
 competitioner
 constrainable
 chirotonsor
-clarre
+clarre 1
 clarseach
 corrodes
 clarsech
