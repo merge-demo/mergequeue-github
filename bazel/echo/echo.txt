@@ -9920,7 +9920,7 @@ exude
 exoculated
 enskies 1
 extravertive
-effemination
+effemination 1
 epidermatic
 expiatoriness
 economizer
