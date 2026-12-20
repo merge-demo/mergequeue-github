@@ -10632,7 +10632,7 @@ deuteric 1
 detritus
 dunnaged
 diplont
-delisting
+delisting 1
 diplonts
 diplophase
 difficultness
