@@ -8056,7 +8056,7 @@ entertaining
 enteroscope 1
 epiphanise
 ealdormen
-epiphanous
+epiphanous 1
 expansiveness
 expiator
 embarred
