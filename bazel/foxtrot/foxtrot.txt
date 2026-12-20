@@ -3478,7 +3478,7 @@ figgiest 1
 fraternisation
 fecundity
 fleeches
-fanfares
+fanfares 1
 fingerable
 frostfishes 1
 foreseason
