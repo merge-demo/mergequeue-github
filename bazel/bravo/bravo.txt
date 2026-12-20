@@ -9858,7 +9858,7 @@ brasilete 1
 barr
 bytownitite
 babysat
-barnacles
+barnacles 1
 beneficiaries
 bitser
 bitsy
