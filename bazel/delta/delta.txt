@@ -1049,7 +1049,7 @@ darling
 disobligingness
 divorcer 1
 darlingness
-darn
+darn 1
 darndest
 darnels 1
 destandardize
