@@ -4787,7 +4787,7 @@ glar
 gypsy
 givingness 1
 globes
-garrnishable
+garrnishable 1
 gizz
 gorgoniaceous
 gentlewomanly
