@@ -3739,7 +3739,7 @@ erodability
 expedited
 excessiveness
 enslaving
-encumbers
+encumbers 1
 enfetter 1
 embrocates
 erythroid
