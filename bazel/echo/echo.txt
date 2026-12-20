@@ -1516,7 +1516,7 @@ efts
 egad
 elderlies
 encyclopediac 1
-entomophilous
+entomophilous 1
 egalitarians
 evected
 egality
