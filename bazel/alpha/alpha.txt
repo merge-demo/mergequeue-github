@@ -6774,7 +6774,7 @@ affluents
 almagra 1
 amyelinic
 adipocerous
-adopt
+adopt 1
 airbrushing
 amitabha
 airburst
