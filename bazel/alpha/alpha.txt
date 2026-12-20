@@ -23173,7 +23173,7 @@ antifundamentalism 1
 abiding
 altared
 attenuable
-automanipulative
+automanipulative 1
 attenuator
 antitheistic
 aliethmoidal
