@@ -11897,7 +11897,7 @@ except
 escheatment
 eppes
 encolure 1
-entomologise
+entomologise 1
 etheneldeli
 ennui
 enunciatively
