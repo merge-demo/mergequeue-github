@@ -9974,7 +9974,7 @@ bismuthyl 1
 binodous
 brahmic
 berbery
-barrenness
+barrenness 1
 bivector
 biventer 1
 backseat
