@@ -1899,7 +1899,7 @@ foism
 fruitless
 feta
 fleeceless 1
-fremescent
+fremescent 1
 flitched
 fainly
 filicologist
