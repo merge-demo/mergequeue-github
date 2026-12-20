@@ -9828,7 +9828,7 @@ ethnolinguistic
 enamelware 1
 elenchtical 1
 exact
-estrich
+estrich 1
 etagre
 expurgator
 eikon
