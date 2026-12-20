@@ -7605,7 +7605,7 @@ cerebrifugal
 cartoonists
 cerebrize
 cerebrocardiac
-chairman 1
+chairman 2
 cerebroganglionic
 cerebroid
 cirrhosed
