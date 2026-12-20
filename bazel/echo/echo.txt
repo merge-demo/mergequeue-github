@@ -9407,7 +9407,7 @@ expection 1
 electroretinographic
 enstool
 echeneid
-escaper
+escaper 1
 embodied
 enfranchiser
 extent
