@@ -2480,7 +2480,7 @@ frecket
 foliously 1
 flabile
 filarious
-foamlike
+foamlike 1
 fris
 fibrinoid
 fry
