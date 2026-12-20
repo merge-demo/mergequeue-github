@@ -6976,7 +6976,7 @@ empusa
 expressed 1
 etherializing
 echinodermata
-eugenesic
+eugenesic 1
 electrophototherapy
 epipodiale
 excipular
