@@ -1943,7 +1943,7 @@ estoppal 1
 eurypterid
 elaphe
 essenical
-ejected
+ejected 1
 eupatorine
 epinette
 empathically
