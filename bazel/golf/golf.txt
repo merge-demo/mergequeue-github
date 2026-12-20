@@ -3680,7 +3680,7 @@ glops
 gurgly
 governorships
 gadgeteers
-glyptician
+glyptician 1
 gnomoniaceae
 gametes
 gutturotetany
