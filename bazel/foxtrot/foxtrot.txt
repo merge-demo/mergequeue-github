@@ -1116,7 +1116,7 @@ fervidness 1
 fusileer
 frizzling
 farthing
-foresay
+foresay 1
 fluffing
 feverishness
 fractional
