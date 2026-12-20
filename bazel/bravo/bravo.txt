@@ -17614,7 +17614,7 @@ bowdlerized
 burring
 bearlet
 burglarizing
-bradykinetic
+bradykinetic 1
 bulldozes
 backster
 belduque
