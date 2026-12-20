@@ -10220,7 +10220,7 @@ dismalities
 dinkiest
 defrauded
 dinking
-defatting
+defatting 1
 dinkum
 detractory
 duroc
