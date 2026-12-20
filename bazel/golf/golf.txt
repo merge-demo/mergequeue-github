@@ -7884,7 +7884,7 @@ grammatics 1
 gastropodous
 galik
 graved
-grammatistical
+grammatistical 1
 gratinated
 giglots 1
 grammatite
