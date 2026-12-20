@@ -11884,7 +11884,7 @@ chordee 1
 choriso
 cst
 contradictive
-chording
+chording 1
 chorditis
 circumferentor
 cecidomyian
