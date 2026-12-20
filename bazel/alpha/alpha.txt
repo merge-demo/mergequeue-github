@@ -7552,7 +7552,7 @@ adagietto
 alburn
 autotoxin
 albutannin
-aswoon
+aswoon 1
 abolitionise
 acetal
 aquamanale
