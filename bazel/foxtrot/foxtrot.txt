@@ -958,7 +958,7 @@ farceuses
 flenched 1
 facetiousness
 fluorids
-frape
+frape 1
 fastigiums
 forkers
 formalizer
