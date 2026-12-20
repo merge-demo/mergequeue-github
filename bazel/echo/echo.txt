@@ -561,7 +561,7 @@ eavesdropper
 equatorially
 excommunicatory
 encrimson
-echinomys 1
+echinomys 2
 entrained
 erythrene
 escolars
