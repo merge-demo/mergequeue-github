@@ -16153,7 +16153,7 @@ amassers
 afterchance
 akov 1
 ashcan
-antisine
+antisine 1
 alcedines
 abiotically
 antisiphon
