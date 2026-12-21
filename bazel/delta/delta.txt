@@ -8429,7 +8429,7 @@ ditties
 dialogers
 dexies
 deflater
-devide
+devide 1
 deconcentrator 1
 deported
 deliver
