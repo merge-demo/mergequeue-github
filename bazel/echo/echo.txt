@@ -5413,7 +5413,7 @@ explicators 1
 esquiline
 empyreum
 eophyte 1
-eccentrometer
+eccentrometer 1
 endothermal
 endothermy
 ectopatagia
