@@ -6374,7 +6374,7 @@ ensheathing 1
 eruditely
 endoangiitis
 enshelter
-echoize
+echoize 1
 ellice
 enthrals
 evenfalls
