@@ -12934,7 +12934,7 @@ dowment
 deniability
 dimensionless 1
 disomatic
-doubtmonger
+doubtmonger 1
 dermostosis
 degreeing
 docilities
