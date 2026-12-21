@@ -3411,7 +3411,7 @@ bedsores
 blushing
 bulletmaker
 bastardism 1
-blather 1
+blather 2
 bastardized
 bastardizes
 bastardliness
