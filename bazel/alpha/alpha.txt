@@ -7183,7 +7183,7 @@ alack
 amole
 airworthiness 1
 anadromous
-alacran
+alacran 1
 advertized
 automatic
 ameloblast
