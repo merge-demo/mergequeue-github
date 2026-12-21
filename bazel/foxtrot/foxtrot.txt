@@ -4766,7 +4766,7 @@ fulmination 1
 follies
 flagellations
 fieldstrip
-fingal
+fingal 1
 footwalls
 feif
 filipino
