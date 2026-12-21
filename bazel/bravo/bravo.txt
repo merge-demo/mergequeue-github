@@ -3509,7 +3509,7 @@ barbered
 bowerwoman 1
 bovista
 bouchal
-bulldoggishly
+bulldoggishly 1
 bubos
 bogglish
 broadax
