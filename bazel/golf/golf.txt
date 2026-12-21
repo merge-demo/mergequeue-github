@@ -8715,7 +8715,7 @@ grassflat
 gastrodisc
 growler
 guaranteing 1
-golosh
+golosh 1
 gnathonic
 girosols
 guazuma
