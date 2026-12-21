@@ -9196,7 +9196,7 @@ becrimes 1
 belitter
 bumbee
 bipaschal
-buffin 1
+buffin 2
 biped
 bipedal
 beggared
