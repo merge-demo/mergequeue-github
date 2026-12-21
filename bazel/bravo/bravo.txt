@@ -3226,7 +3226,7 @@ basilarchia
 beware 1
 blotchily
 basilary
-basilateral
+basilateral 1
 bowker
 balak
 basilect
