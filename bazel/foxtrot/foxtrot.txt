@@ -11728,7 +11728,7 @@ forecool
 futurition
 fashionably 1
 fratority
-figurational
+figurational 1
 futurologist
 fluorinations
 funebrous
