@@ -56,7 +56,7 @@ corder
 cabbage
 chuffily
 commends
-coup
+coup 1
 chlorophyll
 cabbagehead
 cabbageheaded
