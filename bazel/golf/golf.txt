@@ -2448,7 +2448,7 @@ gemmulation 1
 graniferous
 gotched
 glycohemia
-ghoulish
+ghoulish 1
 globally
 gastraeum
 ghettoed
