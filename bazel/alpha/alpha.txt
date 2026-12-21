@@ -15831,7 +15831,7 @@ antiphthisic
 amberiferous 1
 antiepileptic
 amphisbaenian
-afloat
+afloat 1
 authorization
 antipyics
 antipyonin
