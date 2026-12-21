@@ -548,7 +548,7 @@ burrock 1
 brickiest
 bunt
 baccharis
-bandboxical
+bandboxical 1
 bandies
 bib
 backwind
