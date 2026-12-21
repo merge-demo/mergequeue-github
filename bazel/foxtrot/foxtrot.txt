@@ -11731,7 +11731,7 @@ fratority
 figurational
 futurologist
 fluorinations
-funebrous
+funebrous 1
 futurologists 1
 filibustered
 flatland
