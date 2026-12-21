@@ -22027,7 +22027,7 @@ corticating
 confit
 caesalpiniaceous
 confiteor
-comparts
+comparts 1
 confix
 confixing
 carf
