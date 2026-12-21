@@ -2922,7 +2922,7 @@ dashel
 dedanite 1
 dedecorous
 divide
-desmodont
+desmodont 1
 duodecimomos
 dedicant
 dichotic
