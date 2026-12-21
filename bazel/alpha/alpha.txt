@@ -22830,7 +22830,7 @@ atmologic
 anisotropous
 alterability 1
 albopannin
-arya
+arya 1
 atmometric
 allheal
 atmosphereful
