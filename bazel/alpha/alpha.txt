@@ -11078,7 +11078,7 @@ abatic
 amove
 achakzai
 amylolytic
-ampangabeite
+ampangabeite 1
 archsin
 accessor
 alliances
