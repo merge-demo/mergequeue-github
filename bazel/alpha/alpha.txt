@@ -18453,7 +18453,7 @@ aquincubital 1
 avern
 arbitrager
 arbitragers
-atinga
+atinga 1
 arbitragist
 albuminiferous
 apparition
