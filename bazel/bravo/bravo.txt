@@ -8136,7 +8136,7 @@ brocked
 brachydactylic 1
 bespreading
 blossomed
-bivalencies
+bivalencies 1
 bloodbird
 bateaux
 bieldy
