@@ -6079,7 +6079,7 @@ gonzo
 gallature
 grinding 2
 gnathostomata
-gastrocnemial
+gastrocnemial 1
 gypsography 1
 gph
 gnats
