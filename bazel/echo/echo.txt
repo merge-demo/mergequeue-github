@@ -7062,7 +7062,7 @@ englishry
 engilded
 evangely
 evidencive 1
-endotropic
+endotropic 1
 environment
 embolic
 entwines
