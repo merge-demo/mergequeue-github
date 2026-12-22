@@ -4417,7 +4417,7 @@ endoparasite
 environmentally
 encanthis 1
 expectorations
-enfacing
+enfacing 1
 ensigncies
 endosmometric
 eubacteria
