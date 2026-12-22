@@ -24616,7 +24616,7 @@ copyread
 copyreader
 copyreaders
 caudalward
-copyreading
+copyreading 1
 curiosos
 copyrightable
 copyrighter
