@@ -9941,7 +9941,7 @@ crescographic
 caseconv 1
 chaoses
 comedians
-chenet
+chenet 1
 chirotony
 calangay
 climactically
