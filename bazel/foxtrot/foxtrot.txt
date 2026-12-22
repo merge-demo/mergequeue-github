@@ -7272,7 +7272,7 @@ footiest
 ferbam 1
 fenestrate 1
 failance 1
-furazan
+furazan 1
 freesheet
 figuring
 fiants
