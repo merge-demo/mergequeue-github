@@ -14637,7 +14637,7 @@ checkmating
 catch
 concomitancy 1
 cystopyelitis
-coquelicot
+coquelicot 1
 cystoplegia
 cystoproctostomy
 cystopteris
