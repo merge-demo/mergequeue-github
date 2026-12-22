@@ -11554,7 +11554,7 @@ ess 1
 extypal
 extraburghal
 elenchus
-encodement
+encodement 1
 embrittled
 errantness
 ennoy
