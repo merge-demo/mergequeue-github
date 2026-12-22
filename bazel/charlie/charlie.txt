@@ -1061,7 +1061,7 @@ calcariferous 1
 cribo
 choristry
 calcariform
-chugalugs
+chugalugs 1
 calcate
 cadish
 calceate
