@@ -30291,7 +30291,7 @@ compressions
 crumpled
 chorten
 crumply
-cargoose
+cargoose 1
 crumps
 convoluted
 cycad
