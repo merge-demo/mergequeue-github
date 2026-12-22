@@ -18876,7 +18876,7 @@ archidiaconate
 archididascalos
 arouse
 archidome
-astronomers
+astronomers 1
 audient
 anaemia
 antipolitics
