@@ -3415,7 +3415,7 @@ greenwing 1
 gulpiest
 greco
 gynaeolatry
-gerontotherapy
+gerontotherapy 1
 gibraltar 1
 galleting
 gyromancy
