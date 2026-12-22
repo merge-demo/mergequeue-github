@@ -9194,7 +9194,7 @@ bipartitely
 buffer
 becrimes 1
 belitter
-bumbee
+bumbee 1
 bipaschal
 buffin 1
 biped
