@@ -8992,7 +8992,7 @@ allose
 allosyndetic
 autoregulatory
 aureolas
-allosome
+allosome 1
 allosteric
 allotee
 allotelluric 1
