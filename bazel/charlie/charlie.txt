@@ -9445,7 +9445,7 @@ cladoselachea 1
 cheapos
 clovene
 cullises
-cheare
+cheare 1
 cheat
 comprehensor
 cheatableness
