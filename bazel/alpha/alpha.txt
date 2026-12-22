@@ -25104,7 +25104,7 @@ amphicondyla
 axiferous
 antimonarchists
 argumentation
-apothegms
+apothegms 1
 abaptistum
 annealed
 axilemmas
