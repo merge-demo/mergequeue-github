@@ -6010,7 +6010,7 @@ ethrog
 equiexcellency 1
 expanding
 epilated
-enjoinders
+enjoinders 1
 expatiatingly
 enjoiner
 excubant
