@@ -169,7 +169,7 @@ expressive
 elses
 escallop
 enticed
-echinostome 1
+echinostome 2
 echidna
 earthmaker
 engelmanni 1
