@@ -9922,7 +9922,7 @@ forsythias 1
 ferromagnetism
 furze
 friesian
-fittable
+fittable 1
 friezer
 fiercely
 frig
