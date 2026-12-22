@@ -7399,7 +7399,7 @@ extollment
 everywhither
 earthmoving
 epembryonic
-equipollency
+equipollency 1
 eyres
 epencephala
 embittering
