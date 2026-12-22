@@ -17096,7 +17096,7 @@ coadaptations
 californium
 coadapting 1
 chauliodes
-crystals
+crystals 1
 cyclohexane
 chemotherapeutic
 coccygalgia
