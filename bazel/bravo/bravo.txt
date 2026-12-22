@@ -14213,7 +14213,7 @@ bisectional 1
 bradydactylia
 bisulfide
 bepowder 1
-belamour
+belamour 1
 bradypeptic
 bradyphrasia
 bradyphrenia
