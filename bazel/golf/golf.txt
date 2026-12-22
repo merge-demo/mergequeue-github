@@ -8179,7 +8179,7 @@ geotaxy
 groomsmen 1
 grapeflower 1
 grapefruit 1
-goos
+goos 1
 gazers
 grapelike
 gazingstock
