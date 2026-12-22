@@ -7235,7 +7235,7 @@ decertify
 dolorous
 damnified
 detectible 1
-detection
+detection 1
 diamantiferous
 deadlight
 disparatum
