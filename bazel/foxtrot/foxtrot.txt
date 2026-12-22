@@ -6656,7 +6656,7 @@ fulgurating
 flossing 1
 forenotice
 foemanship
-fripperer
+fripperer 1
 fecifork
 foemen
 forethoughtfully
