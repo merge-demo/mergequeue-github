@@ -22897,7 +22897,7 @@ considerableness
 chondrofibromatous
 considerably
 compreg
-coalizing
+coalizing 1
 considerate
 codiaeum
 cephalometer
