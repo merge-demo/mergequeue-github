@@ -1176,7 +1176,7 @@ emulsive
 evanished
 educatability
 eident 1
-educatable 1
+educatable 2
 educatedness
 electrolyzable
 eudiometric
