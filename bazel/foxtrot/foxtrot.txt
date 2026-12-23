@@ -7633,7 +7633,7 @@ frankmarriage
 filling
 falces
 fools
-faluns
+faluns 1
 fubby
 forefield
 factitiousness
