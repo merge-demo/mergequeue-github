@@ -10474,7 +10474,7 @@ deda
 dotty
 diphtheric
 denticeti
-diphtheritically
+diphtheritically 1
 disarraying 1
 dourly
 dishonesties
