@@ -10652,7 +10652,7 @@ fivepence 1
 fitments
 forenamed
 florican
-fundamental
+fundamental 1
 fidicinal
 foodstuffs
 fruitiness
