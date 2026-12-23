@@ -11181,7 +11181,7 @@ isxgpwr
 isxgq 1
 isxhbgjd
 isxko
-isxlurgw
+isxlurgw 1
 isxmkfocq
 isxnppuwq
 isxpakamcoco
