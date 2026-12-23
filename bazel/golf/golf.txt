@@ -4579,7 +4579,7 @@ girellidae
 grotesqueries
 gurts 1
 greenhorns 1
-gluelike
+gluelike 1
 gyrencephala
 gravicembalo 1
 gutturalized
