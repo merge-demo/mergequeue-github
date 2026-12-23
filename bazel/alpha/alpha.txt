@@ -19334,7 +19334,7 @@ arere
 arerola
 arest 1
 aretaics
-arete
+arete 1
 automatist
 alkaliferous
 abluent
