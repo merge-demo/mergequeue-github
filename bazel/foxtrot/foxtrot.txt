@@ -5379,7 +5379,7 @@ foredetermine
 flunkyistic 1
 forthset
 flutists
-fleche 1
+fleche 2
 forelady
 folliculate
 flechettes
