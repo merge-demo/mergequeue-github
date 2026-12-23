@@ -18014,7 +18014,7 @@ babbitt
 busk
 barlock 1
 burghmoot
-bicornuous
+bicornuous 1
 bromise
 busket
 baseness
