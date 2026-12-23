@@ -4045,7 +4045,7 @@ extensibleness
 epirogenetic
 evaporative 1
 exedent
-evidenced
+evidenced 1
 esuriency
 evangelize
 ensafe
