@@ -7789,7 +7789,7 @@ affenpinscher
 absinthine
 academias
 aphidicide 1
-albolith
+albolith 1
 aldazine
 antithrombic
 aldoheptose
