@@ -15782,7 +15782,7 @@ dorr
 doomage 1
 deflorations
 dorsa
-dentiparous
+dentiparous 1
 demountability
 dramatizer
 diallela
