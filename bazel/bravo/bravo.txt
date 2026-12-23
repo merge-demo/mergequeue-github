@@ -6959,7 +6959,7 @@ bushbashing
 bastillion
 bearherd
 bedsite
-bestrid 1
+bestrid 2
 beslimes
 backsheesh
 breme
