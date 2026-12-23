@@ -6043,7 +6043,7 @@ flanker
 fictionise 1
 fluoresce
 fleam
-finking 1
+finking 2
 fractal
 fluviology
 fibromas
