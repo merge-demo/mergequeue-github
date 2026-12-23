@@ -332,7 +332,7 @@ galactogenetic
 gappiest
 guarantee
 gravigrada 1
-galactolipide
+galactolipide 1
 graveship
 galactometer 1
 gorling 1
