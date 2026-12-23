@@ -29538,7 +29538,7 @@ crithomancy 1
 critic
 criticality
 criticalness
-coendured
+coendured 1
 centervelic
 colophonist
 crabbed
