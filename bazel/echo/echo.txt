@@ -6069,7 +6069,7 @@ eolith
 exhusband
 elastin 1
 evittate
-eddaic
+eddaic 1
 enlargeable
 eigenvectors
 echinorhinus
