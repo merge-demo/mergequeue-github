@@ -16565,7 +16565,7 @@ doctorly
 descensories
 draggletailed 1
 deuteromycetes
-defensed
+defensed 1
 deepsome
 dissembly
 draghound
