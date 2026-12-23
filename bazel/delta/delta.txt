@@ -3882,7 +3882,7 @@ deis
 deisidaimonia
 disquieting
 deism
-decentred
+decentred 1
 deistical
 dressages
 dismast
