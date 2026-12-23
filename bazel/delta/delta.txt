@@ -2894,7 +2894,7 @@ draper
 didunculidae
 detainers
 deerlike
-decurion
+decurion 1
 dispensatories 1
 demented
 diorthosis
