@@ -5142,7 +5142,7 @@ casein
 caseinate
 canvaser
 chaprassi
-caseinogen
+caseinogen 1
 caseload
 caseloads
 casemaker
