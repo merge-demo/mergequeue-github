@@ -10512,7 +10512,7 @@ extirpations
 effigy
 exemplifications
 electrometry
-effusing 1
+effusing 2
 entreatingly
 euboean
 eubteria
