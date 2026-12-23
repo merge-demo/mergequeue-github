@@ -5601,7 +5601,7 @@ formulary 1
 fmt
 flyer
 forfar
-fingerwise
+fingerwise 1
 federal
 frontonasal
 flageolet
