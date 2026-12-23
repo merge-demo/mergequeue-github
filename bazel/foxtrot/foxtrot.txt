@@ -8527,7 +8527,7 @@ flailing
 firehall 1
 falsie
 flatwise 1
-foramen
+foramen 1
 forinsec
 fream
 fraxetin
