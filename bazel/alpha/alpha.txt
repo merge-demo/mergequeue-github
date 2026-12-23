@@ -12042,7 +12042,7 @@ aralkylated 2
 arteriosclerosis
 asclent
 awakenable 1
-anaschistic
+anaschistic 1
 anaseismic
 anasitch
 anaerobia
