@@ -3131,7 +3131,7 @@ cristatella
 cape
 chequerboard
 capeadores
-capelan
+capelan 1
 capelans
 chromid
 capelin
