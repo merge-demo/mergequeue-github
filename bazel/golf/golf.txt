@@ -657,7 +657,7 @@ glower
 gantryman
 genecologically
 galeated 1
-gunkhole
+gunkhole 1
 grihyasutra
 gallantries
 goodheartedly
