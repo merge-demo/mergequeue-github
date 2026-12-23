@@ -9936,7 +9936,7 @@ emphasis 1
 epicentrum
 equicellular
 electroosmotically
-estrayed
+estrayed 1
 elderwood
 epididymodeferential
 ebraick
