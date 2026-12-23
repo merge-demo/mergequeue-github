@@ -3748,7 +3748,7 @@ carbachol
 chirata
 carbacidometer
 chromized 1
-croceines
+croceines 1
 cryoprotective
 carbamate
 carbamic
