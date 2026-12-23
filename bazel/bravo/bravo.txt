@@ -7154,7 +7154,7 @@ biologist
 brightly 1
 bessel
 bessemer
-bessemerize
+bessemerize 1
 bessemerized
 besses
 bessie
