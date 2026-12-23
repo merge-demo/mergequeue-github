@@ -8636,7 +8636,7 @@ dows
 decarchy
 diarrhoeal
 dephysicalize 1
-diarrhoetic
+diarrhoetic 1
 diarthric
 dorsocervical
 disfavored
