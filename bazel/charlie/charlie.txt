@@ -10640,7 +10640,7 @@ consummates
 causatively
 chymase
 callaloos
-chimb
+chimb 1
 culicide
 cuts
 claustrophobe
