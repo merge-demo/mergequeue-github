@@ -9412,7 +9412,7 @@ demilitarizing
 diamin
 diffusible
 demagoguism 1
-diffusibleness
+diffusibleness 1
 diffusing
 deuteranomalous
 dereling
