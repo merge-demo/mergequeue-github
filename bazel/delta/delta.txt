@@ -1311,7 +1311,7 @@ dobsons
 dinitro
 densified 1
 dryermen
-declinate
+declinate 1
 disfranchisements
 dauding
 dicotyledones
