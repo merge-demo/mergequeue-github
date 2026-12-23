@@ -1216,7 +1216,7 @@ commoditable 1
 clobbering
 chiding
 causativeness
-cestuses
+cestuses 1
 cecily
 caledonite
 clape
