@@ -16409,7 +16409,7 @@ doxa
 doxastic
 doxasticon 1
 dghaisa
-doxie
+doxie 1
 distad
 dhoora
 doxography
