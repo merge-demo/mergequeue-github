@@ -11402,7 +11402,7 @@ browbands
 blued
 basisolute
 bluefin 1
-blaseness
+blaseness 1
 belonosphaerite
 barmkin
 bluegrass
