@@ -12822,7 +12822,7 @@ daubs
 devolutive 1
 deliquiesce
 demiparadise
-dismals
+dismals 1
 dithalous 1
 disman
 dismantles
