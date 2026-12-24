@@ -9590,7 +9590,7 @@ gravelike
 gobbed
 gossiphood
 gujrati
-gerbe
+gerbe 1
 gowds
 gedanite 1
 gravimeters
