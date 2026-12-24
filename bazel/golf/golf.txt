@@ -9741,7 +9741,7 @@ gibbetting
 genuflector 1
 gambir
 gordiidae
-gagroot
+gagroot 1
 gablewise
 gambes
 gorged
