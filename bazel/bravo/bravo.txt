@@ -371,7 +371,7 @@ brinjarry 1
 balkily
 brewery
 brachypodous
-bovarist
+bovarist 1
 backhauls
 bossy
 borings
