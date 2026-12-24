@@ -6328,7 +6328,7 @@ emodin
 embrocation
 ejusd
 enrolls 1
-eumycetes
+eumycetes 1
 equijacent
 embowed
 enrut
