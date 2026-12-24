@@ -10716,7 +10716,7 @@ follyer
 fructified
 fascistize
 filagree
-fringelike 1
+fringelike 2
 faenus
 flam
 flotsams
