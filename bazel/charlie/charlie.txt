@@ -19434,7 +19434,7 @@ cutose
 colossal
 colossality
 colossally
-colossean
+colossean 1
 colosseum
 colossian
 charas
