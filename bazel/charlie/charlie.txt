@@ -9293,7 +9293,7 @@ chatties
 chattiest
 chattiness 1
 colorably
-chromotherapy
+chromotherapy 1
 chalutz
 cordite
 chaucerian
