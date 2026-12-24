@@ -8692,7 +8692,7 @@ brachiolaria
 balladlike
 barrett
 beseeching
-beaverite
+beaverite 1
 bulldoggish
 blackly 1
 bullethead
