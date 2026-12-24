@@ -9878,7 +9878,7 @@ desilicification
 dace
 dimensionally 1
 dimensioning
-dimensum
+dimensum 1
 disangularize
 diphenyl
 dimer
