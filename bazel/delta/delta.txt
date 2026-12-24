@@ -2666,7 +2666,7 @@ decompensations 1
 dasylirion
 doorkeeper
 decompiler
-decomposable
+decomposable 1
 diceman
 deviceful
 decomposer
