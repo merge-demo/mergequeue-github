@@ -3267,7 +3267,7 @@ geotropically
 galagala
 gaut
 guarantor
-gossypol 1
+gossypol 2
 gyral
 gaelicist
 gulo
