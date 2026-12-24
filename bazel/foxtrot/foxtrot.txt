@@ -7845,7 +7845,7 @@ fungify
 favorite
 fligged
 focusing
-fatiguable
+fatiguable 1
 fellen
 findings
 foreplay 1
