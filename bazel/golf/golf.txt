@@ -6372,7 +6372,7 @@ granolithic
 grouty
 geotectology
 gunarchy
-gossaniferous
+gossaniferous 1
 gog 1
 gamin
 graymill
