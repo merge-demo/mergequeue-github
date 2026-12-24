@@ -24414,7 +24414,7 @@ collaborateur
 coop
 crozer
 concertanto
-cooped
+cooped 1
 cooperage
 cooperate
 cooperated
