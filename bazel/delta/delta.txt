@@ -9079,7 +9079,7 @@ discommodity 1
 diluvy
 dictyota
 dictyotales
-dors
+dors 1
 dictyotic
 drinkability
 dailiness
