@@ -18968,7 +18968,7 @@ ambassadorships
 autoallogamy
 alidade
 architecturalist
-architecture
+architecture 1
 anticize
 architypographer
 astringence
