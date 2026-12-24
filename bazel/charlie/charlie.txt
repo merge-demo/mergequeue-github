@@ -16450,7 +16450,7 @@ christliness
 clobber
 clobbers 1
 clochette
-clockbird
+clockbird 1
 comodato
 caponizes
 clocker
