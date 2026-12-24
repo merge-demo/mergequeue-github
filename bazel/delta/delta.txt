@@ -4022,7 +4022,7 @@ drenchingly 1
 delesseriaceous
 draggling
 deleter
-demur
+demur 1
 deleteriousness
 dirge
 deletions
