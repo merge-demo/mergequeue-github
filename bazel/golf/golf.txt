@@ -2870,7 +2870,7 @@ glanduliform
 glossiphonidae
 geol
 guilefulness
-ganglionic 1
+ganglionic 2
 gustavus
 guardsman
 gipser
