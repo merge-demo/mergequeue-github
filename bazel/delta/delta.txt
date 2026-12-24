@@ -11039,7 +11039,7 @@ defamingly 1
 dogmatising
 disanalogy
 deinosauria
-disanalogous
+disanalogous 1
 disanchor
 deliberations
 disanimation
