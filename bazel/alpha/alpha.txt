@@ -570,7 +570,7 @@ abluvion
 assai
 abmodalities
 airscrew
-acusector
+acusector 1
 actinulae
 apioidal 1
 advowry
