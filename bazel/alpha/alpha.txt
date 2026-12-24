@@ -5245,7 +5245,7 @@ almond
 affidavy
 acosmic
 advertisements 1
-affied
+affied 1
 abjured 1
 applaudingly 1
 affiliable
