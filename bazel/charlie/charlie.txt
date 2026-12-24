@@ -17440,7 +17440,7 @@ cobaltocyanic
 cobalts
 carbineers
 chokeable
-cobang
+cobang 1
 confessed
 cobber
 crosstrees
