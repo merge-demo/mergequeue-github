@@ -1891,7 +1891,7 @@ frs
 fraidycat
 flybrush
 fishable
-fingerflower 1
+fingerflower 2
 fontanelle
 fumbling
 fustilarian
