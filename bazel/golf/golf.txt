@@ -336,7 +336,7 @@ galactolipide
 graveship
 galactometer 1
 gorling 1
-gaussian 1
+gaussian 2
 grilses
 gleen
 gerontologic
