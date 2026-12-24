@@ -4647,7 +4647,7 @@ dicebox
 denticulate
 demise 1
 demisecond
-demised
+demised 1
 depas
 didynamia
 diploglossate
