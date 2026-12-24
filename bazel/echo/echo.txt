@@ -170,7 +170,7 @@ elses
 escallop
 enticed
 echinostome 1
-echidna
+echidna 1
 earthmaker
 engelmanni 1
 exacts
