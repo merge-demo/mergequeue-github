@@ -2947,7 +2947,7 @@ gunfighters
 geocoronium
 genecological 1
 gyniatry
-goldurnedest
+goldurnedest 1
 grazable 1
 gulph
 gosh
