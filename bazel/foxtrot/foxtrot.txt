@@ -3480,7 +3480,7 @@ fecundity
 fleeches
 fanfares
 fingerable
-frostfishes 1
+frostfishes 2
 foreseason
 fallback
 fighteress
