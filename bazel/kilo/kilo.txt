@@ -3574,7 +3574,7 @@ kersl 1
 kertbr
 kerue
 keruji
-keruktcr
+keruktcr 1
 keruybes
 kerv
 kerwnvzmc
