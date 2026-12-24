@@ -19890,7 +19890,7 @@ arminianizer
 armipotence
 analeptical
 armistice
-armistices
+armistices 1
 atresia
 adelantados
 avenaceous
