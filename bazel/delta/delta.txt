@@ -6694,7 +6694,7 @@ desexualizing
 deshabille
 dinitrophenol
 diplohedron 1
-downcurved
+downcurved 1
 desyatin
 deaconries
 desicate
