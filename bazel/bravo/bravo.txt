@@ -13062,7 +13062,7 @@ bored
 borsches
 boehmenist
 boreen 1
-burdash
+burdash 1
 boreiad
 bannister
 bugseeds
