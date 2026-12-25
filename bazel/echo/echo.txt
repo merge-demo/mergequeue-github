@@ -12824,7 +12824,7 @@ extraretinal
 evangelicity 1
 ensepulchered
 ecanda
-edgeways
+edgeways 1
 excavation
 empacket
 elinguated
