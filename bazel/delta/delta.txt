@@ -2668,7 +2668,7 @@ doorkeeper
 decompiler
 decomposable
 diceman
-deviceful
+deviceful 1
 decomposer
 debrief
 decomposers
