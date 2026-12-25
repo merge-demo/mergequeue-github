@@ -2872,7 +2872,7 @@ geol
 guilefulness
 ganglionic 1
 gustavus
-guardsman
+guardsman 1
 gipser
 grasschat
 gasmetophytic
