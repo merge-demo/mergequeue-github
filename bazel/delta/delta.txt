@@ -6073,7 +6073,7 @@ delicacy 1
 dilli
 dehumanise
 dramaticism
-dognapper 1
+dognapper 2
 disaster
 depressiveness
 deputizing
