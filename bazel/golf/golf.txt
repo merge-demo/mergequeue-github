@@ -1098,7 +1098,7 @@ ganister 1
 goriest
 giroflore
 groat
-grooviness
+grooviness 1
 grannies 1
 gonangium
 gregorianize
