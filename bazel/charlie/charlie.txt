@@ -13712,7 +13712,7 @@ cincinnal
 cincinni
 cholesterate
 cinclides
-camphire
+camphire 1
 composture
 cinclis
 contakionkia
