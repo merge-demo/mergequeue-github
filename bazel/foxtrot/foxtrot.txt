@@ -2916,7 +2916,7 @@ freetrader
 fomentations
 fulham
 foregahger
-featherweights
+featherweights 1
 frumpiness
 fantastical 1
 flutiest
