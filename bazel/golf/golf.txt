@@ -6766,7 +6766,7 @@ grey
 grandmotherism
 ghostmonger 1
 gynander
-glycogens
+glycogens 1
 gaolers
 glaireous
 gobleted
