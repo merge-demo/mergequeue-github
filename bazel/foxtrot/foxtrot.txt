@@ -11600,7 +11600,7 @@ forced
 fraternal
 febrifugal 1
 forlornly
-for
+for 1
 fetch
 forcarve
 frough
