@@ -2811,7 +2811,7 @@ ethylene
 egyptological
 excalate 1
 ensnarling
-elenchi
+elenchi 1
 elenchic
 elves
 elenchize
