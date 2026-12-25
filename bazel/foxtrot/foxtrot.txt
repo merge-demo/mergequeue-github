@@ -9405,7 +9405,7 @@ forequoted
 finickiness
 fractionised
 flamboyer 1
-franticly
+franticly 1
 fossor
 freeloading
 fluoridate
