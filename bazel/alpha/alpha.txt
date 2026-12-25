@@ -20808,7 +20808,7 @@ artophagous
 archheresy
 artotype
 annotation
-asqueal
+asqueal 1
 acolhua
 applicate
 aligners
