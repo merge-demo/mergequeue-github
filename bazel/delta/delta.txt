@@ -2137,7 +2137,7 @@ decanes
 diabolify
 decangular
 daedalus 1
-decently
+decently 1
 decanonize
 dynamitish
 decanting 1
