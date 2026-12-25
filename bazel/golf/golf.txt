@@ -7922,7 +7922,7 @@ graphitoidal
 granary
 greases 1
 glecoma
-gorst
+gorst 1
 gaberloonie
 gliriform
 gooseberries 1
