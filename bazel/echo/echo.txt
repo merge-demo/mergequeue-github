@@ -4530,7 +4530,7 @@ extramorainal
 easement 1
 epirrheme
 encephalomyelitis
-entalent
+entalent 1
 eery
 enrange
 entrepreneurial
