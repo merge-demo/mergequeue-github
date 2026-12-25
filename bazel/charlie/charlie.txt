@@ -16432,7 +16432,7 @@ cloaklet
 culbert
 cowichan
 citrange
-costumist
+costumist 1
 chaunt
 cloakmaker
 constrainer
