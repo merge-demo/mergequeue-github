@@ -17234,7 +17234,7 @@ batardeau
 bulten
 bandores
 borsch 1
-biltongs
+biltongs 1
 bulwarked
 blanketers
 basongo
