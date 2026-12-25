@@ -5389,7 +5389,7 @@ fleckering
 franco
 fosterhood
 fivefoldness 1
-flecky
+flecky 1
 fosterite
 farinaceous
 furole
