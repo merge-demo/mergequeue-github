@@ -21543,7 +21543,7 @@ cottonless
 concubitancy 1
 concubitous
 conculcate
-concupy
+concupy 1
 concupiscence
 colin
 concupiscible
