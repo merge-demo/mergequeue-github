@@ -14899,7 +14899,7 @@ angeles
 anticyclically
 anticity
 anticytolysin
-almsgiving 1
+almsgiving 2
 alphorn
 autohemolysin
 acceptilate
