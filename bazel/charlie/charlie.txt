@@ -25642,7 +25642,7 @@ converginerved
 corpuscularian
 colombian
 confinedness 1
-completed
+completed 1
 corpuscularity
 corpuscule
 corpusculous
