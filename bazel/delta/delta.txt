@@ -10009,7 +10009,7 @@ disparted
 desophisticate 1
 deforests
 dimorphotheca
-devitalize
+devitalize 1
 dogwood
 dactylioglyphtic
 declaiming
