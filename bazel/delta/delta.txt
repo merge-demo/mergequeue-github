@@ -10582,7 +10582,7 @@ dispend
 disesteemed
 dependable 1
 debouched
-decorticate
+decorticate 1
 despotist
 diplogenesis
 diagonalize
