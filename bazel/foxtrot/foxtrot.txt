@@ -9226,7 +9226,7 @@ fishbed
 foraneous
 facts
 frayedness 1
-fabulize
+fabulize 1
 fidging
 flagmaking
 flashier
