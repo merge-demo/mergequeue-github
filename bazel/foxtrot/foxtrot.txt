@@ -5889,7 +5889,7 @@ ferrichloride
 furnishings
 flocculent
 flushes 1
-flaxier
+flaxier 1
 flocker
 filaree
 fasts
