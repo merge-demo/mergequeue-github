@@ -3623,7 +3623,7 @@ degeneroos
 degerm
 donnish
 degerminate 1
-doated
+doated 1
 degerminator
 distentions
 degerming
