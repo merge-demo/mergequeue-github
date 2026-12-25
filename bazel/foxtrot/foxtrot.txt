@@ -2619,7 +2619,7 @@ frivol
 filigreed
 flutework
 ferio
-farandmen 1
+farandmen 2
 foraminated
 folkfree
 frowzier
