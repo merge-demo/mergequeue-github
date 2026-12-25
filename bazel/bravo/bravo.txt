@@ -10162,7 +10162,7 @@ bosker
 blackfigured
 biochemical
 breechcloth
-bas
+bas 1
 banak
 bloodfins
 bignoniaceae 1
