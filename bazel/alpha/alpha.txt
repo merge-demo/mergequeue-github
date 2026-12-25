@@ -14873,7 +14873,7 @@ armer
 anticyclones
 abaculi
 anticynical
-asway
+asway 1
 anticipant
 alveolary
 anticipatable
