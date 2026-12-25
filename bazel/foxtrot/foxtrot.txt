@@ -3661,7 +3661,7 @@ foretype
 feverberry 1
 filigrane
 furlana
-frangula
+frangula 1
 franchisee
 fannier
 foregoneness
