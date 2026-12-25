@@ -1536,7 +1536,7 @@ foetuses
 fauterer
 fauteuil
 fussy 1
-foreteach
+foreteach 1
 farrow
 forepayment
 frundel
