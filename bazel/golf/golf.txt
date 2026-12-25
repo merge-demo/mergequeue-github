@@ -902,7 +902,7 @@ gobioid
 gusseted 1
 goosebird
 gez
-gelatinizability
+gelatinizability 1
 genome
 guahivo
 genteeler
