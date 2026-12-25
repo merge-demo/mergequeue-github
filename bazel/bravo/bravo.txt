@@ -3010,7 +3010,7 @@ bartending
 bulbiferous
 bartends 1
 burthened
-baggywrinkle
+baggywrinkle 1
 boogyman
 barter 1
 blechnoid
