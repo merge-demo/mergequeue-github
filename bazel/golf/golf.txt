@@ -1144,7 +1144,7 @@ gunpowder
 genion
 granddam
 gypsologist
-gander 1
+gander 2
 gravamens
 guava 1
 goners
