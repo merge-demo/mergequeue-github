@@ -781,7 +781,7 @@ dandled
 dopaoxidase
 dandler
 dandlers
-defs
+defs 1
 dispurpose
 drawn
 devolatilize
