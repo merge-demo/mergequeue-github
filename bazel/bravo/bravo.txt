@@ -3656,7 +3656,7 @@ bailiffwick
 booboo
 balloonfishes 1
 bergut
-batsman
+batsman 1
 barrelsful
 besetting
 benzophenol
