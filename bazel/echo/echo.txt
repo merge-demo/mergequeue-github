@@ -11565,7 +11565,7 @@ exoculating
 erethizon
 estrange
 endites
-evernia
+evernia 1
 expressman 1
 equipartisan
 evoking
