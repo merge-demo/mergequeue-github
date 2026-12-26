@@ -4691,7 +4691,7 @@ eisodic 1
 eucrites
 elbowing
 eyeopener
-eryhtrism
+eryhtrism 1
 encyclopaedically
 extraterritorially
 encyclopedia
