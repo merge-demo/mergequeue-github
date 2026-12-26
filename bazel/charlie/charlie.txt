@@ -14671,7 +14671,7 @@ cystotrachelotomy
 cadenza
 cystourethritis
 chirurgy
-calyxes
+calyxes 1
 cystourethrography
 cistron
 cistronic
