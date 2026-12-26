@@ -1058,7 +1058,7 @@ capitalise
 chiliaedron
 counsellorship
 calcariferous 1
-cribo
+cribo 1
 choristry
 calcariform
 chugalugs
