@@ -1191,7 +1191,7 @@ grinned
 gezerah
 guejarite
 gunja
-gutturalize
+gutturalize 1
 galipine
 gorilla
 guestless
