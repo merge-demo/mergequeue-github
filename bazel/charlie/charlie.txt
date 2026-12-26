@@ -22583,7 +22583,7 @@ cogenial
 connection
 connectival
 connective
-connectively
+connectively 1
 clavichordists
 convallariaceous
 catholicate
