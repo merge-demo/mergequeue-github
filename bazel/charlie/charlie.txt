@@ -11448,7 +11448,7 @@ chockablock
 casuary
 county
 chronicler
-chocking
+chocking 1
 cockpaddle 1
 cyrenaicism
 chytridium
