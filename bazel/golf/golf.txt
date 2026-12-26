@@ -2520,7 +2520,7 @@ gatha
 giggled
 groundlessness
 gremiale
-gamogeny 1
+gamogeny 2
 graven
 glomeroporphyritic
 gumshield
