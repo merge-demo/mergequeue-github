@@ -367,7 +367,7 @@ embouchement
 excentral 1
 eyestone
 erethistic
-eeler
+eeler 1
 enthroned
 eavesdropping
 encyclopedism
