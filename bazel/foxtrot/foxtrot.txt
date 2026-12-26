@@ -5662,7 +5662,7 @@ fishnets
 finedraw 1
 fermium
 financially
-fawe
+fawe 1
 fragility
 frumenties
 fibrine
