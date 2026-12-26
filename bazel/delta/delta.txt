@@ -12020,7 +12020,7 @@ distichous
 disendow
 dagoes
 demideity
-desmodus
+desmodus 1
 disenfranchisement
 devanagari
 demonkind
