@@ -21508,7 +21508,7 @@ anticovenanting 1
 autonomy
 appalachia
 archeion
-adiaphanous
+adiaphanous 1
 alluvium
 axolotls
 antityrosinase
