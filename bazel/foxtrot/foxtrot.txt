@@ -7837,7 +7837,7 @@ fidgetiness
 feedstuffs
 figulated
 forepaws
-flingdust 1
+flingdust 2
 foveolets
 furcellate
 fractionisation
