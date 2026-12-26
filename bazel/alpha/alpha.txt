@@ -1944,7 +1944,7 @@ aviso
 acetylizer 1
 anterofrontal
 acetylizing
-assmannshauser
+assmannshauser 1
 acetylmethylcarbinol
 aporetic
 acetylperoxide
