@@ -1394,7 +1394,7 @@ filmy
 fabronia
 fermatas
 frith 1
-figitidae
+figitidae 1
 freezer
 fatnesses
 furaciousness
