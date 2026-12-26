@@ -2467,7 +2467,7 @@ damgalnunna
 drepane
 deciphering
 dunghill
-destrudo
+destrudo 1
 decipium
 diphase
 diplodocus
