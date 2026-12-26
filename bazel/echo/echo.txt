@@ -4066,7 +4066,7 @@ evangelised
 encyclopaedism
 embroils 1
 epitheca
-enamelers
+enamelers 1
 ecstasize
 exterminated
 empiricalness
