@@ -9553,7 +9553,7 @@ checkrows
 computational
 chapatty
 checkstring 1
-cuissen
+cuissen 1
 checksum
 construct
 checksumming
