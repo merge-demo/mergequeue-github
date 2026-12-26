@@ -10766,7 +10766,7 @@ amitate
 antighostism
 abandonments
 anteinitial 1
-amities
+amities 1
 amitotic
 azotizes
 anormality
