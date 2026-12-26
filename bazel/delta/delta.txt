@@ -1207,7 +1207,7 @@ demibrassart
 devilhood
 datana 1
 discounting
-denasalizing
+denasalizing 1
 disordination
 datapac
 decrepitated
