@@ -10528,7 +10528,7 @@ gratiola
 gibs
 gulix 1
 grallic
-galeorchis
+galeorchis 1
 gilly
 gadsbodikins
 gonal
