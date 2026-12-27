@@ -3210,7 +3210,7 @@ fixage
 fruits
 fiches
 findjan
-feracious
+feracious 1
 fusilade 1
 foredetermination
 flutterers
