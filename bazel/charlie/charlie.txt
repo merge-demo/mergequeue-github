@@ -8638,7 +8638,7 @@ channelbill
 coendou
 couching
 channeling
-clubbish
+clubbish 1
 channelize
 crumber
 corresponder
