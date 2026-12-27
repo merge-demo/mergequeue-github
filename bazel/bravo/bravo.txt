@@ -836,7 +836,7 @@ benzenoid
 biniodide
 biochron
 bromodeoxyuridine
-burnishers
+burnishers 1
 billikin 1
 bet
 bacillar
