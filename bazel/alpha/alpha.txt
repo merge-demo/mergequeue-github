@@ -1714,7 +1714,7 @@ actinotherapy
 aeroelastics
 animadvert
 aristocracies
-accusants
+accusants 1
 advowsons
 aerical
 accusatively
