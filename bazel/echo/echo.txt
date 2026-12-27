@@ -477,7 +477,7 @@ etesians
 endoconidium
 extorsion
 extrasensorial
-ecclesiastics
+ecclesiastics 1
 encup
 expenditure
 expositionary
