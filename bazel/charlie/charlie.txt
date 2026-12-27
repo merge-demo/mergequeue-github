@@ -11858,7 +11858,7 @@ chorai
 choral
 choralcelo
 causeway
-chorale
+chorale 1
 carmagnoles
 castration
 chorales
