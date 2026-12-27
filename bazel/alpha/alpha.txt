@@ -75,7 +75,7 @@ accessaryship
 alanine
 antiremonstrant 1
 aristo
-abalienate
+abalienate 1
 abalienated
 abalienating
 abalones
