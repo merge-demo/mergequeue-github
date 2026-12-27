@@ -15182,7 +15182,7 @@ claimers
 claymore
 claims
 covenable
-claypans
+claypans 1
 clair
 clairaudience
 countertug
