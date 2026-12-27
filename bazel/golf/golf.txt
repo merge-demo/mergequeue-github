@@ -3700,7 +3700,7 @@ ghostfishes
 garrisonism
 gallinae 1
 gnathite
-goalmouth
+goalmouth 1
 gyrencephalic
 ghostier
 galah
