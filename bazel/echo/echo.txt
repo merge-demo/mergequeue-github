@@ -7612,7 +7612,7 @@ effoliate
 ersar
 endamoebic
 edelweiss
-epiclinal
+epiclinal 1
 ecstaticize 1
 enteric
 epicoele
