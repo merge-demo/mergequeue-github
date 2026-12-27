@@ -6629,7 +6629,7 @@ gallinipper
 gradatively 1
 galanga
 gruntingly
-glassine
+glassine 1
 gaed
 goncalo
 gyrectomy
