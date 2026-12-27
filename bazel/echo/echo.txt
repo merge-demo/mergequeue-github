@@ -11375,7 +11375,7 @@ eathly
 epicureans
 equiparation 1
 evenness
-endocrin
+endocrin 1
 exalters
 expensefulness 1
 eccyesis
