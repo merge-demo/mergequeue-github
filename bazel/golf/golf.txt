@@ -1814,7 +1814,7 @@ grueler
 gastrotomic
 gulsach 1
 glycine
-gastrocolostomy
+gastrocolostomy 1
 geodesia
 gastrovascular
 geryoniidae
