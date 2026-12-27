@@ -15955,7 +15955,7 @@ dipterist 1
 deglutination
 dl
 debacles
-dauntlessness
+dauntlessness 1
 dothideales
 denaturational
 desuete
