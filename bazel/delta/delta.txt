@@ -15825,7 +15825,7 @@ deuteron
 detects 1
 diacetic
 deluge
-dissertations
+dissertations 1
 demidome
 dumbstruck
 dorsimeson
