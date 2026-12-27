@@ -2918,7 +2918,7 @@ decussoria
 decwriter
 deltoid
 divia
-dashel
+dashel 1
 dedanite 1
 dedecorous
 divide
