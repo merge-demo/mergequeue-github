@@ -9457,7 +9457,7 @@ digenetic
 digenetica
 dicyanin
 digue 1
-diplanetism
+diplanetism 1
 daydreamers
 digeny
 diamorphosis 1
