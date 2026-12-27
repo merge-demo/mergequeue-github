@@ -5739,7 +5739,7 @@ deplumated
 disposes
 deemer
 dolls
-deplumes 1
+deplumes 2
 dentation
 dewanee
 doliolum
