@@ -2496,7 +2496,7 @@ electrohemostasis
 endearing 1
 ebony
 epicleses
-endexines
+endexines 1
 ecocide
 emotionalise
 electroing
