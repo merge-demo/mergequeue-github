@@ -6868,7 +6868,7 @@ graphics
 gorbal
 guaranty 1
 globosities
-galaxies
+galaxies 1
 gymsia
 gluteoinguinal
 gauntlets
