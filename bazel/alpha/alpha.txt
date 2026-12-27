@@ -21630,7 +21630,7 @@ acetometrically
 anisomerous 1
 assayable
 afterpotential
-argyroneta
+argyroneta 1
 assayed
 aphonous
 amorist
