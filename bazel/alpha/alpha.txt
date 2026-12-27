@@ -12929,7 +12929,7 @@ angraecum
 angriness 1
 angstroms
 arrivers
-angsts
+angsts 1
 attackers
 anguillaria
 autogamies
