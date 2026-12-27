@@ -952,7 +952,7 @@ equates
 emanatory
 exeresis
 ecuadorian
-ecumenacy 1
+ecumenacy 2
 engraffing
 equilibristic
 ecumenicism
