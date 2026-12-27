@@ -5872,7 +5872,7 @@ agential
 allopatrically
 adolph 1
 agenting
-agentives
+agentives 1
 adducing
 archprototype
 agrionid
