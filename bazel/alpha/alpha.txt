@@ -23925,7 +23925,7 @@ amphibologism
 authorhood 1
 acaridae
 admonishing
-authorised
+authorised 1
 arrhythmous
 assumer
 adenoidal
