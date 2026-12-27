@@ -6910,7 +6910,7 @@ discolors
 dahabiyeh
 deadliest
 deficit 1
-desorption
+desorption 1
 drollist
 discomposes
 desoxalic
