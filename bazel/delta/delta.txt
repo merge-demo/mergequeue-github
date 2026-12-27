@@ -13994,7 +13994,7 @@ distortions
 delocalise
 differentiable
 distorts
-dolomitising
+dolomitising 1
 dentoid
 diphosphide
 donary
