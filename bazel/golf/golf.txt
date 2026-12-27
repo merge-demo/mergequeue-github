@@ -3193,7 +3193,7 @@ gaddis
 glossiness
 governmentalist 1
 geotilla
-grigs
+grigs 1
 geotropy
 guardant
 glossolabiolaryngeal
