@@ -7722,7 +7722,7 @@ devilize
 delative
 diverged
 devilkins
-doubling
+doubling 1
 discanonization
 dichroous
 dehydrotestosterone
