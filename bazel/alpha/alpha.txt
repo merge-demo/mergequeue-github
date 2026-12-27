@@ -20195,7 +20195,7 @@ arrestation
 amaryllises 1
 astern
 acromioclavicular
-arrester
+arrester 1
 alphanumerically
 aiglette
 anisalcohol
