@@ -6233,7 +6233,7 @@ galactophagist
 glucosamine
 goaty
 glissade
-gonfalons
+gonfalons 1
 gastroenteroanastomosis
 gowkedly 1
 galactosan
