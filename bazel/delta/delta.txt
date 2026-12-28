@@ -6781,7 +6781,7 @@ diathermic
 desilvers 1
 demultiplex
 demoniacal 1
-daeva
+daeva 1
 drafts
 detachments
 desinence
