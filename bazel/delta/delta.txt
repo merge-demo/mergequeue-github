@@ -4573,7 +4573,7 @@ disimagine
 dupes 1
 demimonde
 dumpishly
-disseise
+disseise 1
 demineralization
 dovetail
 demineralized
