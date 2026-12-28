@@ -8769,7 +8769,7 @@ galyak
 guacharoes
 gymnastically 1
 gorge
-greenling
+greenling 1
 grogram
 glaserite
 gatherable
