@@ -27695,7 +27695,7 @@ carcinosarcomata
 cowinner
 cowish
 copsole
-circumdate
+circumdate 1
 cowitch 1
 coercionist
 corrigendum
