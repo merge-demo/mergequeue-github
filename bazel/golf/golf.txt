@@ -6325,7 +6325,7 @@ geophysics
 gruneritization
 grubstaker
 goblins 1
-goldenpert
+goldenpert 1
 gallivanters
 gebang
 gobo
