@@ -6118,7 +6118,7 @@ fenster 1
 flounce
 felsobanyite
 floccilation
-flounced
+flounced 1
 flounder
 frowardness
 faraway
