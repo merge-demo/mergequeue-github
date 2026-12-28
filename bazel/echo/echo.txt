@@ -4419,7 +4419,7 @@ encanthis 1
 expectorations
 enfacing
 ensigncies
-endosmometric
+endosmometric 1
 eubacteria
 ecumenist
 elaeis
