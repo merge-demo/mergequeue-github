@@ -13608,7 +13608,7 @@ epencephal 1
 experientially
 esopgi
 englishwomen
-expurgates
+expurgates 1
 empedoclean
 effossion
 elinvar
