@@ -4369,7 +4369,7 @@ adstipulator
 aduana
 adularescence 1
 appointments 1
-abbes
+abbes 1
 assertorial
 atelectatic
 ankylomerism
