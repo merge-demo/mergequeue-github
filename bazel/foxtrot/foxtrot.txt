@@ -9743,7 +9743,7 @@ folklorists
 frenzy
 foredays
 fabrics
-figurability 1
+figurability 2
 factored
 fridges
 frequenters 1
