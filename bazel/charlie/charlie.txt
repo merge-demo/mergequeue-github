@@ -16910,7 +16910,7 @@ cinquecentism
 capitano 1
 clumpishness
 cohere
-clumps
+clumps 1
 canavalin
 curst
 clumpst
