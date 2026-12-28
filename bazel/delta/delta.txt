@@ -9880,7 +9880,7 @@ dimensionally 1
 dimensioning
 dimensum
 disangularize
-diphenyl
+diphenyl 1
 dimer
 decadency
 deludable
