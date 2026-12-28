@@ -11468,7 +11468,7 @@ extrasyllogistic
 erythraeidae
 evictions
 explanatory
-emboldens
+emboldens 1
 eleocharis
 evictor 1
 evidence
