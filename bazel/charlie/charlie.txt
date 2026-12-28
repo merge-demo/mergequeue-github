@@ -30501,7 +30501,7 @@ circumbuccal
 cub
 chilblains
 cuba
-cubages
+cubages 1
 cubicovariant
 corozos
 cubane
