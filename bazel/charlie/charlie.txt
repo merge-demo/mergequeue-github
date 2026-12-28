@@ -31317,7 +31317,7 @@ curdled
 cottabus
 critchfield
 curdles
-curdly
+curdly 1
 curdoo
 conceivably
 cured
