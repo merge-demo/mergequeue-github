@@ -3417,7 +3417,7 @@ greco
 gynaeolatry
 gerontotherapy
 gibraltar 1
-galleting
+galleting 1
 gyromancy
 gentisate
 giggit
