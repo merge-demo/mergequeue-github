@@ -1477,7 +1477,7 @@ gastric
 gisarme
 growly
 greta
-gasolier
+gasolier 1
 ghostology 1
 granolith
 gaseousness
