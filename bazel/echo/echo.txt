@@ -8587,7 +8587,7 @@ endemial
 electrotherapeutic
 encompassing 1
 epigrammatism
-egall
+egall 1
 ergatomorph
 equidimensional
 equidist
