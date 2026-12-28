@@ -1019,7 +1019,7 @@ flatlong
 fumosity
 feverweed
 fretful 1
-federalese
+federalese 1
 filicornia
 fragmentalize
 flatboats
