@@ -6627,7 +6627,7 @@ guiling
 gonalgia
 gallinipper
 gradatively 1
-galanga
+galanga 1
 gruntingly
 glassine
 gaed
