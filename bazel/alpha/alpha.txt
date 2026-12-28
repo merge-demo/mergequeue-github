@@ -11707,7 +11707,7 @@ artal
 anaesthetize
 apodidae 1
 anaesthetized
-anaesthetizer
+anaesthetizer 1
 arthralgic
 adsum
 arbalester
