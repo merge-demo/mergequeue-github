@@ -8302,7 +8302,7 @@ gambits
 graspingly 1
 gutturalise
 gleets
-genian
+genian 1
 grandee 1
 ginglymi
 glycuronide
