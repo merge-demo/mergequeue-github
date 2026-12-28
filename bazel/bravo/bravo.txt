@@ -13477,7 +13477,7 @@ balderdash
 benefic
 bradyseismism
 bowyangs 1
-basementward
+basementward 1
 bioxide
 bricken
 barbaloin
