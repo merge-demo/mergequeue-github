@@ -2738,7 +2738,7 @@ gripeful 1
 gorlois 1
 geniture
 grenades
-geodesists
+geodesists 1
 gristmiller
 gliadins
 guillotine
