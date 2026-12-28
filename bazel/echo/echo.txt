@@ -13746,7 +13746,7 @@ extinguishers 1
 entoptically
 ectoplasm
 extipulate 1
-eryngoes
+eryngoes 1
 enouncing
 emberizine 1
 equilibrated
