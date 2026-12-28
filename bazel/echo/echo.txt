@@ -1897,7 +1897,7 @@ epurate 1
 eptatretidae
 entrepeneur
 eyrant
-erasability
+erasability 1
 equiseta
 extrovert
 errata
