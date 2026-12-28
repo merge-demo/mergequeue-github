@@ -8682,7 +8682,7 @@ flaunters 1
 fryers
 funiculate
 furicane
-flapless
+flapless 1
 fathomable
 forthgaze
 forthgo
