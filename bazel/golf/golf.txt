@@ -993,7 +993,7 @@ ganderess
 gamester
 grimace
 geanticline
-gubernia 1
+gubernia 2
 grece
 gandertmeeth
 gandharva
