@@ -6471,7 +6471,7 @@ arthromeningitis 1
 agust
 asterism
 aha
-ahamkara
+ahamkara 1
 autoclaves
 affeir
 antienthusiasm
