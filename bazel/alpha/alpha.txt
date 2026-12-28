@@ -3891,7 +3891,7 @@ adjectional
 antireductive
 anastatica
 autoactivation
-adjectives
+adjectives 1
 acetine
 anagogy
 agyiomania
