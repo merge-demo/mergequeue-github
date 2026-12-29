@@ -4644,7 +4644,7 @@ denarius
 diswench
 demiscible
 dicebox
-denticulate
+denticulate 1
 demise 1
 demisecond
 demised
