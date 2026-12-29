@@ -17197,7 +17197,7 @@ brughs
 bestarve
 boozy 1
 balsamical
-benedictional
+benedictional 1
 bathylith
 battailant
 bullrush
