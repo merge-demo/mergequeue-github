@@ -7452,7 +7452,7 @@ detrude
 darbha
 diplegic 1
 defrosts
-dich
+dich 1
 dermoplasty
 djellab
 desmotropism
