@@ -11718,7 +11718,7 @@ discoach
 discoverable 1
 distilland
 disworth
-dorms
+dorms 1
 dockman
 discoverer
 decancellation
