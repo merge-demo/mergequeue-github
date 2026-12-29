@@ -249,7 +249,7 @@ diskettes
 dagging
 disavaunce
 dollhouses 1
-decameters
+decameters 1
 daggles
 dassie
 dochmiasis
