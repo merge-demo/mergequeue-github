@@ -7495,7 +7495,7 @@ fogou
 forgivably
 freenesses
 foreassurance 1
-forecabin
+forecabin 1
 feedingstuff
 footpace 1
 forebay
