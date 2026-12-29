@@ -6558,7 +6558,7 @@ glutting
 greyskin
 guiders
 gentianales
-glandarious 1
+glandarious 2
 grandaddy
 genesiac
 gpcd
