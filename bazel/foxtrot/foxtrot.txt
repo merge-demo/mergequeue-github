@@ -9382,7 +9382,7 @@ familiarities
 foolhead
 flaxseed
 franklins
-flector
+flector 1
 frenchmen
 faffy
 footgears
