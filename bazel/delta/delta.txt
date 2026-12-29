@@ -3046,7 +3046,7 @@ dapperer
 disrealize 1
 diluent
 deerfly
-diazoate
+diazoate 1
 deerfood
 deservings
 dragonfish
