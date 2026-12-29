@@ -12824,7 +12824,7 @@ deliquiesce
 demiparadise
 dismals
 dithalous 1
-disman
+disman 1
 dismantles
 darksome
 dishevelment
