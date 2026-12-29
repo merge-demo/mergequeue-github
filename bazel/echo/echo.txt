@@ -6777,7 +6777,7 @@ ephemeral
 empyema 1
 eole
 engagedly
-electrocutions
+electrocutions 1
 estatesman
 enemied
 ergon
