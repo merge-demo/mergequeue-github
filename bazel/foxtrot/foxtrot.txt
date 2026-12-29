@@ -917,7 +917,7 @@ faradaic 1
 filleted
 fluorometer
 flamed
-feel
+feel 1
 fluoroborate
 faradisation
 fluosilicic
