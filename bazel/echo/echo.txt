@@ -11825,7 +11825,7 @@ exists
 exauthorate
 exauthorizeexc
 exceptio
-epileptics 1
+epileptics 2
 eplot
 externization
 enviably
