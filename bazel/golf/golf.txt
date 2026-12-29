@@ -1457,7 +1457,7 @@ geophagous
 glossagra
 ghenting
 grossart
-generical 1
+generical 2
 grillages
 glamouring
 gasalier
