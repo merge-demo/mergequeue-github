@@ -9575,7 +9575,7 @@ bahut
 blastomata
 biscutate
 bisdiapason
-binary
+binary 1
 bicapsular
 bandlimits 1
 bisectors
