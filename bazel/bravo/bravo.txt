@@ -6551,7 +6551,7 @@ bushful
 berates
 blastospheric
 balnibarbi
-berattle
+berattle 1
 bakehead 1
 boatside
 borickite
