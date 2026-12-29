@@ -5601,7 +5601,7 @@ dictyosiphonaceae
 dedecoration
 deprisure
 detering 1
-diamine
+diamine 1
 dialyzation
 diabolizing
 desmognathae
