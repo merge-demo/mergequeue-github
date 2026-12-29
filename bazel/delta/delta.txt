@@ -9785,7 +9785,7 @@ dilis
 dillenia
 datsw
 dimethoate
-decaphyllous
+decaphyllous 1
 deckpipe
 dysoxidize
 dogmatiser
