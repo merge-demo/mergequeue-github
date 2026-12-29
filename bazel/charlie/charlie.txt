@@ -18654,7 +18654,7 @@ coinsuring
 cointense 1
 codesigns
 countermeasures
-clearheaded
+clearheaded 1
 crafty
 conourish
 corporales
