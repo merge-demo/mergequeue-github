@@ -4887,7 +4887,7 @@ exportable
 episcopolatry
 encrinic
 encrinidae 1
-encrinital
+encrinital 1
 elegance
 encroacher
 equalizing
