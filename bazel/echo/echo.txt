@@ -773,7 +773,7 @@ echinal
 euomphalid
 egger
 ecrase
-enclitic 1
+enclitic 2
 escort
 extense
 eremophilous 1
