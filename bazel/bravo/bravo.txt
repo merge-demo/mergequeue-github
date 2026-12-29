@@ -3749,7 +3749,7 @@ batts
 blowpipe
 befouler
 boing 1
-brahmanic
+brahmanic 1
 broideress
 biologese
 biologists
