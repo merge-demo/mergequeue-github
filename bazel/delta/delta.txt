@@ -12555,7 +12555,7 @@ doping
 dropsically
 depend
 defies 1
-divertible
+divertible 1
 disingenuousness
 dicaryophase
 detonator
