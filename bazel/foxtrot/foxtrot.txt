@@ -4011,7 +4011,7 @@ forfeited
 flunk
 fingerprint
 ferric
-furazolidone
+furazolidone 1
 fluorosis
 fishery 1
 forleft
