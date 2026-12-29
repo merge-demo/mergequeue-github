@@ -956,7 +956,7 @@ ecumenacy 1
 engraffing
 equilibristic
 ecumenicism
-expulser
+expulser 1
 embalming
 entailments
 emanator
