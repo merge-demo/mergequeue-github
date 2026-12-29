@@ -5295,7 +5295,7 @@ anthriscus
 affirmations
 antiegotistically
 adorant
-arenicolor
+arenicolor 1
 alterations
 appetized
 axon
