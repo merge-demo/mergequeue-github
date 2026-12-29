@@ -7218,7 +7218,7 @@ enderon
 erythropoietic
 electrotropic
 ephemeromorphic
-eupnoeas
+eupnoeas 1
 exudate 1
 enthronize
 eyalet
