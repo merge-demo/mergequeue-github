@@ -11300,7 +11300,7 @@ boneyard
 biologism
 bipunctate 1
 blowse
-bargeman
+bargeman 1
 barse
 baith
 boards
