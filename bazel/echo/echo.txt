@@ -9825,7 +9825,7 @@ enanthema
 estats
 eternise
 ethnolinguistic
-enamelware 1
+enamelware 2
 elenchtical 1
 exact
 estrich
