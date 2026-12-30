@@ -25096,7 +25096,7 @@ almahs
 aeolopantalon
 axiality 1
 anthropos
-armorplated
+armorplated 1
 axiate 1
 atmos
 archeress
