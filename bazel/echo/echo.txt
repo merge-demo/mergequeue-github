@@ -7416,7 +7416,7 @@ ensculpture
 entasia
 exsanguineous 1
 exacted
-epenla
+epenla 1
 edgings
 epentheses
 errant
