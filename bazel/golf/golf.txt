@@ -2982,7 +2982,7 @@ grogger
 gardenias
 geognosy
 geognostically 1
-grenadian
+grenadian 1
 guayules
 gaolering
 geographies
