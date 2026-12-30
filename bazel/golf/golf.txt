@@ -5278,7 +5278,7 @@ gliadine
 galvanism
 geomedicine
 gymnogenous 1
-gurish
+gurish 1
 glaucophane
 garish
 galoubet
