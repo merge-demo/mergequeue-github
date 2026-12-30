@@ -4545,7 +4545,7 @@ gigantomachia
 gawp
 gmelinite
 gingering
-gyrate 1
+gyrate 2
 garigue
 gyrated
 gosain
