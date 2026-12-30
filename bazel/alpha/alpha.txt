@@ -4365,7 +4365,7 @@ alcae
 antitheistically
 adenoids
 agaristidae
-adstipulator
+adstipulator 1
 aduana
 adularescence 1
 appointments 1
