@@ -5236,7 +5236,7 @@ deafer
 denotatively
 dauerlauf
 dampens
-denotativeness 1
+denotativeness 2
 denotatum
 deacidifying
 denotes
