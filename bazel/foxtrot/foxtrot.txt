@@ -9718,7 +9718,7 @@ fluviograph
 flabs 1
 forestick
 flycaster 1
-fanworts
+fanworts 1
 fuchsins
 fevery
 ficoideae
