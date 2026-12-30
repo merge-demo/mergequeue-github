@@ -10358,7 +10358,7 @@ frontbencher
 footlining
 frontcourt
 fructus
-folkmote
+folkmote 1
 foreschooling
 fragrances 1
 foreboard
