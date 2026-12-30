@@ -446,7 +446,7 @@ forelaying
 fluobromide
 florilage
 formidably 1
-forgetfully
+forgetfully 1
 friskiest
 forewaters
 ferrophosphorus
