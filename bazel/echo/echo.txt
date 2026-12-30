@@ -3399,7 +3399,7 @@ exurbanite
 exacters
 emphase
 egoist
-embargoes 1
+embargoes 2
 endocrinologist
 enc
 eavedropper
