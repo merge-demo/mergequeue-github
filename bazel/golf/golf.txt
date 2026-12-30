@@ -7318,7 +7318,7 @@ gangly 1
 goar
 gymnosophy
 genys 1
-gaseity
+gaseity 1
 grizzles
 gymnasisiums
 gospels
