@@ -9102,7 +9102,7 @@ glairiness
 garishness
 gherkin
 gentlehood
-grinch 1
+grinch 2
 goldwork
 geoid
 garotte
