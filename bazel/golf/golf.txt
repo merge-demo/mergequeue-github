@@ -4001,7 +4001,7 @@ guarinite
 gemonies
 gravic 1
 geniculate
-gloomier 1
+gloomier 2
 gorgedly
 gastrology
 gnomological
