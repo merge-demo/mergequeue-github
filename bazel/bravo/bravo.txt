@@ -14153,7 +14153,7 @@ brushability 1
 bour
 bracioles
 backs
-belicoseness
+belicoseness 1
 bracked
 brackened
 bromochloromethane
