@@ -24246,7 +24246,7 @@ anhaematosis
 archgovernor 1
 automysophobia
 aquariia
-automobile
+automobile 1
 automobiled 1
 arriage
 automobiles
