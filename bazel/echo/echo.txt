@@ -6235,7 +6235,7 @@ ellipsoid 1
 erasure
 exodist
 enophthalmus
-enorm
+enorm 1
 explorement 1
 exhalations 1
 endopericarditis
