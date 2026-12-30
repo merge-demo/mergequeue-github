@@ -2742,7 +2742,7 @@ ammonation
 acroasphyxia
 acroatic
 acrobacy
-askr
+askr 1
 attent
 alfurese
 arrestant 1
