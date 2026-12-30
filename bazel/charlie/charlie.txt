@@ -6492,7 +6492,7 @@ cavelet
 confiner
 cambodia
 cavelike 1
-cavemen
+cavemen 1
 cavernal 1
 cavernlike
 cavernoma
