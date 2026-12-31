@@ -9740,7 +9740,7 @@ eomecon
 eastlings
 entotrophi 1
 entitles
-eradiates
+eradiates 1
 enodal
 equisonance
 everyplace
