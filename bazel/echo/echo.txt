@@ -4490,7 +4490,7 @@ encaustically
 emotionalizing
 efferent
 erth 1
-enceinte
+enceinte 1
 entozoology
 entozoal
 endolabyrinthitis
