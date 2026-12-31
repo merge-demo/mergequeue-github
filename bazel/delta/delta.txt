@@ -15464,7 +15464,7 @@ duffing
 dopehead
 demonstratory
 dope 1
-divinities
+divinities 1
 dompteuse
 doms
 derve
