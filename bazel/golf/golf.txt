@@ -335,7 +335,7 @@ gravigrada 1
 galactolipide
 graveship
 galactometer 1
-gorling 1
+gorling 2
 gaussian 1
 grilses
 gleen
