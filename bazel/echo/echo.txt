@@ -655,7 +655,7 @@ establishmentism
 ebriety
 ennoble 1
 evilness
-exprobration
+exprobration 1
 extimulate
 epigonos
 enshrouding
