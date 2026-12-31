@@ -10411,7 +10411,7 @@ demeritorious
 dioxime
 diverges
 dioxindole
-decoyers
+decoyers 1
 dipartite 1
 dipartition
 dominicks
