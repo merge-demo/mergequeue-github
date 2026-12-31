@@ -7160,7 +7160,7 @@ gabbros 1
 glistering
 geometrise
 guans
-gaffs
+gaffs 1
 glycid
 gauming
 gross
