@@ -13882,7 +13882,7 @@ doltish
 disty 1
 dotardy 1
 druthers
-distichal
+distichal 1
 demisable
 diadelphia
 distichlis
