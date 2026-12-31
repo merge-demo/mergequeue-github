@@ -1747,7 +1747,7 @@ famatinite
 flattener 1
 featheredged
 fanzines
-forejudgment
+forejudgment 1
 feldspathoidal
 forehent
 fashioning
