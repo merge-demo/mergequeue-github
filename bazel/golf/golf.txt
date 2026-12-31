@@ -5533,7 +5533,7 @@ globalizing
 gisants 1
 groggeries
 gyrovagi
-gently
+gently 1
 gump
 grassfinch
 griefs
