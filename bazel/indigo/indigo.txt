@@ -11709,7 +11709,7 @@ iucds
 iucdwkfb
 iucdx
 iucdxfn
-iucf
+iucf 1
 iucfklsjij 1
 iucfnnyprpk
 iucfoxc
