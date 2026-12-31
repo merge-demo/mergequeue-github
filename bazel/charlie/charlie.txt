@@ -7116,7 +7116,7 @@ caliculus
 centimetre
 cashmerette
 centimetres
-cullion
+cullion 1
 centimo 1
 centimos
 commonplaceism
