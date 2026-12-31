@@ -27511,7 +27511,7 @@ cove
 coadunate
 courtzilite
 coved
-clavately
+clavately 1
 covey
 coveys
 covelline
