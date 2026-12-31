@@ -10160,7 +10160,7 @@ chewed
 chaetodont
 censual 1
 cannulation
-condolatory
+condolatory 1
 chewer
 chewers
 cameography
