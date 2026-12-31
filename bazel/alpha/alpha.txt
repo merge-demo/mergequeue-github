@@ -16129,7 +16129,7 @@ archine
 advection
 anearing
 antiseptize
-allision
+allision 1
 aerospace
 acerb
 abets
