@@ -6384,7 +6384,7 @@ caustification
 caustifying
 campfires 1
 casefies
-charioted
+charioted 1
 chancre
 cautelous
 camphoronic
