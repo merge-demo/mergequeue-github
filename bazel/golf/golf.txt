@@ -5713,7 +5713,7 @@ glossinas
 gertrude 1
 glowbard
 gurneyite
-gerres
+gerres 1
 gloveress
 gimmaled
 gpad
