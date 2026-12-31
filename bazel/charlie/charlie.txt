@@ -15038,7 +15038,7 @@ civilizer
 civilite
 casino
 comptly 1
-civilizers
+civilizers 1
 coheritage
 carney
 coenobitism
