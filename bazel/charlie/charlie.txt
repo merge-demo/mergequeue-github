@@ -15346,7 +15346,7 @@ clanking
 chlorimetry
 curvilineal
 coldfinch
-clankingly
+clankingly 1
 cornfloor
 clankless
 chaldaic
