@@ -6211,7 +6211,7 @@ fakeries
 fairest
 flaring
 foragement
-frumpishness
+frumpishness 1
 fudder
 fluctuating
 frugalist
