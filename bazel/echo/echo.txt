@@ -12302,7 +12302,7 @@ exendospermous 1
 environal
 exenterate
 etheostomidae
-electronegative
+electronegative 1
 eerock
 equilucent 1
 exerce
