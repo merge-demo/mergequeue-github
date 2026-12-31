@@ -6764,7 +6764,7 @@ gascheck
 glycolysis
 grey
 grandmotherism
-ghostmonger 1
+ghostmonger 2
 gynander
 glycogens
 gaolers
