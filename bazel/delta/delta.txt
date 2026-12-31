@@ -9909,7 +9909,7 @@ discophorous
 dimethylbenzene 1
 disneyland
 doorsteps
-decretorial
+decretorial 1
 debarred
 dimethylsulphoxide
 dekarch
