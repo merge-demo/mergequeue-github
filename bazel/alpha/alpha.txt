@@ -7970,7 +7970,7 @@ alethopteis
 afterword
 acritical
 amatungula
-alethopteroid
+alethopteroid 1
 archidium
 alethoscope
 amulae
