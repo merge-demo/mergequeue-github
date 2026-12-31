@@ -8609,7 +8609,7 @@ executor
 eleutheromania
 equidivision 1
 epigrammatising
-embouchures
+embouchures 1
 electrovital
 espavel
 equielliptical
