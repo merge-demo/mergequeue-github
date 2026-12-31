@@ -14050,7 +14050,7 @@ brachycrany
 bowpot
 bricktimber 1
 brachydactylia
-bakehouse
+bakehouse 1
 bathhouses
 bicuspidate
 brachydactylism
