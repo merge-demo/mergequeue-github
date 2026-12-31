@@ -2650,7 +2650,7 @@ fraters
 feedings
 felspathic 1
 fainaigue
-froufrou
+froufrou 1
 flickering
 foxfishes
 fifty
