@@ -19842,7 +19842,7 @@ cohibitive
 comfily
 cuspidation
 comfiness
-coulometrically
+coulometrically 1
 comfit
 comfiture 1
 comfort
