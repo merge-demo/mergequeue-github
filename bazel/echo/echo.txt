@@ -4889,7 +4889,7 @@ encrinic
 encrinidae 1
 encrinital
 elegance
-encroacher
+encroacher 1
 equalizing
 exponentiations
 elemental
