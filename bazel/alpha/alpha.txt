@@ -10139,7 +10139,7 @@ anguria
 antehuman 1
 apolog
 ambreic
-archdiocese
+archdiocese 1
 ambrettolide
 arthralgia
 antiempiricist
