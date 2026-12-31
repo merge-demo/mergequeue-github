@@ -9355,7 +9355,7 @@ daggy 1
 differentiate
 dioscoreaceous
 differentiator
-defalcates
+defalcates 1
 deneb
 dewax
 diplopia 1
