@@ -5875,7 +5875,7 @@ gravimetric
 goliards
 gallinaceous
 graphometrist 1
-ganglionary
+ganglionary 1
 gallywasp
 gyle
 glucosaemia
