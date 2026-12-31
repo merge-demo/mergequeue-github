@@ -2888,7 +2888,7 @@ golkakra
 gynaeceum 1
 groggier
 gallerylike
-gigmanhood
+gigmanhood 1
 gravediggers
 guddled
 gedunk
