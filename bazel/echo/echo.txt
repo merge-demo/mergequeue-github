@@ -6667,7 +6667,7 @@ enuring
 exhedrae
 enterology 1
 epactal
-enterologic
+enterologic 1
 epanastrophe
 exhaled
 enteromegalia
