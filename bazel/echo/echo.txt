@@ -12260,7 +12260,7 @@ extemporizer
 exegetics
 exing
 ecphorias
-ensheaths 1
+ensheaths 2
 electroaffinity
 ensued
 eds
