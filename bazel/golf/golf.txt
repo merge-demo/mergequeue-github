@@ -7923,7 +7923,7 @@ granary
 greases 1
 glecoma
 gorst
-gaberloonie
+gaberloonie 1
 gliriform
 gooseberries 1
 grandad
