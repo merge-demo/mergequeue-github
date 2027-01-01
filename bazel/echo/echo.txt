@@ -12757,7 +12757,7 @@ emarginula
 electroindustrial 1
 endoplasm
 eidos
-euhemeristically
+euhemeristically 1
 eucarpous
 eremochaetous
 emperess
