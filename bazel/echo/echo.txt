@@ -10963,7 +10963,7 @@ eupotamic
 encoignure 1
 esparcet
 equivocalness
-echiurid
+echiurid 1
 erythematous
 embrittlement
 echinus
