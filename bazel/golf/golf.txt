@@ -5874,7 +5874,7 @@ glycogenous
 gravimetric
 goliards
 gallinaceous
-graphometrist 1
+graphometrist 2
 ganglionary
 gallywasp
 gyle
