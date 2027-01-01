@@ -917,7 +917,7 @@ hask
 haskfrgmhmbg
 haskhsu 1
 hasklruca
-haskp
+haskp 1
 hasl
 hasme
 hasmtn
