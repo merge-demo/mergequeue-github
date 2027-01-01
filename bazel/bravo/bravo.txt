@@ -6636,7 +6636,7 @@ bicycloheptane
 baseheartedness
 bagass
 bergman
-bergs 1
+bergs 2
 breastbone
 bordar
 boneshave
