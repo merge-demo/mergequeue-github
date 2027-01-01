@@ -1607,7 +1607,7 @@ dunkirker 1
 deafly
 deafmuteness
 disembrace
-digression
+digression 1
 deafness
 deairing
 discernableness
