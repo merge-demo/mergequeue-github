@@ -5891,7 +5891,7 @@ flocculent
 flushes 1
 flaxier
 flocker
-filaree
+filaree 1
 fasts
 frogged
 furandi
