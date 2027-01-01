@@ -3265,7 +3265,7 @@ gleeful
 gauze
 geotropically
 galagala
-gaut
+gaut 1
 guarantor
 gossypol 1
 gyral
