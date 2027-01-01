@@ -8711,7 +8711,7 @@ cartwheels
 coto
 chaparejos
 chaparral
-chaparrals
+chaparrals 1
 chaparraz
 chromatoscope
 chaparro
