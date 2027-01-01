@@ -893,7 +893,7 @@ glycoluril
 gametocyte
 grayout
 gametogenic
-gooseflesh 1
+gooseflesh 2
 gueparde
 glutathione
 geognost
