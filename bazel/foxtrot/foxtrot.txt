@@ -3639,7 +3639,7 @@ fuchsines
 foreordination 1
 filiformed
 footmaker
-frisbees
+frisbees 1
 flook
 farmable
 fridstool
