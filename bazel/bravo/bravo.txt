@@ -13913,7 +13913,7 @@ bacteriotropic
 binoculate
 birdlike 1
 bowstrung
-behavior
+behavior 1
 bowtell
 barographic
 backpointer
