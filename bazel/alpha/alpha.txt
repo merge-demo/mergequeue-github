@@ -969,7 +969,7 @@ abstainers
 abstaining 1
 abstains
 antiserum
-assis
+assis 1
 atlantomastoid
 astron
 abstemiousness
