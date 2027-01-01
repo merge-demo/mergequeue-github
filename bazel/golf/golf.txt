@@ -8154,7 +8154,7 @@ granulization
 gliff
 ghastful
 gleek 1
-gallicization
+gallicization 1
 gauntly
 graftages
 gloomless
