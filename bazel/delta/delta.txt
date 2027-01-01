@@ -3498,7 +3498,7 @@ decompressed
 deflator
 deforced
 depressors 1
-deforces
+deforces 1
 dimittis
 deforciant
 detention
