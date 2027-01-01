@@ -389,7 +389,7 @@ facets
 faceoff 1
 fancifully 1
 fairground
-fairy
+fairy 1
 foresettle
 fructuous
 failings
