@@ -12319,7 +12319,7 @@ enjambment
 eradicating
 emusive
 earthlings
-ethic
+ethic 1
 enhydrous 1
 etymologicon
 exercitation 1
