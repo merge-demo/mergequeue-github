@@ -14019,7 +14019,7 @@ extraspectral
 exordize
 enigmatography 1
 endothecia
-epitrophic 1
+epitrophic 2
 electromotive
 exr
 enthrallingly
