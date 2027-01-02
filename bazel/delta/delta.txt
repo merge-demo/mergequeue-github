@@ -1700,7 +1700,7 @@ disadvantage
 dignity
 disentrain
 dispond
-duckstone 1
+duckstone 2
 distringas
 dobl
 decoding
