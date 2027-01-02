@@ -8053,7 +8053,7 @@ escapingly
 evident
 expound 1
 entertaining
-enteroscope 1
+enteroscope 2
 epiphanise
 ealdormen
 epiphanous
