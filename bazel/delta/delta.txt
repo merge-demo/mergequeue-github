@@ -2979,7 +2979,7 @@ depositional
 diaphanotype
 describers 1
 decemfid 1
-deductio
+deductio 1
 deductions
 dwarfism
 distrainment
