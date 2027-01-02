@@ -3711,7 +3711,7 @@ batting
 battings 1
 battledores
 bywork
-baldly
+baldly 1
 barotraumata
 bronteon
 battlefronts
