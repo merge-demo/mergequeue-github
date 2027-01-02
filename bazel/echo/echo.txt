@@ -5495,7 +5495,7 @@ epacrid
 estimatingly
 extrasystole 1
 exospheres 1
-eigenstate 1
+eigenstate 2
 entitledness
 edematous
 energical
