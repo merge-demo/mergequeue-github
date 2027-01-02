@@ -564,7 +564,7 @@ encrimson
 echinomys 1
 entrained
 erythrene
-escolars
+escolars 1
 endoperitonitis
 effeminating
 emotively
