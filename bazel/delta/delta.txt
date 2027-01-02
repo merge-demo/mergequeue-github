@@ -16997,7 +16997,7 @@ dreidels
 dreikanter
 dreynt
 distendedly
-duplicature
+duplicature 1
 disordered
 damkjernite
 dreks
