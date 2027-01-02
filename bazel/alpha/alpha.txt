@@ -17773,7 +17773,7 @@ avoke
 antipole
 arthrosclerosis
 astrier
-anchoring
+anchoring 1
 appals
 antistatic
 afterhours
