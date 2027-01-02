@@ -6429,7 +6429,7 @@ ensisternum
 equilibrating
 esquiring 1
 eye
-earthling
+earthling 1
 enterprisingness
 eyedrop
 euthanasia
