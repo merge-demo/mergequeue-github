@@ -285,7 +285,7 @@ foreshortening
 ford
 febrifacient
 footpounds
-firbolg
+firbolg 1
 flagarie 1
 fideism
 fissle
